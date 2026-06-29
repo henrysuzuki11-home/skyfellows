@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QJZBGP9JZZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-QJZBGP9JZZ');
+</script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex,nofollow" />
+<title>Insights | Skyfellow Initiative</title>
+<meta name="description" content="Skyfellow Initiative — Insights working area." />
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#12324A;
+  --slate:#334155;
+  --mist:#64748b;
+  --silver-blue:#CBD5E1;
+  --soft-blue:#D8EAF5;
+  --pale-sky:#EAF7FF;
+  --sky-mist:#F3F8FC;
+  --white:#FFFFFF;
+  --sky-dark:#0EA5E9;
+  --sky-deep:#0369A1;
+  --font:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --ease:.22s ease
+}
+html{font-size:16px;scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--white);color:var(--slate);line-height:1.75;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column}
+a{color:inherit;text-decoration:none}
+.container{max-width:980px;margin:0 auto;padding:0 28px;width:100%}
+
+/* Language toggle */
+body.lang-en .jp{display:none!important}
+body.lang-jp .en{display:none!important}
+span.en,span.jp{display:inline}
+body.lang-en span.jp{display:none!important}
+body.lang-jp span.en{display:none!important}
+
+/* Header */
+header{background:rgba(255,255,255,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(203,213,225,.55);position:sticky;top:0;z-index:50}
+.hd{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand-logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
+.brand-logo img{width:34px;height:34px;border-radius:8px;object-fit:cover;display:block;background:var(--white);border:1px solid var(--soft-blue)}
+.brand-logo span{font-size:.93rem;font-weight:700;letter-spacing:.07em;color:var(--navy);white-space:nowrap}
+.head-right{display:flex;align-items:center;gap:10px}
+.back-link{font-size:.8rem;font-weight:500;color:var(--slate);padding:6px 12px;border-radius:6px;transition:all var(--ease);white-space:nowrap}
+.back-link:hover{color:var(--navy);background:rgba(14,165,233,.08)}
+.lang-tgl{display:flex;align-items:center;background:var(--sky-mist);border:1px solid rgba(203,213,225,.7);border-radius:20px;padding:3px;gap:2px}
+.lbtn{padding:5px 13px;border-radius:16px;font-size:.74rem;font-weight:600;letter-spacing:.06em;cursor:pointer;border:none;background:transparent;color:var(--mist);transition:all var(--ease)}
+.lbtn.act{background:var(--sky-dark);color:var(--white)}
+.lbtn:hover:not(.act){color:var(--navy)}
+
+/* Main */
+main{flex:1;padding:88px 0 96px}
+.eyebrow{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--sky-deep);margin-bottom:14px}
+h1{font-size:clamp(2.2rem,5vw,3.2rem);font-weight:800;color:var(--navy);letter-spacing:-.02em;line-height:1.1;margin-bottom:20px}
+.bar{width:48px;height:3px;background:var(--sky-dark);border-radius:2px;margin-bottom:32px}
+.lead{font-size:1.1rem;color:var(--navy);font-weight:500;line-height:1.6;margin-bottom:24px;max-width:680px}
+p{font-size:.96rem;color:var(--slate);line-height:1.85;max-width:680px;margin-bottom:16px}
+
+.test-note{margin-top:52px;background:var(--sky-mist);border:1px solid var(--soft-blue);border-radius:12px;padding:22px 28px;max-width:680px}
+.test-note .label{font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sky-deep);margin-bottom:8px}
+.test-note p{font-size:.85rem;color:var(--slate);margin:0;line-height:1.7}
+
+/* Footer */
+footer{background:var(--navy);padding:26px 0 22px;margin-top:auto}
+.ft{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.ft-logo{font-size:.82rem;font-weight:700;color:rgba(203,213,225,.65);letter-spacing:.06em}
+.ft-copy{font-size:.74rem;color:rgba(203,213,225,.4)}
+
+@media(max-width:600px){
+  .container{padding:0 18px}
+  main{padding:56px 0 64px}
+  .ft{flex-direction:column;text-align:center}
+  .brand-logo span{display:none}
+  .head-right{gap:6px}
+  .back-link{padding:6px 8px}
+}
+</style>
+</head>
+
+<body class="lang-en">
+
+<header>
+  <div class="container">
+    <div class="hd">
+      <a href="../" class="brand-logo" aria-label="Skyfellow Initiative">
+        <img src="../skyfellow-logo.jpg" alt="Skyfellow Initiative logo" />
+        <span>Skyfellow Initiative</span>
+      </a>
+      <div class="head-right">
+        <a href="../" class="back-link"><span class="en">← Main Site</span><span class="jp">← トップへ戻る</span></a>
+        <div class="lang-tgl">
+          <button class="lbtn act" id="btn-en" onclick="setLang('en')">EN</button>
+          <button class="lbtn"     id="btn-jp" onclick="setLang('jp')">JP</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+
+    <div class="en">
+      <span class="eyebrow">Skyfellow Initiative</span>
+      <h1>Insights</h1>
+      <div class="bar"></div>
+      <p class="lead">A working area for early-stage notes, briefings, and reference materials related to the initiative's focus domains.</p>
+      <p>This section is being prepared. Content here will be updated periodically as the initiative develops short reference materials and structured briefings on topics relevant to global platforms and emerging technology ecosystems.</p>
+      <p>For information about the initiative itself, please return to the main page.</p>
+      <div class="test-note">
+        <div class="label">Internal Test Area</div>
+        <p>This page is an internal working zone. Layout, content, and configuration may change without notice.</p>
+      </div>
+    </div>
+
+    <div class="jp">
+      <span class="eyebrow">Skyfellow Initiative</span>
+      <h1>Insights</h1>
+      <div class="bar"></div>
+      <p class="lead">本イニシアチブの重点領域に関する初期的なメモ、ブリーフィング、参考資料のためのワーキングエリアです。</p>
+      <p>本セクションは現在準備中です。今後、グローバルプラットフォームおよび新興テクノロジー・エコシステムに関連する簡潔な参考資料や、整理されたブリーフィングを随時公開してまいります。</p>
+      <p>イニシアチブそのものに関する情報は、トップページをご参照ください。</p>
+      <div class="test-note">
+        <div class="label">内部テストエリア</div>
+        <p>本ページは社内向けの作業エリアです。レイアウト、内容、構成は予告なく変更される場合があります。</p>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="ft">
+      <div class="ft-logo">Skyfellow Initiative — Insights</div>
+      <div class="ft-copy">&copy; 2025 Skyfellow Initiative.</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+function setLang(l){
+  document.body.className='lang-'+l;
+  document.documentElement.lang=l==='jp'?'ja':'en';
+  document.getElementById('btn-en').classList.toggle('act',l==='en');
+  document.getElementById('btn-jp').classList.toggle('act',l==='jp');
+}
+</script>
+
+<!-- HilltopAds Video Slider Test — test zone only; not loaded on the main top page. -->
+<script>
+(function(oritm){
+var d = document,
+    s = d.createElement('script'),
+    l = d.scripts[d.scripts.length - 1];
+s.settings = oritm || {};
+s.src = "\/\/conventionalresponse.com\/baXKV\/s.ddGElB0yYAWgcW\/Aesmc9LurZ_Uflfk\/P\/TLcXxNNVzIkD2MNnjCkztsN-zJEY3gOST\/Y\/3LMnwn";
+s.async = true;
+s.referrerPolicy = 'no-referrer-when-downgrade';
+l.parentNode.insertBefore(s, l);
+})({})
+</script>
+
+</body>
+</html>
