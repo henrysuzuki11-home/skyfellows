@@ -86,6 +86,9 @@ header{position:sticky;top:0;z-index:200;background:rgba(255,255,255,.88);backdr
 nav{display:flex;align-items:center;gap:2px}
 .nav-a{font-size:.8rem;font-weight:500;color:var(--slate);padding:6px 10px;border-radius:var(--r-sm);letter-spacing:.02em;transition:color var(--ease),background var(--ease);white-space:nowrap}
 .nav-a:hover{color:var(--navy);background:rgba(14,165,233,.08);text-decoration:none}
+.nav-a-muted{opacity:.55;font-size:.74rem}
+.nav-a-muted:hover{opacity:1}
+.mob-muted{opacity:.6;font-size:.82rem}
 .lang-tgl{display:flex;align-items:center;background:var(--sky-mist);border:1px solid rgba(203,213,225,.7);border-radius:20px;padding:3px;gap:2px;margin-left:10px;flex-shrink:0}
 .lbtn{padding:5px 13px;border-radius:16px;font-size:.75rem;font-weight:600;letter-spacing:.06em;cursor:pointer;border:none;background:transparent;color:var(--mist);transition:all var(--ease)}
 .lbtn.act{background:var(--sky-dark);color:var(--white)}
@@ -316,6 +319,7 @@ footer{background:var(--navy);padding:26px 0 22px;border-top:1px solid rgba(255,
         <a href="#approach" class="nav-a"><span class="en">Approach</span><span class="jp">進め方</span></a>
         <a href="#profiles" class="nav-a"><span class="en">Profiles</span><span class="jp">メンバー</span></a>
         <a href="#contact"  class="nav-a"><span class="en">Contact</span><span class="jp">お問い合わせ</span></a>
+        <a href="ad-test.html" class="nav-a nav-a-muted"><span class="en">Ad Test</span><span class="jp">広告テスト</span></a>
         <div class="lang-tgl">
           <button class="lbtn act" id="btn-en" onclick="setLang('en')">EN</button>
           <button class="lbtn"     id="btn-jp" onclick="setLang('jp')">JP</button>
@@ -333,6 +337,7 @@ footer{background:var(--navy);padding:26px 0 22px;border-top:1px solid rgba(255,
     <a href="#approach" onclick="closeMob()"><span class="en">Approach</span><span class="jp">進め方</span></a>
     <a href="#profiles" onclick="closeMob()"><span class="en">Profiles</span><span class="jp">メンバー</span></a>
     <a href="#contact"  onclick="closeMob()"><span class="en">Contact</span><span class="jp">お問い合わせ</span></a>
+    <a href="ad-test.html" class="mob-muted"><span class="en">Ad Test</span><span class="jp">広告テスト</span></a>
     <div class="mob-lang">
       <button class="lbtn act" id="mbtn-en" onclick="setLang('en')">EN</button>
       <button class="lbtn"     id="mbtn-jp" onclick="setLang('jp')">JP</button>
