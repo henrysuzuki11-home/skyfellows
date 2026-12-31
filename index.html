@@ -14,10 +14,10 @@
      crossorigin="anonymous"></script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Skyfellow Initiative | Connecting Global Platforms with Emerging Technology Ecosystems</title>
-<meta name="description" content="Skyfellow Initiative is an independent business development initiative connecting global platforms with emerging technology ecosystems, with an initial focus on Japan-based startups, IPO-near companies, VC networks, mobility, supply chain, and industrial technology domains." />
-<meta property="og:title" content="Skyfellow Initiative | Connecting Global Platforms with Emerging Technology Ecosystems" />
-<meta property="og:description" content="Skyfellow Initiative is an independent business development initiative connecting global platforms with emerging technology ecosystems, with an initial focus on Japan-based startups, IPO-near companies, VC networks, mobility, supply chain, and industrial technology domains." />
+<title>Skyfellow Initiative | Connecting People, Ideas and Opportunities Across Borders</title>
+<meta name="description" content="Skyfellow Initiative is an independent initiative connecting people, ideas and business opportunities across borders: cross-border business development between global platforms and emerging technology ecosystems, plus Japanese collectibles and an upcoming classic cars theme." />
+<meta property="og:title" content="Skyfellow Initiative | Connecting People, Ideas and Opportunities Across Borders" />
+<meta property="og:description" content="Skyfellow Initiative is an independent initiative connecting people, ideas and business opportunities across borders: cross-border business development between global platforms and emerging technology ecosystems, plus Japanese collectibles and an upcoming classic cars theme." />
 <meta property="og:type" content="website" />
 <meta property="og:image" content="skyfellow-ogp.jpeg" />
 <style>
@@ -40,6 +40,7 @@
   --sky:#38BDF8;
   --sky-dark:#0EA5E9;
   --sky-deep:#0369A1;
+  --sky-btn:#0273B0;
   --shadow-sm:0 2px 10px rgba(14,36,56,.07);
   --shadow-md:0 6px 28px rgba(14,36,56,.10);
   --shadow-lg:0 16px 52px rgba(14,36,56,.13);
@@ -71,7 +72,7 @@ img{display:block;max-width:100%}
 
 /* ─── Buttons ─────────────────────────────────────────────── */
 .btn{display:inline-flex;align-items:center;padding:13px 26px;border-radius:var(--r-sm);font-size:.88rem;font-weight:600;letter-spacing:.03em;cursor:pointer;transition:all var(--ease);border:none;text-decoration:none;white-space:nowrap}
-.btn-primary{background:var(--sky-dark);color:var(--white)}
+.btn-primary{background:var(--sky-btn);color:var(--white)}
 .btn-primary:hover{background:var(--sky-deep);box-shadow:0 4px 18px rgba(14,165,233,.3);transform:translateY(-1px);text-decoration:none}
 .btn-ghost{background:rgba(255,255,255,.15);color:var(--white);border:1.5px solid rgba(255,255,255,.55);backdrop-filter:blur(4px)}
 .btn-ghost:hover{background:rgba(255,255,255,.28);border-color:var(--white);text-decoration:none}
@@ -88,9 +89,9 @@ nav{display:flex;align-items:center;gap:2px}
 .nav-a:hover{color:var(--navy);background:rgba(14,165,233,.08);text-decoration:none}
 .lang-tgl{display:flex;align-items:center;background:var(--sky-mist);border:1px solid rgba(203,213,225,.7);border-radius:20px;padding:3px;gap:2px;margin-left:10px;flex-shrink:0}
 .lbtn{padding:5px 13px;border-radius:16px;font-size:.75rem;font-weight:600;letter-spacing:.06em;cursor:pointer;border:none;background:transparent;color:var(--mist);transition:all var(--ease)}
-.lbtn.act{background:var(--sky-dark);color:var(--white)}
+.lbtn.act{background:var(--sky-btn);color:var(--white)}
 .lbtn:hover:not(.act){color:var(--navy)}
-.ham{display:none;flex-direction:column;justify-content:center;gap:5px;cursor:pointer;padding:6px;background:none;border:none}
+.ham{display:none;flex-direction:column;justify-content:center;align-items:center;width:44px;height:44px;gap:5px;cursor:pointer;padding:6px;background:none;border:none}
 .ham span{display:block;width:22px;height:2px;background:var(--slate);border-radius:2px}
 .mob-nav{display:none;flex-direction:column;background:rgba(255,255,255,.97);border-top:1px solid rgba(203,213,225,.5);padding:16px 28px 20px;gap:4px}
 .mob-nav.open{display:flex}
@@ -109,6 +110,7 @@ nav{display:flex;align-items:center;gap:2px}
 .h-title{font-size:clamp(2.1rem,5.5vw,3.6rem);font-weight:800;color:var(--navy);letter-spacing:-.03em;line-height:1.1;margin-bottom:18px}
 .h-sub{font-size:clamp(.93rem,1.7vw,1.13rem);color:var(--sky-deep);font-weight:600;margin-bottom:22px;line-height:1.5;max-width:620px}
 .h-body{font-size:.97rem;color:var(--slate);max-width:580px;line-height:1.8;margin-bottom:34px}
+.h-body + .h-body{margin-top:-20px}
 .h-ctas{display:flex;gap:14px;flex-wrap:wrap}
 
 /* ─── Sections ────────────────────────────────────────────── */
@@ -214,11 +216,11 @@ section{padding:88px 0}
 .contact-ctas{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
 
 /* ─── Disclaimer / Footer ─────────────────────────────────── */
-.disc p{font-size:.74rem;color:rgba(203,213,225,.6);line-height:1.7;max-width:900px;margin:0 auto;text-align:center}
+.disc p{font-size:.74rem;color:rgba(203,213,225,.8);line-height:1.7;max-width:900px;margin:0 auto;text-align:center}
 footer{background:var(--navy);padding:26px 0 22px;border-top:1px solid rgba(255,255,255,.07)}
 .ft{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .ft-logo{font-size:.82rem;font-weight:700;color:rgba(203,213,225,.65);letter-spacing:.06em}
-.ft-copy{font-size:.74rem;color:rgba(203,213,225,.4)}
+.ft-copy{font-size:.74rem;color:rgba(203,213,225,.75)}
 
 /* ─── Brand Logo ──────────────────────────────────────────── */
 .brand-logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
@@ -269,14 +271,43 @@ footer{background:var(--navy);padding:26px 0 22px;border-top:1px solid rgba(255,
 .nameorigin-divider{width:1px;height:40px;background:var(--soft-blue);margin:0 4px;align-self:center}
 .nameorigin-body{font-size:1.02rem;color:var(--slate);line-height:1.85;max-width:680px;margin:0 auto}
 
+/* ─── Three areas ─────────────────────────────────────────── */
+#areas{background:var(--white);padding:80px 0}
+.area-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}
+.a-card{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--soft-blue);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-sm);transition:box-shadow var(--ease),transform var(--ease)}
+.a-card:hover{box-shadow:var(--shadow-md);transform:translateY(-3px)}
+.a-img{aspect-ratio:16/10;background:var(--soft-blue);position:relative}
+.a-img img{width:100%;height:100%;object-fit:cover}
+.a-soon{position:absolute;top:14px;left:14px;background:var(--navy);color:var(--white);font-size:.78rem;font-weight:700;padding:5px 12px;border-radius:20px}
+.a-body{display:flex;flex-direction:column;flex:1;padding:26px 26px 28px}
+.a-body h3{font-size:1.2rem;font-weight:700;color:var(--navy);line-height:1.3;margin-bottom:8px}
+.a-body p{font-size:.94rem;line-height:1.75;margin-bottom:22px}
+.a-body .btn{margin-top:auto;align-self:flex-start}
+.area-note{margin-top:26px;font-size:.84rem;color:var(--mist);line-height:1.7;max-width:820px}
+#business{background:var(--navy);padding:52px 0}
+#business .sec-title{color:var(--white);margin-bottom:10px}
+#business p{color:var(--soft-blue);max-width:760px}
+.biz-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.biz-links a{font-size:.88rem;font-weight:600;color:var(--white);border:1px solid rgba(255,255,255,.45);border-radius:24px;padding:9px 18px;transition:background var(--ease)}
+.biz-links a:hover{background:rgba(255,255,255,.16)}
+.soon{display:inline-block;font-size:.68rem;font-weight:700;line-height:1;color:var(--sky-deep);background:var(--pale-sky);border:1px solid rgba(3,105,161,.3);border-radius:10px;padding:3px 7px;margin-left:5px;vertical-align:1px}
+.ft-links{display:flex;flex-wrap:wrap;gap:6px 18px}
+.ft-links a{font-size:.8rem;color:rgba(234,247,255,.85);padding:4px 0}
+.ft-links a:hover{color:var(--white);text-decoration:underline}
+:where(a,button):focus-visible{outline:3px solid var(--sky-deep);outline-offset:3px;border-radius:4px}
+#business a:focus-visible,#contact a:focus-visible,footer a:focus-visible{outline-color:var(--white)}
+section[id],#about{scroll-margin-top:64px}
 
+@media(max-width:1080px){
+  nav{display:none}
+  .ham{display:flex}
+}
 @media(max-width:960px){
   section{padding:64px 0}
   .purpose-g,.approach-g,.why-g,.ctx-g,.prof-g{grid-template-columns:1fr;gap:36px}
   .focus-g{grid-template-columns:repeat(2,1fr)}
   .sticky-img{position:static}
-  nav{display:none}
-  .ham{display:flex}
+  .area-g{grid-template-columns:1fr;max-width:560px}
   #greeting{padding:64px 0}
   .greet-block,.greet-block.reverse{grid-template-columns:1fr;gap:28px}
   .greet-block.reverse .greet-photo-wrap{order:0}
@@ -310,31 +341,29 @@ footer{background:var(--navy);padding:26px 0 22px;border-top:1px solid rgba(255,
         <span>Skyfellow Initiative</span>
       </a>
       <nav>
-        <a href="#greeting" class="nav-a"><span class="en">Greeting</span><span class="jp">ご挨拶</span></a>
-        <a href="#purpose"  class="nav-a"><span class="en">Purpose</span><span class="jp">目的</span></a>
-        <a href="#focus"    class="nav-a"><span class="en">Focus Areas</span><span class="jp">重点領域</span></a>
-        <a href="#approach" class="nav-a"><span class="en">Approach</span><span class="jp">進め方</span></a>
-        <a href="#profiles" class="nav-a"><span class="en">Profiles</span><span class="jp">メンバー</span></a>
-        <a href="#contact"  class="nav-a"><span class="en">Contact</span><span class="jp">お問い合わせ</span></a>
+        <a href="#business" class="nav-a"><span class="en">Business Development</span><span class="jp">事業開発</span></a>
+        <a href="collectibles/index.html" class="nav-a"><span class="en">Collectibles</span><span class="jp">コレクティブル</span></a>
+        <a href="classic-cars/index.html" class="nav-a"><span class="en">Classic Cars</span><span class="jp">クラシックカー</span><span class="soon"><span class="en">Soon</span><span class="jp">準備中</span></span></a>
         <a href="insights.html" class="nav-a"><span class="en">Insights</span><span class="jp">インサイト</span></a>
+        <a href="#about" class="nav-a"><span class="en">About</span><span class="jp">私たちについて</span></a>
+        <a href="#contact" class="nav-a"><span class="en">Contact</span><span class="jp">お問い合わせ</span></a>
         <div class="lang-tgl">
           <button class="lbtn act" id="btn-en" onclick="setLang('en')">EN</button>
           <button class="lbtn"     id="btn-jp" onclick="setLang('jp')">JP</button>
         </div>
       </nav>
-      <button class="ham" onclick="toggleMob()" aria-label="Menu">
+      <button class="ham" id="ham" onclick="toggleMob()" aria-label="Menu" aria-expanded="false" aria-controls="mob-nav">
         <span></span><span></span><span></span>
       </button>
     </div>
   </div>
   <div class="mob-nav" id="mob-nav">
-    <a href="#greeting" onclick="closeMob()"><span class="en">Greeting</span><span class="jp">ご挨拶</span></a>
-    <a href="#purpose"  onclick="closeMob()"><span class="en">Purpose</span><span class="jp">目的</span></a>
-    <a href="#focus"    onclick="closeMob()"><span class="en">Focus Areas</span><span class="jp">重点領域</span></a>
-    <a href="#approach" onclick="closeMob()"><span class="en">Approach</span><span class="jp">進め方</span></a>
-    <a href="#profiles" onclick="closeMob()"><span class="en">Profiles</span><span class="jp">メンバー</span></a>
-    <a href="#contact"  onclick="closeMob()"><span class="en">Contact</span><span class="jp">お問い合わせ</span></a>
+    <a href="#business" onclick="closeMob()"><span class="en">Business Development</span><span class="jp">事業開発</span></a>
+    <a href="collectibles/index.html"><span class="en">Collectibles</span><span class="jp">コレクティブル</span></a>
+    <a href="classic-cars/index.html"><span class="en">Classic Cars</span><span class="jp">クラシックカー</span><span class="soon"><span class="en">Soon</span><span class="jp">準備中</span></span></a>
     <a href="insights.html"><span class="en">Insights</span><span class="jp">インサイト</span></a>
+    <a href="#about" onclick="closeMob()"><span class="en">About</span><span class="jp">私たちについて</span></a>
+    <a href="#contact" onclick="closeMob()"><span class="en">Contact</span><span class="jp">お問い合わせ</span></a>
     <div class="mob-lang">
       <button class="lbtn act" id="mbtn-en" onclick="setLang('en')">EN</button>
       <button class="lbtn"     id="mbtn-jp" onclick="setLang('jp')">JP</button>
@@ -351,23 +380,27 @@ footer{background:var(--navy);padding:26px 0 22px;border-top:1px solid rgba(255,
       <div class="h-glass">
 
       <div class="en">
-        <div class="h-tag">Independent Business Development Initiative</div>
+        <div class="h-tag">Independent Initiative</div>
         <h1 class="h-title">Skyfellow Initiative</h1>
-        <p class="h-sub">Connecting Global Platforms with Emerging Technology Ecosystems</p>
-        <p class="h-body">Skyfellow is an independent business development initiative connecting global platforms with emerging technology ecosystems. Led by Hidemichi Suzuki and Akira Miwa, the initiative supports early-stage market mapping, partner discovery, and the structuring of potential collaboration themes across technology, mobility, supply chain, and industrial domains.</p>
+        <p class="h-sub">Connecting people, ideas and business opportunities across borders</p>
+        <p class="h-body">Our business development work, led by Hidemichi Suzuki and Akira Miwa, connects global platforms with emerging technology ecosystems. It supports early-stage market mapping, partner discovery, and the structuring of potential collaboration themes across technology, mobility, supply chain, and industrial domains.</p>
+        <p class="h-body">Skyfellow is also introducing Japanese collectibles and preparing a classic cars theme.</p>
         <div class="h-ctas">
-          <a href="#profiles" class="btn btn-primary">View Profiles</a>
+          <a href="#areas" class="btn btn-primary">See our three areas</a>
+          <a href="#profiles" class="btn btn-outline-navy">View Profiles</a>
           <a href="https://docs.google.com/forms/d/e/1FAIpQLSeTvJIHD_VzCS0k62BAvbBZLiiRW53IRxG9vadKLNTo1fCPhw/viewform?usp=header" target="_blank" rel="noopener noreferrer" class="btn btn-outline-navy">Contact</a>
         </div>
       </div>
 
       <div class="jp">
-        <div class="h-tag">独立型ビジネス開発イニシアチブ</div>
+        <div class="h-tag">独立型イニシアチブ</div>
         <h1 class="h-title">Skyfellow Initiative</h1>
-        <p class="h-sub">グローバルプラットフォームと新興テクノロジー・エコシステムをつなぐ独立型ビジネス開発イニシアチブ</p>
-        <p class="h-body">Skyfellow Initiativeは、グローバル企業・産業プラットフォームと、新興テクノロジー・エコシステムをつなぐ独立型のビジネス開発イニシアチブです。鈴木 英道と三輪 明が中心となり、初期段階の市場整理、候補企業探索、パートナー候補の把握、協業テーマの設計を支援します。</p>
+        <p class="h-sub">国境を越えて、人・アイデア・事業機会をつなぐ</p>
+        <p class="h-body">事業開発では、鈴木 英道と三輪 明が中心となり、グローバル企業・産業プラットフォームと新興テクノロジー・エコシステムをつなぎます。初期段階の市場整理、候補企業探索、パートナー候補の把握、協業テーマの設計を支援します。</p>
+        <p class="h-body">あわせて、日本のコレクティブルの紹介と、クラシックカー企画の準備を進めています。</p>
         <div class="h-ctas">
-          <a href="#profiles" class="btn btn-primary">プロフィールを見る</a>
+          <a href="#areas" class="btn btn-primary">3つの分野を見る</a>
+          <a href="#profiles" class="btn btn-outline-navy">プロフィールを見る</a>
           <a href="https://docs.google.com/forms/d/e/1FAIpQLScNIMPz_OXVuIODatJYVQcRsLdIjaANQI_PssBytsn-0CDx2g/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn btn-outline-navy">問い合わせる</a>
         </div>
       </div>
@@ -377,6 +410,225 @@ footer{background:var(--navy);padding:26px 0 22px;border-top:1px solid rgba(255,
   </div>
 </section>
 
+<!-- THREE AREAS -->
+<section id="areas">
+  <div class="container">
+    <h2 class="sec-title"><span class="en">Three areas to explore</span><span class="jp">3つの分野</span></h2>
+    <div class="bar"></div>
+    <p class="sec-intro"><span class="en">Choose the area that brought you here.</span><span class="jp">ご関心のある分野をお選びください。</span></p>
+    <div class="area-g">
+      <article class="a-card">
+        <div class="a-img"><img src="skyfellow-bridge-concept.jpeg" alt="" width="640" height="400" loading="lazy" /></div>
+        <div class="a-body">
+          <h3><span class="en">Business Development</span><span class="jp">事業開発</span></h3>
+          <p><span class="en">Connecting businesses, ideas and opportunities across borders, from market mapping to structured collaboration themes.</span><span class="jp">市場整理から協業テーマの設計まで、国境を越えて企業・アイデア・機会をつなぎます。</span></p>
+          <a href="#business" class="btn btn-primary"><span class="en">Explore Business Development</span><span class="jp">事業開発を見る</span></a>
+        </div>
+      </article>
+      <article class="a-card">
+        <div class="a-img"><img src="collectibles/images/og-collectibles.jpg" alt="Miniature sleepy bulldog charm sitting on a wooden shelf" width="640" height="400" loading="lazy" /></div>
+        <div class="a-body">
+          <h3><span class="en">Japanese Collectibles</span><span class="jp">日本のコレクティブル</span></h3>
+          <p><span class="en">Discover Japanese capsule toys, character charms and miniature finds. A collection preview, not a shop.</span><span class="jp">日本のカプセルトイ、キャラクターチャーム、ミニチュアを紹介します。現在はコレクションの紹介のみで、販売は行っていません。</span></p>
+          <a href="collectibles/index.html" class="btn btn-primary"><span class="en">Explore Collectibles</span><span class="jp">コレクティブルを見る</span></a>
+        </div>
+      </article>
+      <article class="a-card">
+        <div class="a-img"><img src="classic-cars/classic-cars-illustration.svg" alt="Illustration of a classic coupe on a coastal road" width="640" height="400" loading="lazy" /><span class="a-soon"><span class="en">Coming soon</span><span class="jp">準備中</span></span></div>
+        <div class="a-body">
+          <h3><span class="en">Classic Cars</span><span class="jp">クラシックカー</span></h3>
+          <p><span class="en">Exploring classic car connections between New Zealand and Japan. This area is still in preparation.</span><span class="jp">ニュージーランドと日本をつなぐクラシックカーの企画です。現在準備中です。</span></p>
+          <a href="classic-cars/index.html" class="btn btn-outline-navy"><span class="en">Read the preview</span><span class="jp">予告を見る</span></a>
+        </div>
+      </article>
+    </div>
+    <p class="area-note"><span class="en">Japanese Collectibles and Classic Cars are separate from the business development work. They are not joint projects with, or endorsed by, any company named on this site.</span><span class="jp">コレクティブルとクラシックカーは、事業開発とは別の企画です。本サイトに記載のある企業・団体との共同事業ではなく、推薦や公認を受けたものでもありません。</span></p>
+  </div>
+</section>
+
+<!-- BUSINESS DEVELOPMENT (entry) -->
+<section id="business">
+  <div class="container">
+    <h2 class="sec-title"><span class="en">Business Development</span><span class="jp">事業開発</span></h2>
+    <p><span class="en">Connecting global platforms with emerging technology ecosystems.</span><span class="jp">グローバルプラットフォームと新興テクノロジー・エコシステムをつなぎます。</span></p>
+    <div class="biz-links">
+      <a href="#purpose"><span class="en">Purpose</span><span class="jp">目的</span></a>
+      <a href="#focus"><span class="en">Focus Areas</span><span class="jp">重点領域</span></a>
+      <a href="#approach"><span class="en">Approach</span><span class="jp">進め方</span></a>
+      <a href="#context"><span class="en">Initial Strategic Context</span><span class="jp">初期検討領域</span></a>
+      <a href="#profiles"><span class="en">Profiles</span><span class="jp">メンバー</span></a>
+      <a href="#contact"><span class="en">Contact</span><span class="jp">お問い合わせ</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- PURPOSE -->
+<section id="purpose">
+  <div class="container">
+
+    <div class="en">
+      <div class="purpose-g">
+        <div>
+          <span class="eyebrow">Our Purpose</span>
+          <h2 class="sec-title">Purpose of the Initiative</h2>
+          <div class="bar"></div>
+          <p>Skyfellow supports global companies and industrial platforms that are exploring new business development opportunities through external technology collaboration.</p>
+          <p>The initiative focuses on identifying relevant emerging technologies, startup candidates, VC-connected opportunities, and IPO-near companies that may contribute to future collaboration discussions.</p>
+          <p>It is not designed as an acquisition mandate or investment solicitation. At the initial stage, Skyfellow focuses on market mapping, hypothesis development, informal temperature checks, and the preparation of practical discussion themes before formal commercial engagement.</p>
+        </div>
+        <div class="img-wrap aspect-169">
+          <img src="skyfellow-global-network.jpeg" alt="Global network and cross-border connectivity" />
+        </div>
+      </div>
+    </div>
+
+    <div class="jp">
+      <div class="purpose-g">
+        <div>
+          <span class="eyebrow">目的</span>
+          <h2 class="sec-title">イニシアチブの目的</h2>
+          <div class="bar"></div>
+          <p>Skyfellow Initiativeは、外部テクノロジーとの連携を通じて、新たな事業開発機会を探索するグローバル企業・産業プラットフォームを支援するための取り組みです。</p>
+          <p>主な役割は、新興テクノロジー企業、スタートアップ、VCネットワーク、IPO準備・IPO近接企業などを整理し、将来的な協業可能性を検討するための初期仮説を構築することです。</p>
+          <p>本イニシアチブは、買収・出資案件の斡旋を目的とするものではありません。初期段階では、市場整理、候補企業の抽出、非公式な温度感確認、正式協議前のテーマ設計を中心に行います。</p>
+        </div>
+        <div class="img-wrap aspect-169">
+          <img src="skyfellow-global-network.jpeg" alt="グローバルネットワークと国際接続" />
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOCUS AREAS -->
+<section id="focus">
+  <div class="container">
+
+    <div class="en">
+      <span class="eyebrow">What We Focus On</span>
+      <h2 class="sec-title">Focus Areas</h2>
+      <div class="bar"></div>
+      <div class="focus-g">
+        <div class="f-card">
+          <div class="f-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div>
+          <h3>Emerging Technology Mapping</h3>
+          <p>Identifying relevant technology companies, startups, and innovation themes across selected industrial domains.</p>
+        </div>
+        <div class="f-card">
+          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3>Mobility &amp; Industrial Platforms</h3>
+          <p>Exploring collaboration themes across mobility, automotive, logistics, infrastructure, and industrial technology fields.</p>
+        </div>
+        <div class="f-card">
+          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+          <h3>Supply Chain Resilience &amp; BCP</h3>
+          <p>Mapping solutions related to procurement visibility, supplier risk, business continuity, and supply chain resilience.</p>
+        </div>
+        <div class="f-card">
+          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <h3>VC &amp; IPO-Near Company Interface</h3>
+          <p>Leveraging professional networks to understand promising companies before or around major growth stages.</p>
+        </div>
+        <div class="f-card">
+          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+          <h3>Strategic Communication</h3>
+          <p>Structuring clear narratives and discussion materials for global and regional stakeholders.</p>
+        </div>
+        <div class="f-card">
+          <div class="f-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+          <h3>Cross-Border Business Development</h3>
+          <p>Supporting practical coordination between global platforms and local technology ecosystems.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="jp">
+      <span class="eyebrow">重点領域</span>
+      <h2 class="sec-title">重点領域</h2>
+      <div class="bar"></div>
+      <div class="focus-g">
+        <div class="f-card">
+          <div class="f-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div>
+          <h3>新興テクノロジーの整理</h3>
+          <p>特定の産業領域における有望なテクノロジー企業、スタートアップ、技術テーマを整理します。</p>
+        </div>
+        <div class="f-card">
+          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3>モビリティ・産業プラットフォーム</h3>
+          <p>モビリティ、自動車、物流、インフラ、産業技術領域における協業テーマを検討します。</p>
+        </div>
+        <div class="f-card">
+          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+          <h3>サプライチェーン・BCP</h3>
+          <p>調達可視化、サプライヤーリスク、事業継続、サプライチェーン強靭化に関するソリューションを整理します。</p>
+        </div>
+        <div class="f-card">
+          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <h3>VC・IPO近接企業との接点</h3>
+          <p>VCネットワークやIPO準備企業周辺の情報を活用し、成長企業の把握を支援します。</p>
+        </div>
+        <div class="f-card">
+          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+          <h3>戦略的コミュニケーション</h3>
+          <p>グローバル企業・地域側関係者向けに、分かりやすい提案ストーリーと協議資料を設計します。</p>
+        </div>
+        <div class="f-card">
+          <div class="f-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+          <h3>クロスボーダー事業開発</h3>
+          <p>グローバルプラットフォームと各地域のテクノロジー・エコシステムをつなぐ実務的な調整を支援します。</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- APPROACH -->
+<section id="approach">
+  <div class="container">
+
+    <div class="en">
+      <span class="eyebrow">How We Work</span>
+      <h2 class="sec-title">Project Approach</h2>
+      <div class="bar"></div>
+      <div class="approach-g">
+        <div class="img-wrap aspect-43 sticky-img">
+          <img src="skyfellow-bridge-concept.jpeg" alt="Bridge concept representing global platform connectivity" />
+        </div>
+        <div class="steps">
+          <div class="step"><div class="s-num">01</div><div class="s-body"><h4>Identify Relevant Domains</h4><p>Clarify the business themes, technology domains, and stakeholder needs.</p></div></div>
+          <div class="step"><div class="s-num">02</div><div class="s-body"><h4>Map Potential Candidates</h4><p>Identify startups, growth companies, IPO-near companies, and ecosystem players that may fit the initial themes.</p></div></div>
+          <div class="step"><div class="s-num">03</div><div class="s-body"><h4>Conduct Informal Temperature Checks</h4><p>Where appropriate, conduct informal discussions to understand interest level, timing, and practical feasibility.</p></div></div>
+          <div class="step"><div class="s-num">04</div><div class="s-body"><h4>Structure Collaboration Themes</h4><p>Organize possible discussion themes before any formal introduction or commercial negotiation.</p></div></div>
+          <div class="step"><div class="s-num">05</div><div class="s-body"><h4>Prepare Discussion Materials</h4><p>Create concise materials that help global and local stakeholders understand the opportunity clearly.</p></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="jp">
+      <span class="eyebrow">進め方</span>
+      <h2 class="sec-title">進め方</h2>
+      <div class="bar"></div>
+      <div class="approach-g">
+        <div class="img-wrap aspect-43 sticky-img">
+          <img src="skyfellow-bridge-concept.jpeg" alt="グローバルプラットフォームと新興エコシステムをつなぐコンセプト" />
+        </div>
+        <div class="steps">
+          <div class="step"><div class="s-num">01</div><div class="s-body"><h4>領域・テーマの整理</h4><p>事業テーマ、技術領域、関係者のニーズを明確化します。</p></div></div>
+          <div class="step"><div class="s-num">02</div><div class="s-body"><h4>候補企業の抽出</h4><p>スタートアップ、成長企業、IPO近接企業、関連エコシステムの中から初期テーマに合う候補を整理します。</p></div></div>
+          <div class="step"><div class="s-num">03</div><div class="s-body"><h4>非公式な温度感確認</h4><p>必要に応じて、先方の関心度、タイミング、実務上の可能性を非公式に確認します。</p></div></div>
+          <div class="step"><div class="s-num">04</div><div class="s-body"><h4>協業テーマの設計</h4><p>正式な紹介や商談に入る前に、協議すべきテーマや論点を整理します。</p></div></div>
+          <div class="step"><div class="s-num">05</div><div class="s-body"><h4>協議資料の準備</h4><p>グローバル企業側・地域側の双方が機会を理解しやすいよう、簡潔な資料を作成します。</p></div></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT: greeting, name origin, profiles -->
+<div id="about"></div>
 <!-- GREETING -->
 <section id="greeting">
   <div class="container">
@@ -538,45 +790,6 @@ footer{background:var(--navy);padding:26px 0 22px;border-top:1px solid rgba(255,
   </div>
 </section>
 
-<!-- PURPOSE -->
-<section id="purpose">
-  <div class="container">
-
-    <div class="en">
-      <div class="purpose-g">
-        <div>
-          <span class="eyebrow">Our Purpose</span>
-          <h2 class="sec-title">Purpose of the Initiative</h2>
-          <div class="bar"></div>
-          <p>Skyfellow supports global companies and industrial platforms that are exploring new business development opportunities through external technology collaboration.</p>
-          <p>The initiative focuses on identifying relevant emerging technologies, startup candidates, VC-connected opportunities, and IPO-near companies that may contribute to future collaboration discussions.</p>
-          <p>It is not designed as an acquisition mandate or investment solicitation. At the initial stage, Skyfellow focuses on market mapping, hypothesis development, informal temperature checks, and the preparation of practical discussion themes before formal commercial engagement.</p>
-        </div>
-        <div class="img-wrap aspect-169">
-          <img src="skyfellow-global-network.jpeg" alt="Global network and cross-border connectivity" />
-        </div>
-      </div>
-    </div>
-
-    <div class="jp">
-      <div class="purpose-g">
-        <div>
-          <span class="eyebrow">目的</span>
-          <h2 class="sec-title">イニシアチブの目的</h2>
-          <div class="bar"></div>
-          <p>Skyfellow Initiativeは、外部テクノロジーとの連携を通じて、新たな事業開発機会を探索するグローバル企業・産業プラットフォームを支援するための取り組みです。</p>
-          <p>主な役割は、新興テクノロジー企業、スタートアップ、VCネットワーク、IPO準備・IPO近接企業などを整理し、将来的な協業可能性を検討するための初期仮説を構築することです。</p>
-          <p>本イニシアチブは、買収・出資案件の斡旋を目的とするものではありません。初期段階では、市場整理、候補企業の抽出、非公式な温度感確認、正式協議前のテーマ設計を中心に行います。</p>
-        </div>
-        <div class="img-wrap aspect-169">
-          <img src="skyfellow-global-network.jpeg" alt="グローバルネットワークと国際接続" />
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
 <!-- NAME ORIGIN -->
 <section id="nameorigin">
   <div class="container">
@@ -623,132 +836,6 @@ footer{background:var(--navy);padding:26px 0 22px;border-top:1px solid rgba(255,
       </div>
 
     </div>
-  </div>
-</section>
-
-<!-- FOCUS AREAS -->
-<section id="focus">
-  <div class="container">
-
-    <div class="en">
-      <span class="eyebrow">What We Focus On</span>
-      <h2 class="sec-title">Focus Areas</h2>
-      <div class="bar"></div>
-      <div class="focus-g">
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div>
-          <h3>Emerging Technology Mapping</h3>
-          <p>Identifying relevant technology companies, startups, and innovation themes across selected industrial domains.</p>
-        </div>
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-          <h3>Mobility &amp; Industrial Platforms</h3>
-          <p>Exploring collaboration themes across mobility, automotive, logistics, infrastructure, and industrial technology fields.</p>
-        </div>
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
-          <h3>Supply Chain Resilience &amp; BCP</h3>
-          <p>Mapping solutions related to procurement visibility, supplier risk, business continuity, and supply chain resilience.</p>
-        </div>
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-          <h3>VC &amp; IPO-Near Company Interface</h3>
-          <p>Leveraging professional networks to understand promising companies before or around major growth stages.</p>
-        </div>
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
-          <h3>Strategic Communication</h3>
-          <p>Structuring clear narratives and discussion materials for global and regional stakeholders.</p>
-        </div>
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
-          <h3>Cross-Border Business Development</h3>
-          <p>Supporting practical coordination between global platforms and local technology ecosystems.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="jp">
-      <span class="eyebrow">重点領域</span>
-      <h2 class="sec-title">重点領域</h2>
-      <div class="bar"></div>
-      <div class="focus-g">
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div>
-          <h3>新興テクノロジーの整理</h3>
-          <p>特定の産業領域における有望なテクノロジー企業、スタートアップ、技術テーマを整理します。</p>
-        </div>
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-          <h3>モビリティ・産業プラットフォーム</h3>
-          <p>モビリティ、自動車、物流、インフラ、産業技術領域における協業テーマを検討します。</p>
-        </div>
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
-          <h3>サプライチェーン・BCP</h3>
-          <p>調達可視化、サプライヤーリスク、事業継続、サプライチェーン強靭化に関するソリューションを整理します。</p>
-        </div>
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-          <h3>VC・IPO近接企業との接点</h3>
-          <p>VCネットワークやIPO準備企業周辺の情報を活用し、成長企業の把握を支援します。</p>
-        </div>
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
-          <h3>戦略的コミュニケーション</h3>
-          <p>グローバル企業・地域側関係者向けに、分かりやすい提案ストーリーと協議資料を設計します。</p>
-        </div>
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
-          <h3>クロスボーダー事業開発</h3>
-          <p>グローバルプラットフォームと各地域のテクノロジー・エコシステムをつなぐ実務的な調整を支援します。</p>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- APPROACH -->
-<section id="approach">
-  <div class="container">
-
-    <div class="en">
-      <span class="eyebrow">How We Work</span>
-      <h2 class="sec-title">Project Approach</h2>
-      <div class="bar"></div>
-      <div class="approach-g">
-        <div class="img-wrap aspect-43 sticky-img">
-          <img src="skyfellow-bridge-concept.jpeg" alt="Bridge concept representing global platform connectivity" />
-        </div>
-        <div class="steps">
-          <div class="step"><div class="s-num">01</div><div class="s-body"><h4>Identify Relevant Domains</h4><p>Clarify the business themes, technology domains, and stakeholder needs.</p></div></div>
-          <div class="step"><div class="s-num">02</div><div class="s-body"><h4>Map Potential Candidates</h4><p>Identify startups, growth companies, IPO-near companies, and ecosystem players that may fit the initial themes.</p></div></div>
-          <div class="step"><div class="s-num">03</div><div class="s-body"><h4>Conduct Informal Temperature Checks</h4><p>Where appropriate, conduct informal discussions to understand interest level, timing, and practical feasibility.</p></div></div>
-          <div class="step"><div class="s-num">04</div><div class="s-body"><h4>Structure Collaboration Themes</h4><p>Organize possible discussion themes before any formal introduction or commercial negotiation.</p></div></div>
-          <div class="step"><div class="s-num">05</div><div class="s-body"><h4>Prepare Discussion Materials</h4><p>Create concise materials that help global and local stakeholders understand the opportunity clearly.</p></div></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="jp">
-      <span class="eyebrow">進め方</span>
-      <h2 class="sec-title">進め方</h2>
-      <div class="bar"></div>
-      <div class="approach-g">
-        <div class="img-wrap aspect-43 sticky-img">
-          <img src="skyfellow-bridge-concept.jpeg" alt="グローバルプラットフォームと新興エコシステムをつなぐコンセプト" />
-        </div>
-        <div class="steps">
-          <div class="step"><div class="s-num">01</div><div class="s-body"><h4>領域・テーマの整理</h4><p>事業テーマ、技術領域、関係者のニーズを明確化します。</p></div></div>
-          <div class="step"><div class="s-num">02</div><div class="s-body"><h4>候補企業の抽出</h4><p>スタートアップ、成長企業、IPO近接企業、関連エコシステムの中から初期テーマに合う候補を整理します。</p></div></div>
-          <div class="step"><div class="s-num">03</div><div class="s-body"><h4>非公式な温度感確認</h4><p>必要に応じて、先方の関心度、タイミング、実務上の可能性を非公式に確認します。</p></div></div>
-          <div class="step"><div class="s-num">04</div><div class="s-body"><h4>協業テーマの設計</h4><p>正式な紹介や商談に入る前に、協議すべきテーマや論点を整理します。</p></div></div>
-          <div class="step"><div class="s-num">05</div><div class="s-body"><h4>協議資料の準備</h4><p>グローバル企業側・地域側の双方が機会を理解しやすいよう、簡潔な資料を作成します。</p></div></div>
-        </div>
-      </div>
-    </div>
-
   </div>
 </section>
 
@@ -1162,6 +1249,14 @@ footer{background:var(--navy);padding:26px 0 22px;border-top:1px solid rgba(255,
   <div class="container">
     <div class="ft">
       <div class="ft-logo"><span style="color:var(--sky)">Sky</span>fellow Initiative</div>
+      <div class="ft-links">
+        <a href="#business"><span class="en">Business Development</span><span class="jp">事業開発</span></a>
+        <a href="collectibles/index.html"><span class="en">Collectibles</span><span class="jp">コレクティブル</span></a>
+        <a href="classic-cars/index.html"><span class="en">Classic Cars</span><span class="jp">クラシックカー</span><span class="en">&nbsp;(coming soon)</span><span class="jp">（準備中）</span></a>
+        <a href="insights.html"><span class="en">Insights</span><span class="jp">インサイト</span></a>
+        <a href="#about"><span class="en">About</span><span class="jp">私たちについて</span></a>
+        <a href="#contact"><span class="en">Contact</span><span class="jp">お問い合わせ</span></a>
+      </div>
       <div class="ft-copy">&copy; 2025 Skyfellow Initiative. Independent business development initiative.</div>
     </div>
   </div>
@@ -1179,12 +1274,20 @@ function setLang(l){
     var el=document.getElementById(id);
     if(el)el.classList.toggle('act',l==='jp');
   });
+  try{localStorage.setItem('skyfellow-lang',l);}catch(e){}
 }
+(function(){
+  var l=null;
+  try{l=localStorage.getItem('skyfellow-lang');}catch(e){}
+  if(l==='jp')setLang('jp');
+})();
 function toggleMob(){
-  document.getElementById('mob-nav').classList.toggle('open');
+  var open=document.getElementById('mob-nav').classList.toggle('open');
+  document.getElementById('ham').setAttribute('aria-expanded',open);
 }
 function closeMob(){
   document.getElementById('mob-nav').classList.remove('open');
+  document.getElementById('ham').setAttribute('aria-expanded',false);
 }
 </script>
 

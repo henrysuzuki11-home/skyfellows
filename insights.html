@@ -111,17 +111,19 @@ footer{background:var(--navy);padding:26px 0 22px}
 .ft{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .ft-left{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .ft-logo{font-size:.82rem;font-weight:700;color:rgba(203,213,225,.65);letter-spacing:.06em}
-.ft-link{font-size:.78rem;color:rgba(203,213,225,.55);transition:color var(--ease)}
+.ft-link{font-size:.78rem;color:rgba(203,213,225,.8);transition:color var(--ease)}
 .ft-link:hover{color:var(--white);text-decoration:none}
 .ft-copy{font-size:.74rem;color:rgba(203,213,225,.4)}
 
 @media(max-width:900px){
+  .nav-wide{display:none}
   .lead-sec{padding:60px 0 44px}
   #topics,#sponsored{padding:60px 0}
   .topics-grid{grid-template-columns:repeat(2,1fr)}
   .sp-card{padding:32px 28px}
 }
 @media(max-width:600px){
+  .hd{height:auto;min-height:64px;padding:8px 0}
   .container{padding:0 18px}
   .topics-grid{grid-template-columns:1fr}
   .brand-logo span{display:none}
@@ -145,6 +147,8 @@ footer{background:var(--navy);padding:26px 0 22px}
       </a>
       <div class="head-right">
         <a href="index.html" class="nav-a"><span class="en">Home</span><span class="jp">ホーム</span></a>
+        <a href="collectibles/index.html" class="nav-a nav-wide"><span class="en">Collectibles</span><span class="jp">コレクティブル</span></a>
+        <a href="classic-cars/index.html" class="nav-a nav-wide"><span class="en">Classic Cars (soon)</span><span class="jp">クラシックカー（準備中）</span></a>
         <a href="#topics" class="nav-a"><span class="en">Topics</span><span class="jp">テーマ</span></a>
         <a href="index.html#contact" class="nav-a"><span class="en">Contact</span><span class="jp">お問い合わせ</span></a>
         <div class="lang-tgl">
@@ -332,6 +336,8 @@ footer{background:var(--navy);padding:26px 0 22px}
       <div class="ft-left">
         <div class="ft-logo">Skyfellow Insights</div>
         <a href="index.html" class="ft-link"><span class="en">← Skyfellow Initiative</span><span class="jp">← Skyfellow Initiative</span></a>
+        <a href="collectibles/index.html" class="ft-link"><span class="en">Collectibles</span><span class="jp">コレクティブル</span></a>
+        <a href="classic-cars/index.html" class="ft-link"><span class="en">Classic Cars (coming soon)</span><span class="jp">クラシックカー（準備中）</span></a>
       </div>
       <div class="ft-copy">&copy; 2025 Skyfellow Initiative.</div>
     </div>
@@ -344,7 +350,13 @@ function setLang(l){
   document.documentElement.lang=l==='jp'?'ja':'en';
   document.getElementById('btn-en').classList.toggle('act',l==='en');
   document.getElementById('btn-jp').classList.toggle('act',l==='jp');
+  try{localStorage.setItem('skyfellow-lang',l);}catch(e){}
 }
+(function(){
+  var l=null;
+  try{l=localStorage.getItem('skyfellow-lang');}catch(e){}
+  if(l==='jp')setLang('jp');
+})();
 </script>
 
 <!-- HilltopAds monetization script for Skyfellow Insights -->
