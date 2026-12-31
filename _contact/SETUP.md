@@ -4,7 +4,7 @@
 
 HTMLだけでは、メールの受信も表への保存もできません。受け取る側の仕組み（送信先）が必要です。
 
-**このリポジトリは公開されています。** パスワード、APIキー、個人のメールアドレス、スプレッドシートのIDは、ここに書かないでください。カネックスなど、他社の送信先も使わないでください。
+**このリポジトリは公開されています。** パスワード、APIキー、個人のメールアドレスは、ここに書かないでください。カネックスなど、他社の送信先も使わないでください。
 
 ## 先に決めること
 
@@ -24,80 +24,46 @@ HTMLだけでは、メールの受信も表への保存もできません。受�
 | フォーム受信サービス | 設定を簡単にしたい | 料金、保存場所、個人情報の扱いを確認する。`contact.js` の応答判定を合わせる修正が必要 |
 | 現在のGoogleフォームを続ける | 急がない | 追加の作業は不要。別ページに移動する |
 
-おすすめは、Google Apps Scriptです。`contact.js` は下の応答形式に合わせてあります。
+おすすめは、Google Apps Scriptです。`contact.js` は`Code.gs` の応答形式に合わせてあります。
 
 ## Google Apps Scriptでの手順
-1. Skyfellow専用のGoogleアカウントで、新しいスプレッドシートを作ります。
-2. 「拡張機能」→「Apps Script」を開き、下のコードを貼り付けます。
-3. 「プロジェクトの設定」→「スクリプト プロパティ」に、次の2つを入れます。
-   - `SHEET_ID`：スプレッドシートのID
-   - `NOTIFY_TO`：通知を受けるメールアドレス
-4. 「デプロイ」→「ウェブアプリ」。実行ユーザーは自分、アクセスできるユーザーは「全員」にします。
-5. 表示された `https://script.google.com/macros/s/…/exec` を、`contact-config.js` の `endpoint` に入れます。
-6. 個人情報の取り扱いページのURLを `privacyUrl` に入れます。両方が埋まるまで、送信ボタンは動きません。
+Skyfellow専用のGoogleアカウントで行います。ほかのアカウントにもログインしている場合は、シークレットウィンドウを使うと取り違えを防げます。
 
-```js
-const TYPES = ['business', 'collector', 'retailer', 'cars', 'other'];
-const LIMITS = { name: 100, email: 200, company: 150, country: 100, item: 150, itemId: 10, interest: 300, quantity: 200, message: 4000, lang: 2 };
+1. [sheets.new](https://sheets.new) で新しいスプレッドシートを作り、名前を「Skyfellow お問い合わせ」にします。共有設定は「制限付き」のままにします。
+2. 「拡張機能」→「Apps Script」を開き、最初からある文字を消して `_contact/Code.gs` の中身をすべて貼り付け、保存します。
+3. 左の歯車「プロジェクトの設定」→「スクリプト プロパティ」で、プロパティに `NOTIFY_TO`、値に通知を受けるメールアドレスを入れて保存します。
+4. エディタに戻り、上の関数名で `setup` を選んで「実行」を押します。許可画面でアカウントが専用のものか確かめ、内容を読んで許可します。スプレッドシートに `Inquiries` のシートができれば成功です。
+   - 「このアプリはGoogleで確認されていません」と出るのは、自分で作った未審査のコードだからです。貼り付けたのが `Code.gs` だけであることを確かめてから進めます。
+5. 「デプロイ」→「新しいデプロイ」→種類は「ウェブアプリ」。次のユーザーとして実行は「自分」、アクセスできるユーザーは「全員」にします。「Googleアカウントを持つ全員」ではありません。
+6. 表示された `/exec` で終わるURLをコピーします。
 
-function reply(data) {
-  return ContentService.createTextOutput(JSON.stringify(data)).setMimeType(ContentService.MimeType.JSON);
-}
-// 「=」などで始まる入力が、表の数式として動かないようにする
-function safe(v) { return /^[\s]*[=+\-@]/.test(v) ? "'" + v : v; }
+「全員」が選べない場合は、アカウントの管理者が外部公開を制限しています。別の方法を検討します。
 
-function doPost(e) {
-  const p = (e && e.parameter) || {};
-  if (p.website || Number(p.elapsed) < 3000) return reply({ ok: false });
-  const v = {};
-  for (const k in LIMITS) {
-    v[k] = String(p[k] || '').trim();
-    if (v[k].length > LIMITS[k]) return reply({ ok: false });
-  }
-  if (!TYPES.includes(p.type) || !v.name || !v.message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email)) return reply({ ok: false });
-  if (p.type === 'retailer' && (!v.company || !v.country)) return reply({ ok: false });
-  if (!/^[\w-]{8,60}$/.test(p.submissionId || '')) return reply({ ok: false });
-
-  const props = PropertiesService.getScriptProperties();
-  const lock = LockService.getScriptLock();
-  let id;
-  try {
-    lock.waitLock(10000);
-    const sheet = SpreadsheetApp.openById(props.getProperty('SHEET_ID')).getSheets()[0];
-    const last = sheet.getLastRow();
-    // 同じ送信が2回届いたときは、記録を増やさず同じ番号を返す
-    const seen = last ? sheet.getRange(1, 1, last, 2).getValues().find(r => String(r[1]) === p.submissionId) : null;
-    if (seen) return reply({ ok: true, stored: true, id: seen[0] });
-    id = 'SF-' + Utilities.formatDate(new Date(), 'Asia/Tokyo', 'yyyyMMdd') + '-' + Utilities.getUuid().slice(0, 6).toUpperCase();
-    sheet.appendRow([id, p.submissionId, new Date(), p.type].concat(Object.keys(LIMITS).map(k => safe(v[k]))));
-    SpreadsheetApp.flush();
-  } catch (err) {
-    return reply({ stored: false }); // 保存を確認できない。画面には「確認できませんでした」と出る
-  } finally {
-    lock.releaseLock();
-  }
-  // 通知に失敗しても、記録は表に残っている
-  try {
-    MailApp.sendEmail(props.getProperty('NOTIFY_TO'), '[Skyfellow] ' + p.type + ' ' + id, '新しいお問い合わせがあります。内容はスプレッドシートで確認してください。');
-  } catch (err) { console.error('notify failed ' + id); }
-  return reply({ ok: true, stored: true, id: id });
-}
-```
-
-このコードは見本です。実際のアカウントでは、まだ動かしていません。
+コードを直したときは、「デプロイを管理」→鉛筆の印→バージョン「新バージョン」で更新します。URLは変わりません。
 
 ## 公開前のテスト
-`contact-config.js` を手元だけで変更し、公開する前に確かめます。
+手元のMacだけで試します。公開サイトとリポジトリは変わりません。リポジトリの外にある `Desktop/Skyfellow/_contact-test/test.py` を使います。
+
+```
+python3 ~/Desktop/Skyfellow/_contact-test/test.py '/execで終わるURL'
+```
+
+「接続を確認しました」と出たら、ブラウザで http://127.0.0.1:8770/contact.html を開きます。送ると、実際に記録され、通知メールが届きます。名前は「テスト」、メールアドレスは自分のものにします。
 
 - [ ] 5種類の用件を日英で送り、表に1行ずつ記録される
 - [ ] 通知メールが届く
 - [ ] 必須項目が空のとき、送信されない
 - [ ] 送信ボタンを続けて押しても、記録は1件だけ
-- [ ] 通信を切って送ると、エラーが表示され、入力内容が残る
-- [ ] スプレッドシートを開けない設定にすると、受付番号が表示されない
-- [ ] 個人情報の取り扱いページが、日英で開く
+- [ ] Wi-Fiを切って送ると、エラーが表示され、入力内容が残る
+- [ ] シート名 `Inquiries` を一時的に変えて送ると、受付番号が表示されない（終わったら元の名前に戻す）
 
-すべて確認できたら、`contact-config.js` をCommitしてPushします。Googleフォームは、しばらく残しておくと安心です。元に戻すときは、`endpoint` を `''` にします。
+## 公開する
+1. 個人情報の取り扱いページを日英で用意します。
+2. `contact-config.js` の `endpoint` に `/exec` のURL、`privacyUrl` にページのURLを入れます。両方が埋まるまで、送信ボタンは動きません。
+3. CommitしてPushし、公開サイトから1件送って確かめます。
+4. 表に残ったテストの行を削除します。
+
+元に戻すときは、`endpoint` を `''` にします。
 
 ## 迷惑送信と個人情報
 - 入力欄に見えない項目、送信までの時間、文字数、二重送信の確認を入れています。すべての迷惑送信は防げません。

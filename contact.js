@@ -141,7 +141,8 @@
   });
 
   /* ---- start ---- */
-  document.body.classList.add(connected ? 'cf-on' : 'cf-off');
+  // on <html>, because switching language replaces the classes on <body>
+  document.documentElement.classList.add(connected ? 'cf-on' : 'cf-off');
   send.disabled = !connected;
   if (connected) document.querySelectorAll('.cf-privacy').forEach(function (a) { a.href = cfg.privacyUrl; });
   function relabel() {
