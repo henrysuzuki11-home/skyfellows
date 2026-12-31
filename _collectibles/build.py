@@ -126,6 +126,27 @@ def check_sale(p, w):
         else:
             warnings.append(f'{w}: StripeとeBayの在庫は自動で連動しません。売れたら両方を手で更新してください')
 
+def load_personal(data, images, items):
+    """The owner's own collection: shown for reading only, so sales and price fields are refused."""
+    allowed = {'slug', 'category', 'name', 'series_label', 'summary', 'photo', 'same_design'}
+    byid = {p['id']: p for p in items}
+    seen = set()
+    for x in data['items']:
+        w = f'personal.json {x.get("slug", "?")}'
+        if set(x) != allowed:
+            errors.append(f'{w}: 使える項目は {" / ".join(sorted(allowed))} だけです（価格や販売の項目は書けません）')
+            continue
+        if x['slug'] in seen:
+            errors.append(f'{w}: slug が重複しています')
+        seen.add(x['slug'])
+        if x['category'] not in [c[0] for c in CATEGORIES]:
+            errors.append(f'{w}: 未登録のカテゴリーです（{x["category"]}）')
+        if not re.fullmatch(r'personal-[a-z0-9-]+\.jpg', x['photo']) or not (images / x['photo']).is_file():
+            errors.append(f'{w}: 写真が見つからないか、名前が personal-○○.jpg の形ではありません（{x["photo"]}）')
+        if x['same_design'] and not (byid.get(x['same_design']) or {}).get('slug'):
+            errors.append(f'{w}: same_design の商品ページが見つかりません（{x["same_design"]}）')
+    return data['items'] if data['publish'] else []
+
 def load_stories(folder, images, ids):
     out = []
     for f in sorted(folder.glob('*.md')):
@@ -270,7 +291,39 @@ def story_card(s, up='', h='h3'):
 
 
 # ---------------------------------------------------------------- pages
-def index_page(items, new, stories):
+def personal_section(personal):
+    pick = [x for s in ('luma-spoon-charm', 'pikmin-ice', 'kuromi-little-devil', 'attention-cat-tuxedo') for x in personal if x['slug'] == s] or personal[:4]
+    pics = ''.join(f'<a href="personal-collection.html#{x["slug"]}"><img src="images/{x["photo"]}" alt="{esc(x["name"]["en"])}" data-jp="{esc(x["name"]["jp"])}" loading="lazy" /></a>' for x in pick)
+    return f'''<section class="sec" id="personal-collection"><div class="wrap two-col pc"><div><h2>{two("Personal Collection", "個人コレクション")}</h2>
+<p>{two("Selected pieces from a personal collection. They are here to look at. We have not decided whether to sell any of them.", "個人のコレクションから選んだチャームです。ご覧いただくためのご紹介で、売却は未定です。")}</p>
+<a class="btn line" href="personal-collection.html">{two("See the personal collection", "個人コレクションを見る")}</a></div><div class="pc-pics">{pics}</div></div></section>''' if personal else ''
+
+def personal_page(personal, items, has_new):
+    byid = {p['id']: p for p in items}
+    def one(x):
+        p = byid.get(x['same_design'])
+        same = f'<p class="tiny">{link(f"items/{p["slug"]}.html", two("Same design in our main collection", "同じデザインの紹介ページ"))}</p>' if p else ''
+        img = f'<img src="images/{x["photo"]}" alt="{esc(x["name"]["en"])}, {esc(x["series_label"]["en"])}" data-jp="{esc(x["name"]["jp"])}の写真" loading="lazy" />'
+        return f'<li class="item" id="{x["slug"]}"><div class="ph">{img}</div><h3>{T(x["name"])}</h3><p class="ser">{T(x["series_label"])}</p><p>{T(x["summary"])}</p>{same}</li>'
+    groups = ''
+    for k, e, j, *_ in [c for n in ('games', 'kawaii', 'anime', 'animals') for c in CATEGORIES if c[0] == n]:
+        mine = [x for x in personal if x['category'] == k]
+        if mine:
+            groups += f'<section class="pc-g" aria-labelledby="g-{k}"><h2 id="g-{k}">{two(e, j)}</h2><ul class="grid">{"".join(one(x) for x in mine)}</ul></section>'
+    ask = contact('collector', 'Ask about this collection', 'このコレクションについて問い合わせる')
+    main = f'''<div class="wrap"><p class="crumb"><a href="index.html">{two("← Tiny Finds Japan", "← Tiny Finds Japan トップ")}</a></p>
+<div class="pc-top"><h1>{two("Personal Collection", "個人コレクション")}</h1>
+<p class="lead">{two("Selected pieces from a personal collection.", "個人のコレクションから選んだチャームです。")}</p>
+<p>{two(f"{len(personal)} designs, photographed one by one. Most come from Japanese capsule toy machines. Two are spoon charms from ice cream campaigns.", f"{len(personal)}デザインを1点ずつ撮影しました。多くは日本のカプセルトイで、2つはアイスクリームのキャンペーンで付いたスプーンチャームです。")}</p>
+<p class="tag">{two("Personal collection · Sale undecided", "個人コレクション／売却未定")}</p></div>
+{groups}
+<div class="ask pc-ask"><h2>{two("Have a question about this collection?", "このコレクションが気になる方へ")}</h2>
+<p>{two("Questions about the characters or series are welcome. This page is an introduction only. Sending a message does not reserve or buy a piece.", "キャラクターやシリーズについて、お気軽にお尋ねください。ご紹介のみのページです。お問い合わせによって予約や購入が成立することはありません。")}</p>{ask}</div>
+<p class="fine">{two("We matched the names to published product information. That does not confirm authenticity or condition. Bluish light may make colours look different from the actual item.", "名称は、公開されている商品情報と照合したものです。真正性や状態を確認したものではありません。青みのある照明の影響で、色が実物と異なって見える場合があります。")}</p></div>'''
+    return page('personal-collection.html', 'Personal Collection: Japanese character charms | Tiny Finds Japan',
+                'Selected pieces from a personal collection of Japanese capsule toys and character charms, with photos and short notes.', main, image=personal[0]['photo'], current='', has_new=has_new)
+
+def index_page(items, new, stories, personal=()):
     shown = [p for p in items if p['slug']]
     unknown = [p for p in items if not p['slug']]
     byslug = {p['slug']: p for p in shown}
@@ -310,6 +363,8 @@ def index_page(items, new, stories):
 </div></section>
 
 {arrivals}
+
+{personal_section(personal)}
 
 <section class="sec tint" id="stories"><div class="wrap">
 <h2>{two("From the journal", "読み物")}</h2>
@@ -548,20 +603,23 @@ def main():
     a.add_argument('--out', type=Path, default=HERE.parent / 'collectibles', help=argparse.SUPPRESS)
     a = a.parse_args()
     images = HERE.parent / 'collectibles' / 'images'
-    texts = {n: (a.data / n).read_text('utf-8') for n in ('products.json', 'market.json')}
+    texts = {n: (a.data / n).read_text('utf-8') for n in ('products.json', 'market.json', 'personal.json')}
     for n, t in texts.items():
         if re.search(r'\b(sk|rk|pk)_(live|test)_|whsec_', t):
             sys.exit(f'中止: {n} にStripeのキーらしき文字列があります。削除し、Stripeの管理画面でキーを無効にしてください。')
     try:
-        data, market = (json.loads(texts[n]) for n in ('products.json', 'market.json'))
+        data, market, own = (json.loads(texts[n]) for n in ('products.json', 'market.json', 'personal.json'))
     except json.JSONDecodeError as e:
         sys.exit(f'中止: JSONの書き方に誤りがあります（{e}）')
     items = load_products(data, images)
+    personal = load_personal(own, images, items)
     stories = load_stories(a.data / 'journal', images, {p['id'] for p in data['products']})
     if not errors:
         new = sorted((p for p in items if p['arrived'] and p['slug'] and p['status'] != 'sold_out'), key=lambda p: p['arrived'], reverse=True)[:8]
         n = bool(new)
-        pages = {'index.html': index_page(items, new, stories), 'stories.html': journal_page(stories, n), 'retailers.html': retailers_page(items, market, n), 'market-report.html': report_page(market, n)}
+        pages = {'index.html': index_page(items, new, stories, personal), 'stories.html': journal_page(stories, n), 'retailers.html': retailers_page(items, market, n), 'market-report.html': report_page(market, n)}
+        if personal:
+            pages['personal-collection.html'] = personal_page(personal, items, n)
         listed = [{'id': p['id'], 'slug': p['slug'], 'en': p['name']['en'], 'jp': p['name']['jp']} for p in items if p['slug']]
         pages['items-data.js'] = '// Generated by _collectibles/build.py: item names for the contact form\nwindow.TFJ_ITEMS = ' + json.dumps(listed, ensure_ascii=False, indent=1) + ';\n'
         pages.update({f'items/{p["slug"]}.html': item_page(p, items, stories, data['series'], n) for p in items if p['slug']})

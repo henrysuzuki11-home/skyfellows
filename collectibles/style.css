@@ -93,6 +93,10 @@ section.sec{padding:clamp(48px,6.5vw,84px) 0}
 .who ul{list-style:disc;padding-left:1.2em}
 .who>div:last-child .btn{background:#fff;color:var(--ink);border-color:#fff}.who>div:last-child .btn:hover{background:var(--yellow);border-color:var(--yellow)}.who>div:last-child :focus-visible{outline-color:#fff}
 .about p{max-width:46em;margin-bottom:14px}
+.pc{align-items:center}.pc-pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.pc-pics img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px}
+.pc-top{padding:18px 0 8px;max-width:46em}.pc-top h1{font-size:clamp(2.1rem,5vw,3.6rem);margin-bottom:14px}.pc-top p{margin-bottom:12px}.pc-top .tag{display:inline-block;margin:4px 0 0}
+.pc-g{padding:clamp(28px,4vw,48px) 0}.pc-g h2{font-size:clamp(1.5rem,3vw,2.1rem);margin-bottom:20px}.pc-ask{padding:clamp(22px,3vw,34px);margin-top:28px}.pc-ask h2{font-size:clamp(1.4rem,2.6vw,1.9rem)}.pc-ask p{max-width:46em;margin-bottom:16px}
+.pc-ask+.fine{margin-bottom:clamp(48px,6vw,80px)}@media(max-width:560px){.pc-pics{grid-template-columns:repeat(2,minmax(0,1fr))}}
 footer{background:var(--ink);color:#e8e8f0;padding:36px 0;font-size:.9rem}footer nav{display:flex;flex-wrap:wrap;gap:4px 22px;margin-bottom:18px}footer nav a{padding:8px 0}footer :focus-visible{outline-color:var(--yellow)}
 
 /* Journal */

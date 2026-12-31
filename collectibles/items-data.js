@@ -119,5 +119,11 @@ window.TFJ_ITEMS = [
   "slug": "pochacco",
   "en": "Pochacco, clear body",
   "jp": "ポチャッコ（クリア）"
+ },
+ {
+  "id": "TFJ-023",
+  "slug": "kuromi-spoon-charm",
+  "en": "Kuromi, Ice Cream Mode",
+  "jp": "クロミ（アイスクリームモード）"
  }
 ];

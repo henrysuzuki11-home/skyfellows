@@ -1417,27 +1417,35 @@
     },
     {
       "id": "TFJ-023",
-      "slug": null,
+      "slug": "kuromi-spoon-charm",
       "old_anchor": null,
       "publish": true,
       "status": "introducing",
-      "category": null,
+      "category": "kawaii",
       "name": {
-        "en": "Pink pointed hood",
-        "jp": "ピンクのとがったフード"
+        "en": "Kuromi, Ice Cream Mode",
+        "jp": "クロミ（アイスクリームモード）"
       },
       "series": null,
-      "series_label": null,
-      "summary": {
-        "en": "Maker, edition and licensing not confirmed.",
-        "jp": "メーカー・版・ライセンスは未確認です。"
+      "series_label": {
+        "en": "Baskin-Robbins Japan campaign, 2026",
+        "jp": "サーティワン キャンペーン品（2026年）"
       },
-      "detail": [],
+      "summary": {
+        "en": "A spoon charm from an ice cream campaign: Kuromi in pink, with a tiny cone.",
+        "jp": "アイスクリームのキャンペーンで付いたスプーンチャーム。ピンクのクロミが小さなコーンを持っています。"
+      },
+      "detail": [
+        {
+          "en": "This is not a capsule toy. It matches the spoon charm given with a set at Baskin-Robbins shops in Japan from 16 November 2026, in a campaign with Sanrio’s My Melody and Kuromi.",
+          "jp": "カプセルトイではありません。日本のサーティワンで2026年11月16日から、サンリオのマイメロディとクロミのキャンペーンのセットに付いたスプーンチャームと、見た目が一致しています。"
+        }
+      ],
       "photos": [
         {
           "file": "unconfirmed-pink-hood-17.jpg",
           "cut": null,
-          "alt": "Pink charm wearing a pointed hood and holding a small pink object"
+          "alt": "Pink Kuromi charm in a pointed hood, holding a small ice cream cone"
         }
       ],
       "condition": null,
