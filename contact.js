@@ -20,15 +20,16 @@
     manual: ['Your message has not been sent. Select and copy the text below, then paste it into the Google Form.', 'まだ送信されていません。下の文章を選んでコピーし、Googleフォームに貼り付けてください。'],
     sending: ['Sending…', '送信しています…'],
     done: ['Your message has been received. Reference: ', 'お問い合わせを受け付けました。受付番号：'],
+    mailed: [' We have also sent you a confirmation email.', '確認メールもお送りしました。'],
     unsure: ['We could not confirm that your message arrived. What you entered is still here, so you can try again. The same message will not be recorded twice.', '受付を確認できませんでした。入力内容は残っていますので、もう一度お試しください。同じ内容が二重に記録されることはありません。'],
     rejected: ['Your message was not accepted. Please check what you entered, or use the Google Form.', '受け付けできませんでした。入力内容をご確認いただくか、Googleフォームをご利用ください。']
   };
   var lastMessage = null;
-  function say(key, kind, extra) {
-    lastMessage = key ? [key, kind, extra] : null;
+  function say(key, kind, extra, mailed) {
+    lastMessage = key ? [key, kind, extra, mailed] : null;
     status.className = 'cf-status' + (kind ? ' ' + kind : '');
     $('cf-alt').hidden = key !== 'unsure' && key !== 'rejected'; // offer the Google Form when sending fails
-    status.textContent = key ? T[key][jp() ? 1 : 0] + (extra || '') : '';
+    status.textContent = key ? T[key][jp() ? 1 : 0] + (extra || '') + (mailed ? (jp() ? '。' : '.') + T.mailed[jp() ? 1 : 0] : '') : '';
   }
 
   /* ---- topic ---- */
@@ -133,7 +134,7 @@
       .then(function (r) { if (!r.ok) throw 0; return r.json(); })
       .then(function (j) {
         if (j && j.ok === true && j.stored === true && j.id) {
-          $('cf-fields').hidden = true; say('done', 'good', String(j.id)); status.focus();
+          $('cf-fields').hidden = true; say('done', 'good', String(j.id), j.confirmed === true); status.focus();
         } else if (j && j.ok === false) { say('rejected', 'bad'); submissionId = ''; }
         else throw 0;
       })
