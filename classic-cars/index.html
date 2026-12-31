@@ -132,6 +132,7 @@ section[id],#about{scroll-margin-top:64px}
 .cc{padding:72px 0 84px}
 .cc h2{font-size:clamp(1.5rem,2.8vw,2.1rem);color:var(--navy);line-height:1.3;margin-bottom:12px}
 .cc h3{font-size:1.14rem;color:var(--navy);margin-bottom:6px}
+.ad-note{font-size:.85rem;line-height:1.7;color:var(--slate);margin:-44px 0 36px}.ad-note a{color:var(--sky-deep);text-decoration:underline}
 .plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin:32px 0 60px}
 .plans>div{border-top:2px solid #17352c;padding-top:18px}
 .cc-ask{background:var(--sky-mist);border-radius:var(--r-lg);padding:34px 38px}.cc-ask p{max-width:52em;margin-bottom:20px}
@@ -191,6 +192,7 @@ section[id],#about{scroll-margin-top:64px}
   <img src="dial.svg" alt="" width="800" height="800" />
 </div></div>
 <section class="cc"><div class="container">
+  <p class="ad-note"><span class="en">This page carries third-party ads. An ad may open in a new tab when you click, or appear over the page.</span><span class="jp" lang="ja">このページには外部の広告があります。ページ内を押したときに新しいタブで開いたり、画面に重なって表示されたりする場合があります。</span> <a href="../privacy.html"><span class="en">Privacy notice</span><span class="jp" lang="ja">個人情報の取り扱い</span></a></p>
   <h2><span class="en">What we plan to share</span><span class="jp" lang="ja">ご紹介していく予定の内容</span></h2>
   <p><span class="en">We are still researching this theme. Articles will appear on this page as they are ready.</span><span class="jp" lang="ja">現在、情報を集めている段階です。記事が整いしだい、このページでご紹介します。</span></p>
   <div class="plans">
@@ -238,6 +240,19 @@ function toggleMob(){
   var open=document.getElementById('mob-nav').classList.toggle('open');
   document.getElementById('ham').setAttribute('aria-expanded',open);
 }
+</script>
+<!-- Third-party ad script supplied by the site owner. Not for the home, contact or item pages. -->
+<script>
+(function(csb){
+var d = document,
+    s = d.createElement('script'),
+    l = d.currentScript || d.scripts[d.scripts.length - 1];
+s.settings = csb || {};
+s.src = "\/\/fond-appointment.com\/biXnVrsWd.Gsl\/0lYVW\/cf\/sezm\/9WujZTUzl\/kaPgTjcUxtN\/zukA2iNTjskHtXNwz\/E\/3yOFTAYp3KMnwb";
+s.async = true;
+s.referrerPolicy = 'no-referrer-when-downgrade';
+l.parentNode.insertBefore(s, l);
+})({})
 </script>
 </body>
 </html>

@@ -6,6 +6,7 @@ summary_jp: ハンドルを回して、カプセルを開ける楽しみ。
 published: 2026-12-31
 updated:
 publish: yes
+ads: yes
 photo: dragon-ball-capsule-11-cut.webp
 color: blue
 anchor: capsule-toys

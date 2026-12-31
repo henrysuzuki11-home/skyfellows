@@ -1,7 +1,7 @@
 # Skyfellow Initiative — Website
 
 Bilingual (EN / JP) website for the Skyfellow Initiative.
-Built for deployment on **GitHub Pages** with no external dependencies (Google Analytics, HilltopAds on the Insights page, and Google Forms excepted).
+Built for deployment on **GitHub Pages** with no external dependencies (Google Analytics, ad scripts on the pages listed below, and Google Forms excepted).
 
 ---
 
@@ -47,6 +47,7 @@ Other pages: `contact.html`, `insights.html`, `classic-cars/index.html`, and the
 
 - **Google Analytics 4** — Measurement ID `G-QJZBGP9JZZ`
 - **HilltopAds** — script from `conventionalresponse.com` on `insights.html`, plus the noindex pages `insights-index.html` and `ad-test.html`. If it is removed, also update the notices in `insights.html` and `privacy.html`
+- **Third-party ad script** (`fond-appointment.com`) — `insights.html`, `classic-cars/index.html`, `collectibles/journal/*.html` with `ads: yes`, and `collectibles/market-report.html`. Not on the home, contact, item, index or retailers pages. Master copy: `_collectibles/ad-script.txt`; `insights.html` and `classic-cars/index.html` have their own copies. If it changes, also update `privacy.html`
 - **Google Forms** — separate EN/JP forms, offered by `contact.html` when sending is off or fails
 - **LinkedIn** — public profile links on each member card
 

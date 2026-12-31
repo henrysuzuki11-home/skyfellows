@@ -176,6 +176,8 @@ def load_stories(folder, images, ids):
             if len(src) != 2 or not src[1].startswith('http'):
                 errors.append(f'{f.name}: source は「表示名 | URL」の形で書いてください')
         s['body'] = body[1], body[2]
+        if s.get('ads') == 'yes' and (len(body[1].split()) < 100 or len(body[2].strip()) < 200):
+            errors.append(f'{f.name}: 本文が短いため広告を付けられません（ads: yes は英語100語・日本語200字以上の記事だけ）')
         s['published'] = date(s['published'], f'{f.name} published')
         s['updated'] = date(s.get('updated'), f'{f.name} updated')
         if s['updated'] and s['published'] and s['updated'] < s['published']:
@@ -216,8 +218,10 @@ if(location.hostname==='skyfellow-initiative.com'){
 }
 </script>'''
 
-def page(path, title, desc, main, image='og-collectibles.jpg', current='', has_new=False, body=''):
+def page(path, title, desc, main, image='og-collectibles.jpg', current='', has_new=False, body='', ads=False):
     up = '../' * path.count('/')
+    ad_note = f'<p class="wrap tiny ad-note">{two("This page carries third-party ads. An ad may open in a new tab when you click, or appear over the page.", "このページには外部の広告があります。ページ内を押したときに新しいタブで開いたり、画面に重なって表示されたりする場合があります。")} {link(up + "../privacy.html", two("Privacy notice", "個人情報の取り扱い"))}</p>\n' if ads else ''
+    ad_code = '<!-- Third-party ad script supplied by the site owner. Not for the home, contact or item pages. -->\n' + (Path(__file__).with_name('ad-script.txt')).read_text('utf-8') if ads else ''
     url = SITE + ('' if path == 'index.html' else path)
     nav = [('index.html#collection', 'Collection', 'コレクション', 'collection')]
     if has_new:
@@ -254,12 +258,12 @@ def page(path, title, desc, main, image='og-collectibles.jpg', current='', has_n
 <div class="lang-tgl"><button type="button" class="lbtn act" data-l="en" aria-pressed="true" aria-label="English">EN</button><button type="button" class="lbtn" data-l="jp" aria-pressed="false" aria-label="日本語">JP</button></div>
 </div></header>
 <main id="main">
-{main}
+{ad_note}{main}
 </main>
 <footer><div class="wrap"><nav aria-label="Skyfellow Initiative">{sites}</nav>
 <p>{two("Tiny Finds Japan is an independent project run by Skyfellow Initiative. It is not an official store of any toy maker or rights holder. Names and trademarks belong to their owners.", "Tiny Finds JapanはSkyfellow Initiativeが運営する独立した企画です。玩具メーカーや権利者の公式ストアではありません。名称と商標は各権利者に帰属します。")}</p></div></footer>
 <script src="{up}site.js"></script>
-</body>
+{ad_code}</body>
 </html>
 '''
 
@@ -476,7 +480,7 @@ def story_page(s, items, stories, has_new):
 {f'<section class="sec"><div class="wrap"><h2>{two("In this story", "この記事に登場する商品")}</h2><ul class="grid">{"".join(card(p, "../") for p in rel[:4])}</ul></div></section>' if rel else ""}
 {f'<section class="sec tint"><div class="wrap"><h2>{two("Keep reading", "ほかの読み物")}</h2><div class="scards">{"".join(story_card(x, "../") for x in others)}</div></div></section>' if others else ""}'''
     image = s['photo'].replace('-cut.webp', '.jpg')
-    return page(f'journal/{s["slug"]}.html', f'{s["title_en"]} | Tiny Finds Japan', s['body'][0].strip().split('. ')[0].strip() + '.', main, image=image, current='journal', has_new=has_new)
+    return page(f'journal/{s["slug"]}.html', f'{s["title_en"]} | Tiny Finds Japan', s['body'][0].strip().split('. ')[0].strip() + '.', main, image=image, current='journal', has_new=has_new, ads=s.get('ads') == 'yes')
 
 KIND = {'fact': ('Survey', '調査結果'), 'report': ('Published source', '公表資料'), 'view': ('Our view', '私たちの見方'), 'open': ('Not confirmed', '未確認')}
 
@@ -600,7 +604,7 @@ def report_page(m, has_new):
 <div class="ask"><p><strong>{two("Thinking about capsule toys for your shop?", "お店での取り扱いを検討されていますか？")}</strong></p><p>{two("Tell us what you have in mind. We are not taking orders yet.", "お考えのことをお聞かせください。現在、ご注文は承っていません。")}</p>{contact("retailer", "Contact us about your shop", "店舗・法人のお問い合わせ")}</div>
 </article></div>'''
     return page('market-report.html', 'Japan’s capsule toy market: a guide for retailers | Tiny Finds Japan',
-                'A short, sourced guide to Japan’s capsule toy market for shops outside Japan: market size in yen and dollars, retail trends, and what to check before buying.', main, current='retailers', has_new=has_new, body=' data-look="pro"')
+                'A short, sourced guide to Japan’s capsule toy market for shops outside Japan: market size in yen and dollars, retail trends, and what to check before buying.', main, current='retailers', has_new=has_new, body=' data-look="pro"', ads=m.get('ads') is True)
 
 
 # ---------------------------------------------------------------- main
