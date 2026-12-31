@@ -1,102 +1,280 @@
 {
-  "figures": [
+  "published": "2026-12-31",
+  "updated": null,
+  "fx": {
+    "jpy_per_usd": 162.47,
+    "date": "2026-12-30",
+    "note": {
+      "en": "Midpoint of the ¥162.45–48 spot rate at 17:00 Tokyo time, published by the Bank of Japan",
+      "jp": "日本銀行公表の東京17時時点スポット・レート（162.45〜48円）の中間値"
+    },
+    "url": "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261230.pdf"
+  },
+  "series": [
     {
-      "publish": true,
-      "value": {
-        "en": "About ¥196 billion",
-        "jp": "約1,960億円"
+      "name": {
+        "en": "2024 survey",
+        "jp": "2024年度調査"
       },
-      "label": {
-        "en": "Estimated size of the capsule toy market in Japan, 2025 survey",
-        "jp": "日本国内のカプセルトイ市場の推計（2025年度調査）"
+      "jpy_100m": 1410
+    },
+    {
+      "name": {
+        "en": "2025 survey",
+        "jp": "2025年度調査"
       },
-      "facts": [
-        {
-          "name": {
-            "en": "Published by",
-            "jp": "調査主体"
-          },
-          "text": {
-            "en": "Japan Capsule Toy Association (JACTA), 19 February 2026",
-            "jp": "一般社団法人日本カプセルトイ協会（JACTA）、2026年2月19日発表"
-          }
-        },
-        {
-          "name": {
-            "en": "Covers",
-            "jp": "対象"
-          },
-          "text": {
-            "en": "Products made for capsule toy machines in Japan. Event merchandise and company originals sold in capsules are not included.",
-            "jp": "国内向けのカプセルトイマシン専用商品。イベント物販や企業オリジナル商品は含みません。"
-          }
-        },
-        {
-          "name": {
-            "en": "Method",
-            "jp": "方法"
-          },
-          "text": {
-            "en": "Interviews with makers. The association calculated the figure on a maker-shipment basis, using the total suggested retail prices reported by the 41 makers that replied and other sales information.",
-            "jp": "メーカーへのヒアリング。回答した41社のメーカー希望小売価格の合計と、その他の販売状況などを考慮し、製造元出荷ベースとして協会が算出しています。"
-          }
-        },
-        {
-          "name": {
-            "en": "Period",
-            "jp": "集計期間"
-          },
-          "text": {
-            "en": "The most recent year, which varies with each maker’s financial year",
-            "jp": "直近1年間（会計年度などにより、ヒアリング先ごとに異なります）"
-          }
-        },
-        {
-          "name": {
-            "en": "Previous survey",
-            "jp": "前回調査"
-          },
-          "text": {
-            "en": "¥141 billion in the 2024 survey, an increase of 39.0%",
-            "jp": "2024年度は1,410億円で、39.0％の増加"
-          }
-        }
-      ],
-      "note": {
-        "en": "This is the association’s own estimate for Japan. It is not a worldwide figure or a forecast of sales outside Japan. Figures from other companies may use different definitions.",
-        "jp": "協会独自の定義による日本国内の推計です。世界市場の規模や、日本国外での販売見込みを示すものではありません。ほかの企業が公表する数字とは、定義が異なる場合があります。"
-      },
-      "source": {
-        "label": {
-          "en": "Read the association’s release (Japanese)",
-          "jp": "協会の発表資料を見る"
-        },
-        "url": "https://prtimes.com/main/html/rd/p/000000001.000178228.html"
-      },
-      "checked": "2026-12-31"
+      "jpy_100m": 1960
     }
   ],
-  "points": [
+  "growth_in_source": 39.0,
+  "source": {
+    "label": {
+      "en": "Japan Capsule Toy Association, 2025 Capsule Toy Market Survey, 19 February 2026 (Japanese)",
+      "jp": "一般社団法人日本カプセルトイ協会「令和7年度（2025年）カプセルトイ市場動向調査 結果報告」2026年2月19日"
+    },
+    "url": "https://prtimes.com/main/html/rd/p/000000001.000178228.html",
+    "checked": "2026-12-31"
+  },
+  "scope": {
+    "en": "Estimate for Japan only, on a maker-shipment basis. Covers products made for capsule toy machines in Japan.",
+    "jp": "日本国内の推計（製造元出荷ベース）。国内向けのカプセルトイマシン専用商品が対象です。"
+  },
+  "definition": [
     {
-      "publish": true,
+      "name": {
+        "en": "Survey by",
+        "jp": "調査主体"
+      },
       "text": {
-        "en": "More than 900 specialist capsule toy shops were open across Japan on 31 January 2026, over 200 more than a year earlier.",
-        "jp": "カプセルトイ専門店は、2026年1月31日時点で全国に900店舗以上。前年度から200店舗以上増えました。"
+        "en": "Japan Capsule Toy Association (JACTA)",
+        "jp": "一般社団法人日本カプセルトイ協会（JACTA）"
       }
     },
     {
-      "publish": true,
+      "name": {
+        "en": "Covers",
+        "jp": "対象"
+      },
       "text": {
-        "en": "Products priced at ¥400 and ¥500 together held a 48.1% share in Japan.",
-        "jp": "国内では、400円と500円の商品のシェアが合わせて48.1％です。"
+        "en": "Products made for capsule toy machines in Japan. Event merchandise and company originals sold in capsule form are not included.",
+        "jp": "国内向けのカプセルトイマシン専用商品。カプセルトイの形で販売されたイベント物販や企業オリジナル商品は含みません。"
       }
     },
     {
-      "publish": true,
+      "name": {
+        "en": "Method",
+        "jp": "方法"
+      },
       "text": {
-        "en": "Women in their 20s and 30s remain the main buyers, while the range of ages and genders is widening.",
-        "jp": "中心となる購買層は20〜30代の女性ですが、年齢・性別を問わず広がっています。"
+        "en": "Interviews with makers. The association calculated the figure on a maker-shipment basis from the total suggested retail prices of the 41 makers that replied, together with other sales information.",
+        "jp": "メーカーへのヒアリング。回答した41社のメーカー希望小売価格の合計と、その他の販売状況などを考慮し、製造元出荷ベースとして協会が算出しています。"
       }
+    },
+    {
+      "name": {
+        "en": "Period",
+        "jp": "集計期間"
+      },
+      "text": {
+        "en": "The most recent year. The exact months differ by maker, for example with each financial year.",
+        "jp": "直近1年間。会計年度などにより、ヒアリング先ごとに異なります。"
+      }
+    }
+  ],
+  "summary": [
+    {
+      "kind": "fact",
+      "text": {
+        "en": "Japan’s capsule toy market was estimated at about ¥196 billion in the 2025 survey, up 39.0% from about ¥141 billion a year earlier.",
+        "jp": "日本国内のカプセルトイ市場は、2025年度調査で約1,960億円と推計されました。前回の約1,410億円から39.0％の増加です。"
+      }
+    },
+    {
+      "kind": "fact",
+      "text": {
+        "en": "Specialist shops are spreading. More than 900 were open across Japan at the end of January 2026.",
+        "jp": "専門店が増えています。2026年1月末時点で、全国に900店舗以上あります。"
+      }
+    },
+    {
+      "kind": "view",
+      "text": {
+        "en": "The figures show strong interest within Japan. They do not tell a shop overseas how much it will sell or earn, so we suggest starting with your own customers and a small, well-chosen range.",
+        "jp": "この数字は、日本国内の関心の高さを示すものです。海外の店舗での売上や利益を示すものではありません。まずはご自身のお客様に合わせて、少数の商品を選んで試すのがよいと考えます。"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "trends",
+      "title": {
+        "en": "Product and retail trends",
+        "jp": "商品と売り場の動き"
+      },
+      "rows": [
+        {
+          "kind": "fact",
+          "text": {
+            "en": "More than 900 specialist capsule toy shops were open on 31 January 2026, over 200 more than a year earlier. Most opened in large shopping centres, and street-level shops are increasing too.",
+            "jp": "カプセルトイ専門店は、2026年1月31日時点で全国に900店舗以上。前年度から200店舗以上増えました。大型商業施設への出店が中心ですが、路面店も増えています。"
+          }
+        },
+        {
+          "kind": "fact",
+          "text": {
+            "en": "There are now about 70 capsule toy makers in Japan.",
+            "jp": "国内のカプセルトイメーカーは、約70社に増えました。"
+          }
+        },
+        {
+          "kind": "fact",
+          "text": {
+            "en": "Unit prices are rising because of the weak yen and higher material and labour costs. Products at ¥400 and ¥500 together held a 48.1% share.",
+            "jp": "円安や材料費・人件費の上昇により、単価は上がる傾向にあります。400円と500円の商品を合わせたシェアは48.1％です。"
+          }
+        },
+        {
+          "kind": "fact",
+          "text": {
+            "en": "Machines that take 9 cm capsules have made larger figures and soft toys possible.",
+            "jp": "直径9cmのカプセルに対応したマシンが登場し、大型のフィギュアやぬいぐるみも商品化できるようになりました。"
+          }
+        },
+        {
+          "kind": "fact",
+          "text": {
+            "en": "Women in their 20s and 30s are still the main buyers, while the range of ages and genders is widening. Characters popular in the Heisei era, including Sanrio characters and Tamagotchi, sold well.",
+            "jp": "中心となる購買層は引き続き20〜30代の女性ですが、年齢・性別を問わず広がっています。サンリオやたまごっちなど、平成期のキャラクターも人気でした。"
+          }
+        },
+        {
+          "kind": "fact",
+          "text": {
+            "en": "Near popular sightseeing spots, visitors from overseas make up at least half of customers.",
+            "jp": "人気の観光地付近では、引き続き半数以上を訪日客が占めています。"
+          }
+        },
+        {
+          "kind": "view",
+          "text": {
+            "en": "Interest from visitors suggests that the appeal can travel. Buying a capsule toy on holiday in Japan is still different from buying one in a shop at home.",
+            "jp": "訪日客の関心の高さから、日本国外でも魅力が伝わる可能性はうかがえます。ただし、旅先で楽しむことと、自国の店舗で購入することは同じではありません。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "implications",
+      "title": {
+        "en": "What this could mean for shops outside Japan",
+        "jp": "海外の店舗にとっての意味"
+      },
+      "rows": [
+        {
+          "kind": "view",
+          "text": {
+            "en": "Start from the characters your customers already know. Recognition in Japan does not always carry over to other countries.",
+            "jp": "まずは、お客様がすでに知っているキャラクターから考えるのが現実的です。日本での知名度が、そのまま海外で通じるとは限りません。"
+          }
+        },
+        {
+          "kind": "view",
+          "text": {
+            "en": "Think about how you will present them. In Japan, part of the fun is turning the handle and not knowing which design you will get. A shop that sells opened items on a shelf offers something different.",
+            "jp": "見せ方も大切です。日本では、ハンドルを回し、何が出るか分からないことも楽しみのひとつです。中身を見せて棚に並べる場合は、別の楽しみ方になります。"
+          }
+        },
+        {
+          "kind": "view",
+          "text": {
+            "en": "Series change quickly, so a small first range with room to adjust is easier to manage than a large order of one line.",
+            "jp": "商品の入れ替わりが早いため、ひとつのシリーズを多く仕入れるよりも、少量から始めて見直すほうが管理しやすいと考えます。"
+          }
+        },
+        {
+          "kind": "open",
+          "text": {
+            "en": "We have no confirmed data on sell-through, retail margins or customer demand outside Japan.",
+            "jp": "日本国外での売れ行き、小売の利益率、需要について、確認できたデータはありません。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "considerations",
+      "title": {
+        "en": "What to check before you buy",
+        "jp": "仕入れの前に確認したいこと"
+      },
+      "rows": [
+        {
+          "kind": "view",
+          "text": {
+            "en": "Sourcing: whether an item can be supplied, in what quantity, and whether a repeat order is possible.",
+            "jp": "調達：商品を供給できるか、数量はどのくらいか、追加の仕入れができるか。"
+          }
+        },
+        {
+          "kind": "view",
+          "text": {
+            "en": "Rights: whether branded and character goods may be resold in your country, and what the maker allows.",
+            "jp": "権利：ブランド商品やキャラクター商品を、販売国で扱えるか。メーカーがどこまで認めているか。"
+          }
+        },
+        {
+          "kind": "view",
+          "text": {
+            "en": "Product safety and labelling: age guidance, small parts and the language or marks your country requires.",
+            "jp": "商品の安全と表示：対象年齢、小さな部品、販売国で必要な言語や表示。"
+          }
+        },
+        {
+          "kind": "view",
+          "text": {
+            "en": "Landed cost: shipping, insurance, import duty and sales tax, and movements in the exchange rate.",
+            "jp": "総費用：送料、保険、輸入時の関税・税金、為替の変動。"
+          }
+        },
+        {
+          "kind": "view",
+          "text": {
+            "en": "Stock: how you will handle slow sellers and the mix of designs in one series.",
+            "jp": "在庫：売れ残りや、シリーズ内のデザインの偏りにどう対応するか。"
+          }
+        },
+        {
+          "kind": "view",
+          "text": {
+            "en": "Local competition: shops and online sellers near you that already carry similar products.",
+            "jp": "現地の競合：似た商品をすでに扱っている店舗やオンライン販売者。"
+          }
+        },
+        {
+          "kind": "open",
+          "text": {
+            "en": "Rules and tax rates differ by country and product. We have not confirmed them for any market, so please check with your local authority or adviser.",
+            "jp": "規制や税率は、国や商品によって異なります。当方では、どの国についても確認していません。現地の当局や専門家にご確認ください。"
+          }
+        }
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "en": "The survey is an estimate for Japan. It is not a figure for the world, North America or Europe, and it is not a sales forecast for this project.",
+      "jp": "調査は日本国内の推計です。世界、北米、欧州の市場規模や、当企画の売上見込みを示すものではありません。"
+    },
+    {
+      "en": "It rests on one association’s survey. Makers’ own figures may use other definitions and periods, so we have not combined or compared them.",
+      "jp": "ひとつの協会の調査に基づいています。メーカーなどが公表する数字は定義や期間が異なる場合があるため、合算や比較はしていません。"
+    },
+    {
+      "en": "The US dollar amounts are for reference only. Both years use the same rate, so they do not show the market’s actual dollar value in each year.",
+      "jp": "米ドルの金額は参考です。両年に同じレートを使っているため、各年の実際のドル建ての市場規模を示すものではありません。"
+    },
+    {
+      "en": "This report is for general information. It is not investment, legal or tax advice.",
+      "jp": "本レポートは一般的な情報提供を目的としています。投資、法律、税務に関する助言ではありません。"
     }
   ]
 }

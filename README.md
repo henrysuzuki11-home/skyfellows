@@ -21,12 +21,16 @@ skyfellow-site/
 └── skyfellow-ogp.jpeg              ← OGP / LinkedIn share image (metadata only)
 ```
 
-Other pages: `insights.html`, `classic-cars/index.html`, and the Tiny Finds Japan pages in `collectibles/`.
+Other pages: `contact.html`, `insights.html`, `classic-cars/index.html`, and the Tiny Finds Japan pages in `collectibles/`.
 
 ### Tiny Finds Japan (`collectibles/`)
 - The HTML pages in `collectibles/` are generated. Edit the files in `_collectibles/` and run `python3 _collectibles/build.py`.
 - Item, journal and market updates are explained in `_collectibles/ADMIN.md` (Japanese).
 - `collectibles/style.css` and `collectibles/site.js` are edited by hand.
+
+### Contact page
+- `contact.html` with `contact.js`. It is **not connected to a receiver yet**: it says so, keeps Send off and points to the Google Forms.
+- The receiver is set in `contact-config.js`. Steps and sample server code are in `_contact/SETUP.md` (Japanese).
 
 ### Notes on photos
 - Only the two `*-profile-photo.jpeg` files are shown, once each, in the Profiles section.
@@ -42,7 +46,7 @@ Other pages: `insights.html`, `classic-cars/index.html`, and the Tiny Finds Japa
 
 - **Google Analytics 4** — Measurement ID `G-QJZBGP9JZZ`
 - **Google AdSense** — Publisher `ca-pub-5508289096424625` (head script only, no visible ad blocks)
-- **Google Forms** — separate EN/JP contact forms wired to the language toggle
+- **Google Forms** — separate EN/JP forms, linked from `contact.html` until its own receiver is connected
 - **LinkedIn** — public profile links on each member card
 
 ---
@@ -64,7 +68,7 @@ The home page content lives inside `index.html`. Open in any text editor.
 
 - **English text**: inside `<div class="en">` blocks
 - **Japanese text**: inside `<div class="jp">` blocks
-- **Contact form links**: search for `docs.google.com/forms`
+- **Contact form links**: in `contact.html` (search for `docs.google.com/forms`)
 - **Color tokens**: CSS variables defined in `:root { ... }` at the top of the `<style>` block
 
 ---
