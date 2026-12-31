@@ -6,6 +6,6 @@
 // This file is public. Never put passwords, keys or personal addresses here.
 // Use only an endpoint made for Skyfellow. Never reuse another company's endpoint.
 window.SKYFELLOW_CONTACT = {
-  endpoint: 'https://script.google.com/macros/s/AKfycbyxG5BbHcBc_CWcEYIPakgFAKO2W4dXcLTUCRsjc6ASOPGA9bxp2wkUOgT-Ly3VTPVI/exec',
+  endpoint: 'https://script.google.com/macros/s/AKfycbwt5GkaWSmz_lFv1uPmRZsJ9hK6D2QJPb2cpBiD468bhGFGil3wCJmpvKNyUdRMBLl1/exec',
   privacyUrl: 'privacy.html'
 };
