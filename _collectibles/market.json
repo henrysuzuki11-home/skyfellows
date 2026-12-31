@@ -1,0 +1,102 @@
+{
+  "figures": [
+    {
+      "publish": true,
+      "value": {
+        "en": "About ¥196 billion",
+        "jp": "約1,960億円"
+      },
+      "label": {
+        "en": "Estimated size of the capsule toy market in Japan, 2025 survey",
+        "jp": "日本国内のカプセルトイ市場の推計（2025年度調査）"
+      },
+      "facts": [
+        {
+          "name": {
+            "en": "Published by",
+            "jp": "調査主体"
+          },
+          "text": {
+            "en": "Japan Capsule Toy Association (JACTA), 19 February 2026",
+            "jp": "一般社団法人日本カプセルトイ協会（JACTA）、2026年2月19日発表"
+          }
+        },
+        {
+          "name": {
+            "en": "Covers",
+            "jp": "対象"
+          },
+          "text": {
+            "en": "Products made for capsule toy machines in Japan. Event merchandise and company originals sold in capsules are not included.",
+            "jp": "国内向けのカプセルトイマシン専用商品。イベント物販や企業オリジナル商品は含みません。"
+          }
+        },
+        {
+          "name": {
+            "en": "Method",
+            "jp": "方法"
+          },
+          "text": {
+            "en": "Interviews with makers. The association calculated the figure on a maker-shipment basis, using the total suggested retail prices reported by the 41 makers that replied and other sales information.",
+            "jp": "メーカーへのヒアリング。回答した41社のメーカー希望小売価格の合計と、その他の販売状況などを考慮し、製造元出荷ベースとして協会が算出しています。"
+          }
+        },
+        {
+          "name": {
+            "en": "Period",
+            "jp": "集計期間"
+          },
+          "text": {
+            "en": "The most recent year, which varies with each maker’s financial year",
+            "jp": "直近1年間（会計年度などにより、ヒアリング先ごとに異なります）"
+          }
+        },
+        {
+          "name": {
+            "en": "Previous survey",
+            "jp": "前回調査"
+          },
+          "text": {
+            "en": "¥141 billion in the 2024 survey, an increase of 39.0%",
+            "jp": "2024年度は1,410億円で、39.0％の増加"
+          }
+        }
+      ],
+      "note": {
+        "en": "This is the association’s own estimate for Japan. It is not a worldwide figure or a forecast of sales outside Japan. Figures from other companies may use different definitions.",
+        "jp": "協会独自の定義による日本国内の推計です。世界市場の規模や、日本国外での販売見込みを示すものではありません。ほかの企業が公表する数字とは、定義が異なる場合があります。"
+      },
+      "source": {
+        "label": {
+          "en": "Read the association’s release (Japanese)",
+          "jp": "協会の発表資料を見る"
+        },
+        "url": "https://prtimes.com/main/html/rd/p/000000001.000178228.html"
+      },
+      "checked": "2026-12-31"
+    }
+  ],
+  "points": [
+    {
+      "publish": true,
+      "text": {
+        "en": "More than 900 specialist capsule toy shops were open across Japan on 31 January 2026, over 200 more than a year earlier.",
+        "jp": "カプセルトイ専門店は、2026年1月31日時点で全国に900店舗以上。前年度から200店舗以上増えました。"
+      }
+    },
+    {
+      "publish": true,
+      "text": {
+        "en": "Products priced at ¥400 and ¥500 together held a 48.1% share in Japan.",
+        "jp": "国内では、400円と500円の商品のシェアが合わせて48.1％です。"
+      }
+    },
+    {
+      "publish": true,
+      "text": {
+        "en": "Women in their 20s and 30s remain the main buyers, while the range of ages and genders is widening.",
+        "jp": "中心となる購買層は20〜30代の女性ですが、年齢・性別を問わず広がっています。"
+      }
+    }
+  ]
+}

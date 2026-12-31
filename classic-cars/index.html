@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Classic Cars, coming soon | Skyfellow Initiative</title>
-<meta name="description" content="A Skyfellow Initiative theme in preparation, exploring classic car connections between New Zealand and Japan. Further details will be shared when available." />
+<title>Classic Cars Across Borders, coming soon | Skyfellow Initiative</title>
+<meta name="description" content="Exploring the stories, markets and possibilities of classic cars around the world. A Skyfellow Initiative project in preparation." />
 <link rel="canonical" href="https://skyfellow-initiative.com/classic-cars/" />
-<meta property="og:title" content="Classic Cars, coming soon | Skyfellow Initiative" />
-<meta property="og:description" content="A Skyfellow Initiative theme in preparation, exploring classic car connections between New Zealand and Japan. Further details will be shared when available." />
+<meta property="og:title" content="Classic Cars Across Borders, coming soon | Skyfellow Initiative" />
+<meta property="og:description" content="Exploring the stories, markets and possibilities of classic cars around the world. A Skyfellow Initiative project in preparation." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://skyfellow-initiative.com/classic-cars/" />
 <meta property="og:image" content="https://skyfellow-initiative.com/skyfellow-ogp.jpeg" />
@@ -121,16 +121,21 @@ section[id],#about{scroll-margin-top:64px}
 }
 
 .nav-a[aria-current]{color:var(--navy);font-weight:700}
-.cc-art{background:#3a4650}.cc-art img{width:100%;height:clamp(230px,46vw,560px);object-fit:cover;object-position:50% 70%}
-.cc{padding:56px 0 76px}
-.cc .status{display:inline-block;background:var(--navy);color:var(--white);font-weight:700;font-size:.92rem;border-radius:20px;padding:6px 16px;margin-bottom:18px}
-.cc h1{font-size:clamp(2.3rem,6vw,3.8rem);font-weight:800;color:var(--navy);letter-spacing:-.03em;line-height:1.08;margin-bottom:18px}
-.cc-g{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:start}
-.cc .big{font-size:clamp(1.15rem,2.2vw,1.45rem);color:var(--navy);line-height:1.55;margin-bottom:16px}
-.cc-side h2{font-size:1.2rem;color:var(--navy);margin-bottom:8px}.cc-side p{margin-bottom:18px}
-.cc-side{background:var(--sky-mist);border-radius:var(--r-lg);padding:30px}
-.cc .small{font-size:.88rem;color:var(--mist)}
-@media(max-width:860px){.cc-g{grid-template-columns:1fr;gap:32px}}
+.cc-hero{background:#17352c;color:#f4efe2;overflow:hidden}
+.cc-hero .container{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;min-height:min(600px,calc(100vh - 64px));padding-top:64px;padding-bottom:64px}
+.cc-hero h1{font-family:Georgia,"Times New Roman","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:400;font-size:clamp(2.6rem,6vw,4.7rem);line-height:1.08;letter-spacing:-.02em;margin-bottom:22px;text-wrap:balance}
+.lang-jp .cc-hero h1{font-size:clamp(2rem,4.3vw,3.4rem);line-height:1.4;letter-spacing:0}
+.nb{display:inline-block}
+.cc-hero .big{font-size:clamp(1.1rem,1.7vw,1.3rem);line-height:1.65;max-width:30em}
+.cc-hero .status{display:inline-block;border:1px solid rgba(244,239,226,.6);font-weight:600;font-size:.92rem;border-radius:20px;padding:5px 16px;margin-bottom:24px}
+.cc-hero img{width:120%;max-width:none;justify-self:start}
+.cc{padding:72px 0 84px}
+.cc h2{font-size:clamp(1.5rem,2.8vw,2.1rem);color:var(--navy);line-height:1.3;margin-bottom:12px}
+.cc h3{font-size:1.14rem;color:var(--navy);margin-bottom:6px}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin:32px 0 60px}
+.plans>div{border-top:2px solid #17352c;padding-top:18px}
+.cc-ask{background:var(--sky-mist);border-radius:var(--r-lg);padding:34px 38px}.cc-ask p{max-width:52em;margin-bottom:20px}
+@media(max-width:860px){.cc-hero .container{grid-template-columns:1fr;gap:36px;padding-top:44px;padding-bottom:0;min-height:0}.cc-hero img{width:min(520px,118%);margin-bottom:-38%}.plans{grid-template-columns:1fr;gap:28px}.cc-ask{padding:26px 22px}}
 @media(max-width:600px){.container{padding:0 18px}.brand-logo span{display:none}.ft{flex-direction:column;text-align:center}.ft-links{justify-content:center}}
 </style>
 </head>
@@ -177,21 +182,29 @@ section[id],#about{scroll-margin-top:64px}
 </header>
 
 <main>
-<div class="cc-art"><img src="classic-cars-illustration.svg" alt="Illustration of a red classic coupe on a coastal road between snow-capped mountains" width="1600" height="800" /></div>
-<section class="cc"><div class="container"><div class="cc-g">
+<div class="cc-hero"><div class="container">
   <div>
-    <span class="status"><span class="en">Coming soon</span><span class="jp" lang="ja">準備中</span></span>
-    <h1><span class="en">Classic Cars</span><span class="jp" lang="ja">クラシックカー</span></h1>
-    <p class="big"><span class="en">Exploring classic car connections between New Zealand and Japan.</span><span class="jp" lang="ja">ニュージーランドと日本をつなぐ、クラシックカーの企画です。</span></p>
-    <p><span class="en">We are looking into information, stories and potential opportunities. We will share more here when there is something to show.</span><span class="jp" lang="ja">情報や物語、将来の可能性について検討を進めています。ご紹介できる内容が整いましたら、このページでお知らせします。</span></p>
+    <p class="status"><span class="en">In preparation</span><span class="jp" lang="ja">準備中</span></p>
+    <h1><span class="en">Classic Cars Across Borders</span><span class="jp" lang="ja"><span class="nb">国境を越えて、</span><span class="nb">クラシックカーの</span><span class="nb">魅力を。</span></span></h1>
+    <p class="big"><span class="en">Exploring the stories, markets and possibilities of classic cars around the world.</span><span class="jp" lang="ja">世界のクラシックカーにまつわるストーリーや市場、事業の可能性を探ります。</span></p>
   </div>
-  <div class="cc-side">
+  <img src="dial.svg" alt="" width="800" height="800" />
+</div></div>
+<section class="cc"><div class="container">
+  <h2><span class="en">What we plan to share</span><span class="jp" lang="ja">ご紹介していく予定の内容</span></h2>
+  <p><span class="en">We are still researching this theme. Articles will appear on this page as they are ready.</span><span class="jp" lang="ja">現在、情報を集めている段階です。記事が整いしだい、このページでご紹介します。</span></p>
+  <div class="plans">
+    <div><h3><span class="en">Stories</span><span class="jp" lang="ja">ストーリー</span></h3><p><span class="en">The history and design of classic cars, and the people who look after them.</span><span class="jp" lang="ja">クラシックカーの歴史やデザイン、大切に乗り継ぐ人々の話。</span></p></div>
+    <div><h3><span class="en">Markets</span><span class="jp" lang="ja">市場</span></h3><p><span class="en">How classic cars are valued, bought and sold in different countries.</span><span class="jp" lang="ja">国や地域による、評価や売買のされ方の違い。</span></p></div>
+    <div><h3><span class="en">Possibilities</span><span class="jp" lang="ja">可能性</span></h3><p><span class="en">Business ideas that could connect owners, specialists and enthusiasts across borders.</span><span class="jp" lang="ja">オーナー、専門家、愛好家を、国境を越えてつなぐ事業のアイデア。</span></p></div>
+  </div>
+  <!-- ARTICLES: add a list here when the first article is ready (regional articles included). Do not add empty links. -->
+  <div class="cc-ask">
     <h2><span class="en">Get in touch</span><span class="jp" lang="ja">お問い合わせ</span></h2>
-    <p><span class="en">We have no vehicles or services to offer at this stage. If you have a question or an idea to share, please use Skyfellow’s general contact form and choose “Other”.</span><span class="jp" lang="ja">現時点でご案内できる車両やサービスはありません。ご質問やアイデアがございましたら、Skyfellow共通のお問い合わせフォームで「その他」を選んでお送りください。</span></p>
+    <p><span class="en">We have no vehicles or services to offer at this stage. If you have a question or an idea to share, please use the general contact form and choose “Other”.</span><span class="jp" lang="ja">現時点でご案内できる車両やサービスはありません。ご質問やアイデアがございましたら、お問い合わせフォームで「その他」を選んでお送りください。</span></p>
     <a class="btn btn-primary en" href="https://docs.google.com/forms/d/e/1FAIpQLSeTvJIHD_VzCS0k62BAvbBZLiiRW53IRxG9vadKLNTo1fCPhw/viewform?usp=header" target="_blank" rel="noopener noreferrer">Open the contact form</a><a class="btn btn-primary jp" href="https://docs.google.com/forms/d/e/1FAIpQLScNIMPz_OXVuIODatJYVQcRsLdIjaANQI_PssBytsn-0CDx2g/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer">お問い合わせフォームを開く</a>
-    <p class="small" style="margin:18px 0 0"><span class="en">The picture is an illustration and does not show a specific car.</span><span class="jp" lang="ja">画像はイラストです。特定の車両を示すものではありません。</span></p>
   </div>
-</div></div></section>
+</div></section>
 </main>
 
 <!-- FOOTER -->

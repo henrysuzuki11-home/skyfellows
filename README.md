@@ -1,6 +1,6 @@
 # Skyfellow Initiative — Website
 
-Bilingual (EN / JP) single-page website for the Skyfellow Initiative.
+Bilingual (EN / JP) website for the Skyfellow Initiative.
 Built for deployment on **GitHub Pages** with no external dependencies (Google Analytics, Google AdSense, and Google Forms excepted).
 
 ---
@@ -20,6 +20,13 @@ skyfellow-site/
 ├── skyfellow-bridge-concept.jpeg   ← Approach section supporting image
 └── skyfellow-ogp.jpeg              ← OGP / LinkedIn share image (metadata only)
 ```
+
+Other pages: `insights.html`, `classic-cars/index.html`, and the Tiny Finds Japan pages in `collectibles/`.
+
+### Tiny Finds Japan (`collectibles/`)
+- The HTML pages in `collectibles/` are generated. Edit the files in `_collectibles/` and run `python3 _collectibles/build.py`.
+- Item, journal and market updates are explained in `_collectibles/ADMIN.md` (Japanese).
+- `collectibles/style.css` and `collectibles/site.js` are edited by hand.
 
 ### Notes on photos
 - Only the two `*-profile-photo.jpeg` files are shown, once each, in the Profiles section.
@@ -53,7 +60,7 @@ For deployment to a custom domain (e.g. `skyfellow-initiative.com`), add a `CNAM
 
 ## Updating Content
 
-All content lives inside `index.html`. Open in any text editor.
+The home page content lives inside `index.html`. Open in any text editor.
 
 - **English text**: inside `<div class="en">` blocks
 - **Japanese text**: inside `<div class="jp">` blocks
@@ -64,7 +71,7 @@ All content lives inside `index.html`. Open in any text editor.
 
 ## Technical Notes
 
-- Pure static HTML/CSS/JS — GitHub Pages compatible, no build step.
+- Pure static HTML/CSS/JS — GitHub Pages compatible. The generated pages are committed, so nothing is built on the server.
 - Responsive: desktop, tablet, and mobile.
 - Default language: English. Toggle: EN / JP.
 - All external links open in a new tab (`target="_blank"` + `rel="noopener noreferrer"`).

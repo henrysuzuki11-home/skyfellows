@@ -1,0 +1,1507 @@
+{
+  "series": {
+    "banzai-cats": {
+      "maker": {
+        "en": "Stand Stones",
+        "jp": "スタンドストーンズ"
+      },
+      "line": {
+        "en": "Banzai Cats and Attention Cats Mejirushi Mascot",
+        "jp": "バンザイ猫ときをつけ猫のめじるしマスコット"
+      },
+      "designs": null,
+      "released_in_japan": {
+        "en": "November 2026",
+        "jp": "2026年11月"
+      },
+      "maker_age_guidance": null,
+      "maker_url": "https://stasto.co.jp/products_ss/banzaineko/",
+      "checked": "2026-12-31"
+    },
+    "zoo-zoo-zoo": {
+      "maker": {
+        "en": "Takara Tomy A.R.T.S.",
+        "jp": "タカラトミーアーツ"
+      },
+      "line": {
+        "en": "Zoo Zoo Zoo “Tsuitekune” Mejirushi Gacha Mascot",
+        "jp": "パンダの穴 Zoo Zoo Zoo「ついてく寝」めじるしガチャマスコット"
+      },
+      "designs": 9,
+      "released_in_japan": {
+        "en": "December 2026",
+        "jp": "2026年12月"
+      },
+      "maker_age_guidance": null,
+      "maker_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911873",
+      "checked": "2026-12-31"
+    },
+    "animal-crossing": {
+      "maker": {
+        "en": "Bandai",
+        "jp": "バンダイ"
+      },
+      "line": {
+        "en": "Animal Crossing Mejirushi Accessory",
+        "jp": "どうぶつの森 めじるしアクセサリー"
+      },
+      "designs": 7,
+      "released_in_japan": {
+        "en": "October 2026",
+        "jp": "2026年10月"
+      },
+      "maker_age_guidance": 6,
+      "maker_url": "https://gashapon.jp/products/detail.php?jan_code=4582770068412000",
+      "checked": "2026-12-31"
+    },
+    "super-mario-2": {
+      "maker": {
+        "en": "Bandai",
+        "jp": "バンダイ"
+      },
+      "line": {
+        "en": "Super Mario Mejirushi Accessory 2",
+        "jp": "スーパーマリオ めじるしアクセサリー2"
+      },
+      "designs": 8,
+      "released_in_japan": {
+        "en": "December 2025",
+        "jp": "2025年12月"
+      },
+      "maker_age_guidance": 6,
+      "maker_url": "https://gashapon.jp/products/detail.php?jan_code=4582769898242000",
+      "checked": "2026-12-31"
+    },
+    "pikmin": {
+      "maker": {
+        "en": "Takara Tomy A.R.T.S.",
+        "jp": "タカラトミーアーツ"
+      },
+      "line": {
+        "en": "Pikmin Linked Ring Charm",
+        "jp": "つながリングチャーム ピクミン"
+      },
+      "designs": 5,
+      "released_in_japan": {
+        "en": "November 2026",
+        "jp": "2026年11月"
+      },
+      "maker_age_guidance": null,
+      "maker_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904219",
+      "checked": "2026-12-31"
+    },
+    "powerpuff-girls": {
+      "maker": {
+        "en": "Takara Tomy A.R.T.S.",
+        "jp": "タカラトミーアーツ"
+      },
+      "line": {
+        "en": "The Powerpuff Girls Mejirushi Gacha Mascot",
+        "jp": "パワーパフガールズ めじるしガチャマスコット"
+      },
+      "designs": 5,
+      "released_in_japan": {
+        "en": "August 2026",
+        "jp": "2026年8月"
+      },
+      "maker_age_guidance": null,
+      "maker_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y091636",
+      "checked": "2026-12-31"
+    },
+    "dragon-ball-4": {
+      "maker": {
+        "en": "Bandai",
+        "jp": "バンダイ"
+      },
+      "line": {
+        "en": "Dragon Ball Mejirushi Accessory 4",
+        "jp": "ドラゴンボール めじるしアクセサリー4"
+      },
+      "designs": 5,
+      "released_in_japan": {
+        "en": "September 2026",
+        "jp": "2026年9月"
+      },
+      "maker_age_guidance": 15,
+      "maker_url": "https://gashapon.jp/products/detail.php?jan_code=4570118196569000",
+      "checked": "2026-12-31"
+    },
+    "k-on": {
+      "maker": {
+        "en": "Bandai",
+        "jp": "バンダイ"
+      },
+      "line": {
+        "en": "K-ON! Mejirushi Accessory",
+        "jp": "けいおん！ めじるしアクセサリー"
+      },
+      "designs": 5,
+      "released_in_japan": {
+        "en": "December 2026",
+        "jp": "2026年12月"
+      },
+      "maker_age_guidance": 15,
+      "maker_url": "https://gashapon.jp/products/detail.php?jan_code=4582770095289000",
+      "checked": "2026-12-31"
+    },
+    "hoppe-chan": {
+      "maker": {
+        "en": "Bandai",
+        "jp": "バンダイ"
+      },
+      "line": {
+        "en": "Hoppe-chan Mejirushi Accessory",
+        "jp": "ほっぺちゃん めじるしアクセサリー"
+      },
+      "designs": 7,
+      "released_in_japan": {
+        "en": "May 2025, reissued December 2026",
+        "jp": "2025年5月（2026年12月に再販）"
+      },
+      "maker_age_guidance": 15,
+      "maker_url": "https://gashapon.jp/products/detail.php?jan_code=4582769810268000",
+      "checked": "2026-12-31"
+    },
+    "sanrio-charm-2": {
+      "maker": {
+        "en": "Takara Tomy A.R.T.S.",
+        "jp": "タカラトミーアーツ"
+      },
+      "line": {
+        "en": "Sanrio Characters Friends Charm Aurora Mix 2",
+        "jp": "サンリオキャラクターズ なかよしチャームオーロラMIX2"
+      },
+      "designs": 8,
+      "released_in_japan": {
+        "en": "December 2026",
+        "jp": "2026年12月"
+      },
+      "maker_age_guidance": null,
+      "maker_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910616",
+      "checked": "2026-12-31"
+    }
+  },
+  "products": [
+    {
+      "id": "TFJ-001",
+      "slug": "attention-cat-ginger",
+      "old_anchor": "ginger-cat",
+      "publish": true,
+      "status": "introducing",
+      "category": "animals",
+      "name": {
+        "en": "Attention cat, ginger tabby",
+        "jp": "きをつけ猫（茶トラ）"
+      },
+      "series": "banzai-cats",
+      "series_label": {
+        "en": "Banzai Cats and Attention Cats",
+        "jp": "バンザイ猫ときをつけ猫"
+      },
+      "summary": {
+        "en": "Stands perfectly straight, eyes closed, completely at peace with it.",
+        "jp": "背すじをまっすぐ伸ばし、目を閉じておだやかに立つ茶トラ猫。"
+      },
+      "detail": [
+        {
+          "en": "This cat stands to attention with its paws at its sides. The orange stripes carry on down to its feet.",
+          "jp": "両手を体の横につけて、きちんと起立。オレンジ色のしま模様が足元まで続きます。"
+        },
+        {
+          "en": "The cats come from a collaboration between capsule toy maker Stand Stones and the sculpting studio Neko Jizo. They are original animal figures, not anime characters.",
+          "jp": "カプセルトイメーカーのスタンドストーンズと、造形工房「猫地蔵」のコラボ商品です。アニメのキャラクターではなく、オリジナルの動物造形です。"
+        }
+      ],
+      "photos": [
+        {
+          "file": "attention-cat-ginger-07.jpg",
+          "cut": "attention-cat-ginger-07-cut.webp",
+          "alt": "Orange-striped cat charm standing upright with a cream belly and closed eyes"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-002",
+      "slug": "sleepy-bulldog",
+      "old_anchor": "sleepy-bulldog",
+      "publish": true,
+      "status": "introducing",
+      "category": "animals",
+      "name": {
+        "en": "Sleepy bulldog",
+        "jp": "居眠りブルドッグ"
+      },
+      "series": "zoo-zoo-zoo",
+      "series_label": {
+        "en": "Zoo Zoo Zoo",
+        "jp": "Zoo Zoo Zoo"
+      },
+      "summary": {
+        "en": "Slumped forward and fast asleep, with tiny paw pads on show.",
+        "jp": "前かがみでぐっすり。小さな肉球まで見える造形です。"
+      },
+      "detail": [
+        {
+          "en": "The creased face, lowered head and outstretched paws do all the work here.",
+          "jp": "しわの寄った顔、うつむいた頭、投げ出した足。眠たさが伝わる造形です。"
+        },
+        {
+          "en": "Zoo Zoo Zoo is an animal series from Takara Tomy A.R.T.S.’ Panda no Ana line. This design comes from its sleep theme.",
+          "jp": "「Zoo Zoo Zoo」は、タカラトミーアーツ「パンダの穴」の動物シリーズ。眠る動物をテーマにした商品のひとつです。"
+        }
+      ],
+      "photos": [
+        {
+          "file": "sleepy-bulldog-10.jpg",
+          "cut": "sleepy-bulldog-10-cut.webp",
+          "alt": "Brown and white bulldog charm asleep sitting up, black paw pads showing"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-003",
+      "slug": "banzai-cat",
+      "old_anchor": "banzai-cat",
+      "publish": true,
+      "status": "introducing",
+      "category": "animals",
+      "name": {
+        "en": "Banzai cat, orange and white",
+        "jp": "バンザイ猫（茶色と白）"
+      },
+      "series": "banzai-cats",
+      "series_label": {
+        "en": "Banzai Cats and Attention Cats",
+        "jp": "バンザイ猫ときをつけ猫"
+      },
+      "summary": {
+        "en": "Both paws up and mouth wide open. The exact coat name is still being checked.",
+        "jp": "両手を上げて大きく口を開けた猫。毛柄の正式名は確認中です。"
+      },
+      "detail": [
+        {
+          "en": "Banzai is the pose you make when you throw both hands in the air to celebrate. You can see the pink paw pads.",
+          "jp": "うれしいときの「バンザイ」のポーズ。ピンクの肉球もよく見えます。"
+        },
+        {
+          "en": "The cats come from a collaboration between capsule toy maker Stand Stones and the sculpting studio Neko Jizo. They are original animal figures, not anime characters.",
+          "jp": "カプセルトイメーカーのスタンドストーンズと、造形工房「猫地蔵」のコラボ商品です。アニメのキャラクターではなく、オリジナルの動物造形です。"
+        }
+      ],
+      "photos": [
+        {
+          "file": "banzai-cat-05.jpg",
+          "cut": "banzai-cat-05-cut.webp",
+          "alt": "White and orange cat charm with both paws raised and mouth open"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-004",
+      "slug": "attention-cat-tabby",
+      "old_anchor": "tabby-cat",
+      "publish": true,
+      "status": "introducing",
+      "category": "animals",
+      "name": {
+        "en": "Attention cat, brown tabby and white",
+        "jp": "きをつけ猫（キジ白）"
+      },
+      "series": "banzai-cats",
+      "series_label": {
+        "en": "Banzai Cats and Attention Cats",
+        "jp": "バンザイ猫ときをつけ猫"
+      },
+      "summary": {
+        "en": "A formal pose with a very natural cat face.",
+        "jp": "かしこまった姿勢と、本物の猫らしい表情の組み合わせ。"
+      },
+      "detail": [
+        {
+          "en": "A slim cat with a white front and a dark tabby back, looking straight ahead.",
+          "jp": "白いおなかと濃いしま模様の背中。まっすぐ前を見つめる、すらりとした猫です。"
+        },
+        {
+          "en": "The cats come from a collaboration between capsule toy maker Stand Stones and the sculpting studio Neko Jizo. They are original animal figures, not anime characters.",
+          "jp": "カプセルトイメーカーのスタンドストーンズと、造形工房「猫地蔵」のコラボ商品です。アニメのキャラクターではなく、オリジナルの動物造形です。"
+        }
+      ],
+      "photos": [
+        {
+          "file": "attention-cat-tabby-06.jpg",
+          "cut": "attention-cat-tabby-06-cut.webp",
+          "alt": "Brown tabby and white cat charm standing upright with paws at its sides"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-005",
+      "slug": "animal-crossing-raymond",
+      "old_anchor": "raymond",
+      "publish": true,
+      "status": "introducing",
+      "category": "games",
+      "name": {
+        "en": "Raymond",
+        "jp": "ジャック"
+      },
+      "series": "animal-crossing",
+      "series_label": {
+        "en": "Animal Crossing",
+        "jp": "どうぶつの森"
+      },
+      "summary": {
+        "en": "The smug office cat, with glasses, waistcoat and tie.",
+        "jp": "メガネにベスト、ネクタイ姿の住民。"
+      },
+      "detail": [
+        {
+          "en": "Raymond has one yellow eye and one green eye behind his glasses. He first appeared in Animal Crossing: New Horizons.",
+          "jp": "メガネの奥は、左右で色の違う目。「あつまれ どうぶつの森」で初登場した住民です。"
+        },
+        {
+          "en": "Animal Crossing began in Japan in 2001 as a Nintendo 64 game about everyday life among animal neighbours.",
+          "jp": "「どうぶつの森」は、動物の住民たちとの暮らしを楽しむゲームとして、2001年に日本でNINTENDO64向けに始まりました。"
+        }
+      ],
+      "photos": [
+        {
+          "file": "animal-crossing-raymond-02.jpg",
+          "cut": "animal-crossing-raymond-02-cut.webp",
+          "alt": "Grey cat charm with black glasses, waistcoat and tie"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-006",
+      "slug": "animal-crossing-apollo",
+      "old_anchor": "apollo",
+      "publish": true,
+      "status": "introducing",
+      "category": "games",
+      "name": {
+        "en": "Apollo",
+        "jp": "アポロ"
+      },
+      "series": "animal-crossing",
+      "series_label": {
+        "en": "Animal Crossing",
+        "jp": "どうぶつの森"
+      },
+      "summary": {
+        "en": "A cool-headed eagle in a dark jacket.",
+        "jp": "黒いジャケットを着た、クールなワシの住民。"
+      },
+      "detail": [
+        {
+          "en": "Apollo is modelled on a bald eagle, with a white head, yellow beak and dark jacket.",
+          "jp": "ハクトウワシをモチーフにした住民。白い頭と黄色いくちばし、濃い色のジャケットが目印です。"
+        },
+        {
+          "en": "Animal Crossing began in Japan in 2001 as a Nintendo 64 game about everyday life among animal neighbours.",
+          "jp": "「どうぶつの森」は、動物の住民たちとの暮らしを楽しむゲームとして、2001年に日本でNINTENDO64向けに始まりました。"
+        }
+      ],
+      "photos": [
+        {
+          "file": "animal-crossing-apollo-13.jpg",
+          "cut": "animal-crossing-apollo-13-cut.webp",
+          "alt": "Eagle charm with white head, yellow beak and dark jacket"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-007",
+      "slug": "animal-crossing-goldie",
+      "old_anchor": "goldie",
+      "publish": true,
+      "status": "introducing",
+      "category": "games",
+      "name": {
+        "en": "Goldie",
+        "jp": "キャラメル"
+      },
+      "series": "animal-crossing",
+      "series_label": {
+        "en": "Animal Crossing",
+        "jp": "どうぶつの森"
+      },
+      "summary": {
+        "en": "A gentle dog villager in a patterned top.",
+        "jp": "柄入りの服を着た、やさしい表情の犬の住民。"
+      },
+      "detail": [
+        {
+          "en": "Goldie is known as Caramel in Japan. This charm has floppy ears and a crisscross-patterned top.",
+          "jp": "英語版の名前は「Goldie」。たれた耳と、格子柄の服が特徴です。"
+        },
+        {
+          "en": "Animal Crossing began in Japan in 2001 as a Nintendo 64 game about everyday life among animal neighbours.",
+          "jp": "「どうぶつの森」は、動物の住民たちとの暮らしを楽しむゲームとして、2001年に日本でNINTENDO64向けに始まりました。"
+        }
+      ],
+      "photos": [
+        {
+          "file": "animal-crossing-goldie-14.jpg",
+          "cut": "animal-crossing-goldie-14-cut.webp",
+          "alt": "Golden dog charm in a green and orange patterned top"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-008",
+      "slug": "super-mario-toad",
+      "old_anchor": "toad",
+      "publish": true,
+      "status": "introducing",
+      "category": "games",
+      "name": {
+        "en": "Toad",
+        "jp": "キノピオ"
+      },
+      "series": "super-mario-2",
+      "series_label": {
+        "en": "Super Mario",
+        "jp": "スーパーマリオ"
+      },
+      "summary": {
+        "en": "Arms out, mid-greeting, under a spotted mushroom cap.",
+        "jp": "両手を広げてごあいさつ。おなじみのキノコ頭です。"
+      },
+      "detail": [
+        {
+          "en": "Toad is a resident of the Mushroom Kingdom and a regular friend of Mario.",
+          "jp": "キノコ王国の住民で、マリオの仲間としておなじみです。"
+        },
+        {
+          "en": "Super Mario Bros. came out in Japan in 1985 and introduced the Mushroom Kingdom.",
+          "jp": "「スーパーマリオブラザーズ」は1985年に日本で発売され、キノコ王国の冒険が始まりました。"
+        }
+      ],
+      "photos": [
+        {
+          "file": "super-mario-toad-03.jpg",
+          "cut": "super-mario-toad-03-cut.webp",
+          "alt": "Toad charm with red-spotted cap, blue vest and open arms"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-009",
+      "slug": "super-mario-goomba",
+      "old_anchor": "goomba",
+      "publish": true,
+      "status": "introducing",
+      "category": "games",
+      "name": {
+        "en": "Goomba on brick blocks",
+        "jp": "クリボーとレンガブロック"
+      },
+      "series": "super-mario-2",
+      "series_label": {
+        "en": "Super Mario",
+        "jp": "スーパーマリオ"
+      },
+      "summary": {
+        "en": "Two familiar pieces of the game world stacked into one.",
+        "jp": "ゲームでおなじみの2つを積み重ねたデザイン。"
+      },
+      "detail": [
+        {
+          "en": "Goombas are among the first opponents players meet in Super Mario Bros.",
+          "jp": "クリボーは「スーパーマリオブラザーズ」の序盤に登場する、おなじみの敵キャラクターです。"
+        },
+        {
+          "en": "Super Mario Bros. came out in Japan in 1985 and introduced the Mushroom Kingdom.",
+          "jp": "「スーパーマリオブラザーズ」は1985年に日本で発売され、キノコ王国の冒険が始まりました。"
+        }
+      ],
+      "photos": [
+        {
+          "file": "super-mario-goomba-04.jpg",
+          "cut": "super-mario-goomba-04-cut.webp",
+          "alt": "Brown Goomba charm standing on a brick block base"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-010",
+      "slug": "pikmin-linked-charm",
+      "old_anchor": "winged-pikmin",
+      "publish": true,
+      "status": "introducing",
+      "category": "games",
+      "name": {
+        "en": "Winged Pikmin, linked",
+        "jp": "羽ピクミン（連なりチャーム）"
+      },
+      "series": "pikmin",
+      "series_label": {
+        "en": "Pikmin",
+        "jp": "ピクミン"
+      },
+      "summary": {
+        "en": "Three small Pikmin in a chain, as if following a leader.",
+        "jp": "3匹が連なり、リーダーについていくように見えるチャーム。"
+      },
+      "detail": [
+        {
+          "en": "Each figure has small white wings, and the links between them carry flower and leaf shapes.",
+          "jp": "小さな白い羽がついた3匹を、花や葉の形のパーツがつないでいます。"
+        },
+        {
+          "en": "Pikmin started on the Nintendo GameCube in 2001. The flying, pink Winged Pikmin joined in Pikmin 3.",
+          "jp": "「ピクミン」は2001年にニンテンドーゲームキューブで始まりました。空を飛ぶ羽ピクミンは「ピクミン3」で登場しました。"
+        }
+      ],
+      "photos": [
+        {
+          "file": "pikmin-linked-charm-09.jpg",
+          "cut": "pikmin-linked-charm-09-cut.webp",
+          "alt": "Three pink Winged Pikmin linked in a chain on a wooden surface"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-011",
+      "slug": "powerpuff-girls-buttercup",
+      "old_anchor": "buttercup",
+      "publish": true,
+      "status": "introducing",
+      "category": "anime",
+      "name": {
+        "en": "Buttercup",
+        "jp": "バターカップ"
+      },
+      "series": "powerpuff-girls",
+      "series_label": {
+        "en": "The Powerpuff Girls",
+        "jp": "パワーパフ ガールズ"
+      },
+      "summary": {
+        "en": "Mid-flight, with a determined look.",
+        "jp": "きりっとした表情で飛ぶポーズ。"
+      },
+      "detail": [
+        {
+          "en": "Buttercup is the toughest of the three superpowered sisters, in her usual green.",
+          "jp": "3姉妹の中でいちばん負けん気の強いバターカップ。いつもの緑の服で飛んでいます。"
+        },
+        {
+          "en": "The Powerpuff Girls is an American animated series that began on Cartoon Network in 1998.",
+          "jp": "「パワーパフ ガールズ」は、1998年にカートゥーン ネットワークで始まったアメリカのアニメです。"
+        }
+      ],
+      "photos": [
+        {
+          "file": "powerpuff-girls-buttercup-08.jpg",
+          "cut": null,
+          "alt": "Buttercup charm in a flying pose with black hair and green eyes"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-012",
+      "slug": "dragon-ball-capsule",
+      "old_anchor": "hoi-poi-capsule",
+      "publish": true,
+      "status": "introducing",
+      "category": "anime",
+      "name": {
+        "en": "Hoi-Poi Capsule No. 9",
+        "jp": "ホイポイカプセル No.9"
+      },
+      "series": "dragon-ball-4",
+      "series_label": {
+        "en": "Dragon Ball",
+        "jp": "ドラゴンボール"
+      },
+      "summary": {
+        "en": "A charm of an object, not a character: the story’s pocket-sized storage capsule.",
+        "jp": "キャラクターではなく、作中の道具をモチーフにしたチャーム。"
+      },
+      "detail": [
+        {
+          "en": "In the story, a capsule like this can hold something as large as a vehicle. The label is marked 9.",
+          "jp": "作中では、乗り物のような大きなものまで収納できるカプセル。ラベルには「9」と書かれています。"
+        },
+        {
+          "en": "Dragon Ball began as a manga by Akira Toriyama in 1984.",
+          "jp": "「ドラゴンボール」は、鳥山明さんの漫画として1984年に始まりました。"
+        }
+      ],
+      "photos": [
+        {
+          "file": "dragon-ball-capsule-11.jpg",
+          "cut": "dragon-ball-capsule-11-cut.webp",
+          "alt": "White capsule-shaped charm with a blue label marked 9"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-013",
+      "slug": "dragon-ball-senzu-jar",
+      "old_anchor": "senzu-jar",
+      "publish": true,
+      "status": "introducing",
+      "category": "anime",
+      "name": {
+        "en": "Senzu bean jar",
+        "jp": "仙豆の壺"
+      },
+      "series": "dragon-ball-4",
+      "series_label": {
+        "en": "Dragon Ball",
+        "jp": "ドラゴンボール"
+      },
+      "summary": {
+        "en": "The jar that holds the story’s restorative beans. Not edible.",
+        "jp": "作中で体力を回復する豆の壺。食べ物ではありません。"
+      },
+      "detail": [
+        {
+          "en": "The red characters on the label read “Senzu”, the bean that restores a fighter’s strength in the story.",
+          "jp": "赤い文字で「仙豆」と書かれた壺。作中では、食べると体力が回復する豆です。"
+        },
+        {
+          "en": "Dragon Ball began as a manga by Akira Toriyama in 1984.",
+          "jp": "「ドラゴンボール」は、鳥山明さんの漫画として1984年に始まりました。"
+        }
+      ],
+      "photos": [
+        {
+          "file": "dragon-ball-senzu-jar-12.jpg",
+          "cut": "dragon-ball-senzu-jar-12-cut.webp",
+          "alt": "Reddish-brown jar charm with a diamond label in Japanese"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-014",
+      "slug": "k-on-yui",
+      "old_anchor": "yui",
+      "publish": true,
+      "status": "introducing",
+      "category": "anime",
+      "name": {
+        "en": "Yui Hirasawa",
+        "jp": "平沢 唯"
+      },
+      "series": "k-on",
+      "series_label": {
+        "en": "K-ON!",
+        "jp": "けいおん！"
+      },
+      "summary": {
+        "en": "The band’s cheerful guitarist, with her hair clips.",
+        "jp": "ヘアピンが目印の、明るいギター担当。"
+      },
+      "detail": [
+        {
+          "en": "Yui joins the club as a beginner and becomes its guitarist and singer.",
+          "jp": "初心者として入部し、ギターとボーカルを担当します。"
+        },
+        {
+          "en": "K-ON! follows a high school light music club. The television anime by Kyoto Animation began in 2009.",
+          "jp": "「けいおん！」は高校の軽音部を描いた作品で、京都アニメーション制作のテレビアニメは2009年に始まりました。"
+        }
+      ],
+      "photos": [
+        {
+          "file": "k-on-yui-22.jpg",
+          "cut": null,
+          "alt": "Yui Hirasawa charm with brown bob in a clear pouch"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-015",
+      "slug": "k-on-ritsu",
+      "old_anchor": "ritsu",
+      "publish": true,
+      "status": "introducing",
+      "category": "anime",
+      "name": {
+        "en": "Ritsu Tainaka",
+        "jp": "田井中 律"
+      },
+      "series": "k-on",
+      "series_label": {
+        "en": "K-ON!",
+        "jp": "けいおん！"
+      },
+      "summary": {
+        "en": "The drummer, recognisable by her yellow headband.",
+        "jp": "黄色いカチューシャが目印のドラム担当。"
+      },
+      "detail": [
+        {
+          "en": "Ritsu is the club president and the band’s energetic drummer.",
+          "jp": "軽音部の部長で、元気いっぱいのドラム担当です。"
+        },
+        {
+          "en": "K-ON! follows a high school light music club. The television anime by Kyoto Animation began in 2009.",
+          "jp": "「けいおん！」は高校の軽音部を描いた作品で、京都アニメーション制作のテレビアニメは2009年に始まりました。"
+        }
+      ],
+      "photos": [
+        {
+          "file": "k-on-ritsu-24.jpg",
+          "cut": null,
+          "alt": "Ritsu Tainaka charm with yellow headband in a clear pouch, front view"
+        },
+        {
+          "file": "k-on-ritsu-23.jpg",
+          "cut": null,
+          "alt": "Ritsu Tainaka charm tilted to one side in a clear pouch"
+        },
+        {
+          "file": "k-on-ritsu-26.jpg",
+          "cut": null,
+          "alt": "Ritsu Tainaka charm in a clear pouch, wider view"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-016",
+      "slug": "k-on-mio",
+      "old_anchor": "mio",
+      "publish": true,
+      "status": "introducing",
+      "category": "anime",
+      "name": {
+        "en": "Mio Akiyama",
+        "jp": "秋山 澪"
+      },
+      "series": "k-on",
+      "series_label": {
+        "en": "K-ON!",
+        "jp": "けいおん！"
+      },
+      "summary": {
+        "en": "The band’s shy bassist, with long dark hair.",
+        "jp": "長い黒髪の、恥ずかしがりやなベース担当。"
+      },
+      "detail": [
+        {
+          "en": "Mio plays bass and sings. She is thoughtful, and easily embarrassed.",
+          "jp": "ベースとボーカルを担当。まじめで、少し恥ずかしがりやです。"
+        },
+        {
+          "en": "K-ON! follows a high school light music club. The television anime by Kyoto Animation began in 2009.",
+          "jp": "「けいおん！」は高校の軽音部を描いた作品で、京都アニメーション制作のテレビアニメは2009年に始まりました。"
+        }
+      ],
+      "photos": [
+        {
+          "file": "k-on-mio-29.jpg",
+          "cut": null,
+          "alt": "Mio Akiyama charm with long black hair in a clear pouch, close view"
+        },
+        {
+          "file": "k-on-mio-25.jpg",
+          "cut": null,
+          "alt": "Mio Akiyama charm standing in a clear pouch"
+        },
+        {
+          "file": "k-on-mio-28.jpg",
+          "cut": null,
+          "alt": "Mio Akiyama charm tilted to one side in a clear pouch"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-017",
+      "slug": "k-on-azusa",
+      "old_anchor": "azusa",
+      "publish": true,
+      "status": "introducing",
+      "category": "anime",
+      "name": {
+        "en": "Azusa Nakano",
+        "jp": "中野 梓"
+      },
+      "series": "k-on",
+      "series_label": {
+        "en": "K-ON!",
+        "jp": "けいおん！"
+      },
+      "summary": {
+        "en": "The younger guitarist, with dark twin tails.",
+        "jp": "ツインテールの後輩ギター担当。"
+      },
+      "detail": [
+        {
+          "en": "Azusa joins the club later than the others and takes practice seriously.",
+          "jp": "あとから入部した後輩で、練習熱心なギター担当です。"
+        },
+        {
+          "en": "K-ON! follows a high school light music club. The television anime by Kyoto Animation began in 2009.",
+          "jp": "「けいおん！」は高校の軽音部を描いた作品で、京都アニメーション制作のテレビアニメは2009年に始まりました。"
+        }
+      ],
+      "photos": [
+        {
+          "file": "k-on-azusa-27.jpg",
+          "cut": null,
+          "alt": "Azusa Nakano charm with dark twin tails in a clear pouch"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-018",
+      "slug": "hoppe-chan-purple",
+      "old_anchor": "hoppe-chan-purple",
+      "publish": true,
+      "status": "introducing",
+      "category": "kawaii",
+      "name": {
+        "en": "Hoppe-chan, purple with pink bow",
+        "jp": "ほっぺちゃん（紫・ピンクのリボン）"
+      },
+      "series": "hoppe-chan",
+      "series_label": {
+        "en": "Hoppe-chan",
+        "jp": "ほっぺちゃん"
+      },
+      "summary": {
+        "en": "Translucent violet, a sparkling bow and round cheeks.",
+        "jp": "透明感のある紫に、きらきらのリボンと丸いほっぺ。"
+      },
+      "detail": [
+        {
+          "en": "A see-through violet body with a glittery deep pink bow, photographed in its clear pouch.",
+          "jp": "透き通った紫のボディに、きらきらした濃いピンクのリボン。透明な袋に入った状態で撮影しました。"
+        },
+        {
+          "en": "Hoppe-chan is a mascot from the Japanese accessory brand Sun Hoseki, known for its whipped-cream shape and round cheeks.",
+          "jp": "ほっぺちゃんは、サン宝石から生まれたマスコット。ホイップクリームのような形と丸いほっぺが特徴です。"
+        }
+      ],
+      "photos": [
+        {
+          "file": "hoppe-chan-purple-19.jpg",
+          "cut": null,
+          "alt": "Purple Hoppe-chan charm with pink bow in a clear pouch"
+        },
+        {
+          "file": "hoppe-chan-purple-20.jpg",
+          "cut": null,
+          "alt": "Purple Hoppe-chan charm with pink bow, second view"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-019",
+      "slug": "hoppe-chan-pink",
+      "old_anchor": "hoppe-chan-pink",
+      "publish": true,
+      "status": "introducing",
+      "category": "kawaii",
+      "name": {
+        "en": "Hoppe-chan, pink with yellow bow",
+        "jp": "ほっぺちゃん（ピンク・黄色のリボン）"
+      },
+      "series": "hoppe-chan",
+      "series_label": {
+        "en": "Hoppe-chan",
+        "jp": "ほっぺちゃん"
+      },
+      "summary": {
+        "en": "Looks magenta here because of the blue light in the photo.",
+        "jp": "写真では青い照明の影響で、赤紫に見えています。"
+      },
+      "detail": [
+        {
+          "en": "The bow is yellow. The body is pink, though the blue light in this photo makes it look closer to magenta.",
+          "jp": "黄色いリボンが目印。本体はピンクですが、写真では青い照明のため赤紫に近く見えます。"
+        },
+        {
+          "en": "Hoppe-chan is a mascot from the Japanese accessory brand Sun Hoseki, known for its whipped-cream shape and round cheeks.",
+          "jp": "ほっぺちゃんは、サン宝石から生まれたマスコット。ホイップクリームのような形と丸いほっぺが特徴です。"
+        }
+      ],
+      "photos": [
+        {
+          "file": "hoppe-chan-pink-01.jpg",
+          "cut": null,
+          "alt": "Pink Hoppe-chan charm with yellow bow in a clear pouch"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-020",
+      "slug": "pochacco",
+      "old_anchor": "pochacco",
+      "publish": true,
+      "status": "introducing",
+      "category": "kawaii",
+      "name": {
+        "en": "Pochacco, clear body",
+        "jp": "ポチャッコ（クリア）"
+      },
+      "series": "sanrio-charm-2",
+      "series_label": {
+        "en": "Sanrio characters",
+        "jp": "サンリオキャラクターズ"
+      },
+      "summary": {
+        "en": "See-through body, black ears, ball chain. The exact version is still being checked.",
+        "jp": "透明なボディに黒い耳。バージョンの詳細は確認中です。"
+      },
+      "detail": [
+        {
+          "en": "The clear body lets the light through. A small yellow piece shares the pouch.",
+          "jp": "光を通す透明なボディ。袋の中には、黄色い小さなパーツも入っています。"
+        },
+        {
+          "en": "Pochacco is a puppy character created by Sanrio in 1989. Clear charms like this come in more than one finish, and we have not confirmed which this is.",
+          "jp": "ポチャッコは、1989年にサンリオから生まれた子犬のキャラクターです。クリアタイプには複数の仕上げがあり、どれにあたるかは確認中です。"
+        }
+      ],
+      "photos": [
+        {
+          "file": "pochacco-21.jpg",
+          "cut": null,
+          "alt": "Transparent Pochacco charm with black ears and a ball chain in a clear pouch"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-021",
+      "slug": null,
+      "old_anchor": null,
+      "publish": true,
+      "status": "introducing",
+      "category": null,
+      "name": {
+        "en": "Amber, round head",
+        "jp": "こはく色・丸い頭"
+      },
+      "series": null,
+      "series_label": null,
+      "summary": {
+        "en": "Translucent amber, small limbs, a straight-line mouth.",
+        "jp": "透明感のあるこはく色。小さな手足と一文字の口。"
+      },
+      "detail": [],
+      "photos": [
+        {
+          "file": "unidentified-amber-15.jpg",
+          "cut": null,
+          "alt": "Translucent amber round-headed charm with blue-outlined eyes"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-022",
+      "slug": null,
+      "old_anchor": null,
+      "publish": true,
+      "status": "introducing",
+      "category": null,
+      "name": {
+        "en": "Pale blue, sleepy face",
+        "jp": "水色・眠そうな顔"
+      },
+      "series": null,
+      "series_label": null,
+      "summary": {
+        "en": "Translucent blue, narrow eyes, a tiny square mouth.",
+        "jp": "透明感のある水色。細い目と小さな四角い口。"
+      },
+      "detail": [],
+      "photos": [
+        {
+          "file": "unidentified-blue-16.jpg",
+          "cut": null,
+          "alt": "Translucent pale blue charm with narrow eyes and a blue ring"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-023",
+      "slug": null,
+      "old_anchor": null,
+      "publish": true,
+      "status": "introducing",
+      "category": null,
+      "name": {
+        "en": "Pink pointed hood",
+        "jp": "ピンクのとがったフード"
+      },
+      "series": null,
+      "series_label": null,
+      "summary": {
+        "en": "Maker, edition and licensing not confirmed.",
+        "jp": "メーカー・版・ライセンスは未確認です。"
+      },
+      "detail": [],
+      "photos": [
+        {
+          "file": "unconfirmed-pink-hood-17.jpg",
+          "cut": null,
+          "alt": "Pink charm wearing a pointed hood and holding a small pink object"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    },
+    {
+      "id": "TFJ-024",
+      "slug": null,
+      "old_anchor": null,
+      "publish": true,
+      "status": "introducing",
+      "category": null,
+      "name": {
+        "en": "Dark-haired figure in a pouch",
+        "jp": "袋入りの黒髪フィギュア"
+      },
+      "series": null,
+      "series_label": null,
+      "summary": {
+        "en": "Pink-toned body, dark shorts, metal loop.",
+        "jp": "ピンクがかった体に濃い色のパンツ、金属の輪。"
+      },
+      "detail": [],
+      "photos": [
+        {
+          "file": "unidentified-pink-figure-18.jpg",
+          "cut": null,
+          "alt": "Small dark-haired figure charm in a clear pouch"
+        }
+      ],
+      "condition": null,
+      "price": null,
+      "currency": null,
+      "stock": null,
+      "ships_to": [],
+      "terms_url": null,
+      "sales_url": {
+        "stripe": null,
+        "ebay": null
+      },
+      "confirmed": {
+        "condition": null,
+        "rights": null,
+        "safety": null,
+        "shipping": null
+      },
+      "added_to_site": "2026-12-31",
+      "arrived": null
+    }
+  ]
+}
