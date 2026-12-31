@@ -27,6 +27,7 @@
   function say(key, kind, extra) {
     lastMessage = key ? [key, kind, extra] : null;
     status.className = 'cf-status' + (kind ? ' ' + kind : '');
+    $('cf-alt').hidden = key !== 'unsure' && key !== 'rejected'; // offer the Google Form when sending fails
     status.textContent = key ? T[key][jp() ? 1 : 0] + (extra || '') : '';
   }
 

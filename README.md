@@ -29,7 +29,8 @@ Other pages: `contact.html`, `insights.html`, `classic-cars/index.html`, and the
 - `collectibles/style.css` and `collectibles/site.js` are edited by hand.
 
 ### Contact page
-- `contact.html` with `contact.js`. It is **not connected to a receiver yet**: it says so, keeps Send off and points to the Google Forms.
+- `contact.html` with `contact.js`. Messages go to a Skyfellow-only Google Apps Script and spreadsheet. If sending fails, the page offers the Google Forms.
+- `privacy.html` is the privacy notice. Send stays off if `privacyUrl` or `endpoint` is empty.
 - The receiver is set in `contact-config.js`. Steps and sample server code are in `_contact/SETUP.md` (Japanese).
 
 ### Notes on photos
@@ -46,7 +47,7 @@ Other pages: `contact.html`, `insights.html`, `classic-cars/index.html`, and the
 
 - **Google Analytics 4** — Measurement ID `G-QJZBGP9JZZ`
 - **Google AdSense** — Publisher `ca-pub-5508289096424625` (head script only, no visible ad blocks)
-- **Google Forms** — separate EN/JP forms, linked from `contact.html` until its own receiver is connected
+- **Google Forms** — separate EN/JP forms, offered by `contact.html` when sending is off or fails
 - **LinkedIn** — public profile links on each member card
 
 ---
