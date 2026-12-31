@@ -64,6 +64,8 @@ Claude Codeへの依頼例：「新しい写真を2枚 Products に入れた。A
 - `price` と `currency`：例 `"12.00"` と `"USD"`。Stripe・eBay側の価格と同じにします。
 - `stock`：実際に数えた数。写真の枚数ではありません。
 - `ships_to`：実際に発送できる国。例 `["United States", "United Kingdom"]`
+- `shipping_usd`：国ごとの送料。例 `{"United States": "0.00"}`。`ships_to` のすべての国に、実際に請求する額を書きます。画面に送料と合計が出ます。
+- `tax_note`：税・関税を、だれが、いつ払うかの説明（日英）。確認できてから書きます。
 - `terms_url`：送料・返品条件のページ。先にページを用意します。
 - `sales_url`：下の「Stripe・eBay」を参照。
 - `confirmed`：下の4項目を確認した日付。
@@ -73,6 +75,16 @@ Claude Codeへの依頼例：「新しい写真を2枚 Products に入れた。A
   - `shipping`：送料、関税・税金の負担、返品、追跡の有無
 
 確認していない日付を入れないでください。
+
+## 参考価格を付ける（`indicative_price_usd`）
+販売前の商品に、目安の価格だけを載せる項目です。`"5"` のように1ドル単位で書き、載せないときは `null` にします。
+
+- 商品ページに「Indicative price: $5／Shipping and availability to be confirmed.」と出ます。購入ボタンは出ません。
+- 計算の根拠や原価は、このリポジトリに書きません。
+- 商品名を特定できない商品（`slug` が `null`）には付けられません。
+- 個人コレクションに同じデザインがある商品には付けられません。別の現物と確認できたら、その日付を `separate_from_personal` に入れます（例 `"2027-01-15"`）。
+- 販売中にするときは `null` に戻し、`price` を使います。
+- 英国などでは、価格を示すときに、必ずかかる送料と税を含む総額での表示を求められる場合があります。公開する前に確認してください。
 
 ## Stripe・eBayのURL
 商品の `sales_url` に入れます。今はすべて未設定です。

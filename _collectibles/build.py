@@ -7,6 +7,7 @@
 Uses the Python standard library only. How to update the content: see ADMIN.md.
 """
 import argparse, datetime, html, json, re, sys
+from decimal import Decimal
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -104,6 +105,12 @@ def load_products(data, images):
 
 def check_sale(p, w):
     url = p['sales_url']
+    ind = p.get('indicative_price_usd')
+    if ind is not None:
+        if not re.fullmatch(r'[1-9]\d*', str(ind)):
+            errors.append(f'{w}: indicative_price_usd は "5" のように1ドル単位で書いてください')
+        if not p['slug'] or p['status'] not in ('introducing', 'preparing'):
+            errors.append(f'{w}: 参考価格は、商品ページがあり、まだ販売していない商品だけに付けられます（販売中・売り切れでは null にします）')
     if url['stripe'] and not re.match(r'https://buy\.stripe\.com/(?!test_)\w+', url['stripe']):
         errors.append(f'{w}: Stripeは本番の決済リンク（https://buy.stripe.com/…）だけを設定できます')
     if url['ebay'] and not re.match(r'https://www\.ebay\.[a-z.]+/itm/', url['ebay']):
@@ -112,7 +119,7 @@ def check_sale(p, w):
         return
     need = {
         'condition': p['condition'], 'price': p['price'], 'currency': p['currency'], 'stock（1以上）': p['stock'],
-        'ships_to': p['ships_to'], 'terms_url': p['terms_url'], 'sales_url': url['stripe'] or url['ebay'], 'slug': p['slug'],
+        'ships_to': p['ships_to'], 'shipping_usd': p.get('shipping_usd'), 'tax_note': p.get('tax_note'), 'terms_url': p['terms_url'], 'sales_url': url['stripe'] or url['ebay'], 'slug': p['slug'],
         **{f'confirmed.{k}': v for k, v in p['confirmed'].items()},
     }
     missing = [k for k, v in need.items() if not v]
@@ -120,6 +127,11 @@ def check_sale(p, w):
         errors.append(f'{w}: 「販売中」にするには次の項目が必要です: {", ".join(missing)}')
     if p['price'] and not re.fullmatch(r'\d+(\.\d{2})?', str(p['price'])):
         errors.append(f'{w}: price は "12.00" のように文字で書いてください')
+    ship = p.get('shipping_usd') or {}
+    if set(ship) != set(p['ships_to']) or not all(re.fullmatch(r'\d+\.\d{2}', str(v)) for v in ship.values()):
+        errors.append(f'{w}: shipping_usd には、ships_to のすべての国の送料を {{"United States": "0.00"}} の形で書いてください')
+    if p['currency'] and p['currency'] != 'USD':
+        errors.append(f'{w}: 送料と合計を計算するため、currency は USD にしてください')
     if url['stripe'] and url['ebay']:
         if (p['stock'] or 0) < 2:
             errors.append(f'{w}: 在庫1点の商品をStripeとeBayの両方に出すことはできません（二重販売になります）')
@@ -147,6 +159,10 @@ def load_personal(data, images, items):
             errors.append(f'{w}: 切り抜き写真が見つからないか、名前が personal-○○-cut.webp の形ではありません（{x["cut"]}）')
         if x['same_design'] and not (byid.get(x['same_design']) or {}).get('slug'):
             errors.append(f'{w}: same_design の商品ページが見つかりません（{x["same_design"]}）')
+    for x in data['items']:   # same design as one of the owner's own pieces: may be the very same object
+        p = byid.get(x.get('same_design'))
+        if p and (p.get('indicative_price_usd') or p['status'] == 'on_sale') and not date(p.get('separate_from_personal'), f'{p["id"]} separate_from_personal'):
+            errors.append(f'{p["id"]}: 個人コレクションに同じデザインがあります。別の現物と確認した日を separate_from_personal に入れるまで、価格は付けられません')
     return data['items'] if data['publish'] else []
 
 def load_stories(folder, images, ids):
@@ -411,13 +427,21 @@ def buy_box(p):
             btn += link(url['stripe'], two('Buy now', '購入する'), 'btn')
         if url['ebay']:
             btn += link(url['ebay'], two('View on eBay', 'eBayで見る'), 'btn line')
-        where = esc(', '.join(p['ships_to']))
+        rows = ''.join(f'<div><dt>{esc(c)}</dt><dd>{two(f"Shipping ${v} · Total ${Decimal(p['price']) + Decimal(v):.2f}", f"送料 {v}ドル・合計 {Decimal(p['price']) + Decimal(v):.2f}ドル")}</dd></div>' for c, v in p['shipping_usd'].items())
         return f'''<div class="ask"><p class="price">{esc(price(p))}</p>
 <p>{two(f"Condition: {esc(p['condition']['en'])}", f"状態：{esc(p['condition']['jp'])}")}</p>
-<p>{two(f"Ships to: {where}", f"配送先：{where}")}. {link(p["terms_url"], two("Shipping and returns", "配送・返品について"))}</p>
+<dl class="facts">{rows}</dl><p>{T(p["tax_note"])}</p>
+<p>{link(p["terms_url"], two("Shipping and returns", "配送・返品について"))}</p>
 <div class="cta">{btn}</div></div>'''
     s = STATUS[p['status']]
-    return f'''<div class="ask"><p><strong>{two(s[2], s[3])}</strong></p>
+    guide = ''
+    if p.get('indicative_price_usd'):
+        n = esc(p['indicative_price_usd'])
+        guide = f'''<p class="price">{two(f"Indicative price: ${n}", f"参考価格：{n}米ドル")}</p>
+<p>{two("Shipping and availability to be confirmed.", "送料と在庫は確認中です。")}</p>
+<p class="tiny">{two("An estimate in US dollars for one item, not an offer to sell. Shipping, taxes and duties are not included.", "1個あたりの目安で、販売のご案内ではありません。送料、税金、関税は含みません。")}</p>
+'''
+    return f'''<div class="ask">{guide}<p><strong>{two(s[2], s[3])}</strong></p>
 <p>{two("Have a question about it? The item name will be filled in for you.", "気になることがあれば、お問い合わせください。商品名は自動で入力されます。")}</p>{contact("collector", "Ask about this item", "この商品について問い合わせる", "../", p["slug"])}</div>'''
 
 def item_page(p, items, stories, series, has_new):
