@@ -128,7 +128,7 @@ def check_sale(p, w):
 
 def load_personal(data, images, items):
     """The owner's own collection: shown for reading only, so sales and price fields are refused."""
-    allowed = {'slug', 'category', 'name', 'series_label', 'summary', 'photo', 'same_design'}
+    allowed = {'slug', 'group', 'name', 'series_label', 'summary', 'photo', 'cut', 'same_design'}
     byid = {p['id']: p for p in items}
     seen = set()
     for x in data['items']:
@@ -139,10 +139,12 @@ def load_personal(data, images, items):
         if x['slug'] in seen:
             errors.append(f'{w}: slug が重複しています')
         seen.add(x['slug'])
-        if x['category'] not in [c[0] for c in CATEGORIES]:
-            errors.append(f'{w}: 未登録のカテゴリーです（{x["category"]}）')
+        if x['group'] not in [g['id'] for g in data['groups']]:
+            errors.append(f'{w}: groups にない分類です（{x["group"]}）')
         if not re.fullmatch(r'personal-[a-z0-9-]+\.jpg', x['photo']) or not (images / x['photo']).is_file():
             errors.append(f'{w}: 写真が見つからないか、名前が personal-○○.jpg の形ではありません（{x["photo"]}）')
+        if not re.fullmatch(r'personal-[a-z0-9-]+-cut\.webp', x['cut']) or not (images / x['cut']).is_file():
+            errors.append(f'{w}: 切り抜き写真が見つからないか、名前が personal-○○-cut.webp の形ではありません（{x["cut"]}）')
         if x['same_design'] and not (byid.get(x['same_design']) or {}).get('slug'):
             errors.append(f'{w}: same_design の商品ページが見つかりません（{x["same_design"]}）')
     return data['items'] if data['publish'] else []
@@ -293,33 +295,39 @@ def story_card(s, up='', h='h3'):
 # ---------------------------------------------------------------- pages
 def personal_section(personal):
     pick = [x for s in ('luma-spoon-charm', 'pikmin-ice', 'kuromi-little-devil', 'attention-cat-tuxedo') for x in personal if x['slug'] == s] or personal[:4]
-    pics = ''.join(f'<a href="personal-collection.html#{x["slug"]}"><img src="images/{x["photo"]}" alt="{esc(x["name"]["en"])}" data-jp="{esc(x["name"]["jp"])}" loading="lazy" /></a>' for x in pick)
+    pics = ''.join(f'<a class="ph c-own" href="personal-collection.html#{x["slug"]}"><img src="images/{x["cut"]}" alt="{esc(x["name"]["en"])}" data-jp="{esc(x["name"]["jp"])}" loading="lazy" /></a>' for x in pick)
     return f'''<section class="sec" id="personal-collection"><div class="wrap two-col pc"><div><h2>{two("Personal Collection", "個人コレクション")}</h2>
-<p>{two("Selected pieces from a personal collection. They are here to look at. We have not decided whether to sell any of them.", "個人のコレクションから選んだチャームです。ご覧いただくためのご紹介で、売却は未定です。")}</p>
+<p>{two("Selected pieces from a personal collection, from a serious cat to a see-through Pikmin.", "真剣な顔の猫から透きとおるピクミンまで、個人のコレクションから選びました。")}</p>
+<p class="tag">{two("Personal collection · Sale undecided", "個人コレクション／売却未定")}</p>
 <a class="btn line" href="personal-collection.html">{two("See the personal collection", "個人コレクションを見る")}</a></div><div class="pc-pics">{pics}</div></div></section>''' if personal else ''
 
-def personal_page(personal, items, has_new):
+def personal_page(personal, groups_of, items, has_new):
     byid = {p['id']: p for p in items}
     def one(x):
         p = byid.get(x['same_design'])
         same = f'<p class="tiny">{link(f"items/{p["slug"]}.html", two("Same design in our main collection", "同じデザインの紹介ページ"))}</p>' if p else ''
-        img = f'<img src="images/{x["photo"]}" alt="{esc(x["name"]["en"])}, {esc(x["series_label"]["en"])}" data-jp="{esc(x["name"]["jp"])}の写真" loading="lazy" />'
-        return f'<li class="item" id="{x["slug"]}"><div class="ph">{img}</div><h3>{T(x["name"])}</h3><p class="ser">{T(x["series_label"])}</p><p>{T(x["summary"])}</p>{same}</li>'
+        img = f'<img src="images/{x["cut"]}" alt="{esc(x["name"]["en"])}, {esc(x["series_label"]["en"])}. Open the unedited photo" data-jp="{esc(x["name"]["jp"])}。加工前の写真を開く" loading="lazy" />'
+        ser = '' if x['series_label'] in [g['name'] for g in groups_of] else f'<p class="ser">{T(x["series_label"])}</p>'
+        return f'<li class="item" id="{x["slug"]}"><a class="ph c-own" href="images/{x["photo"]}">{img}</a><h3>{T(x["name"])}</h3>{ser}<p>{T(x["summary"])}</p>{same}</li>'
     groups = ''
-    for k, e, j, *_ in [c for n in ('games', 'kawaii', 'anime', 'animals') for c in CATEGORIES if c[0] == n]:
-        mine = [x for x in personal if x['category'] == k]
+    shown = [(g, [x for x in personal if x['group'] == g['id']]) for g in groups_of]
+    for g, mine in shown:
         if mine:
-            groups += f'<section class="pc-g" aria-labelledby="g-{k}"><h2 id="g-{k}">{two(e, j)}</h2><ul class="grid">{"".join(one(x) for x in mine)}</ul></section>'
+            groups += f'<section class="pc-g" id="{g["id"]}" aria-labelledby="g-{g["id"]}"><h2 id="g-{g["id"]}">{T(g["name"])}</h2><ul class="grid">{"".join(one(x) for x in mine)}</ul></section>'
+    jump = ''.join(f'<li><a href="#{g["id"]}">{T(g["name"])}</a></li>' for g, mine in shown if mine)
     ask = contact('collector', 'Ask about this collection', 'このコレクションについて問い合わせる')
     main = f'''<div class="wrap"><p class="crumb"><a href="index.html">{two("← Tiny Finds Japan", "← Tiny Finds Japan トップ")}</a></p>
 <div class="pc-top"><h1>{two("Personal Collection", "個人コレクション")}</h1>
 <p class="lead">{two("Selected pieces from a personal collection.", "個人のコレクションから選んだチャームです。")}</p>
-<p>{two(f"{len(personal)} designs, photographed one by one. Most come from Japanese capsule toy machines. Two are spoon charms from ice cream campaigns.", f"{len(personal)}デザインを1点ずつ撮影しました。多くは日本のカプセルトイで、2つはアイスクリームのキャンペーンで付いたスプーンチャームです。")}</p>
-<p class="tag">{two("Personal collection · Sale undecided", "個人コレクション／売却未定")}</p></div>
+<p>{two(f"{len(personal)} small designs, mostly from Japanese capsule toy machines.", f"小さな{len(personal)}デザイン。多くは日本のカプセルトイです。")}</p>
+<div class="pc-note"><p class="tag">{two("Personal collection · Sale undecided", "個人コレクション／売却未定")}</p>
+<p>{two("We have not decided whether to sell them, so no prices are shown.", "売却は決まっていないため、価格は載せていません。")}</p></div></div>
+<nav aria-labelledby="pc-jump"><p class="vh" id="pc-jump">{two("Jump to a series", "シリーズへ移動")}</p><ul class="pc-jump">{jump}</ul></nav>
 {groups}
 <div class="ask pc-ask"><h2>{two("Have a question about this collection?", "このコレクションが気になる方へ")}</h2>
-<p>{two("Questions about the characters or series are welcome. This page is an introduction only. Sending a message does not reserve or buy a piece.", "キャラクターやシリーズについて、お気軽にお尋ねください。ご紹介のみのページです。お問い合わせによって予約や購入が成立することはありません。")}</p>{ask}</div>
-<p class="fine">{two("We matched the names to published product information. That does not confirm authenticity or condition. Bluish light may make colours look different from the actual item.", "名称は、公開されている商品情報と照合したものです。真正性や状態を確認したものではありません。青みのある照明の影響で、色が実物と異なって見える場合があります。")}</p></div>'''
+<p>{two("Ask us about a character, a series or a photo. Sending a message does not reserve or buy a piece.", "キャラクターやシリーズ、写真について、お気軽にお尋ねください。お問い合わせだけで、予約や購入が成立することはありません。")}</p>{ask}</div>
+<div class="fine"><p>{two("Photos: we removed the backgrounds and toned down the blue light. Colours may still differ from the actual item. Select a picture to see the photo before these changes.", "写真は、背景を取り除き、青い照明の映り込みを抑えています。色は実物と異なる場合があります。写真を選ぶと、加工前の写真が開きます。")}</p>
+<p>{two("Names were matched to published product information. That does not confirm authenticity or condition.", "名称は、公開されている商品情報と照合したものです。真正性や状態を確認したものではありません。")}</p></div></div>'''
     return page('personal-collection.html', 'Personal Collection: Japanese character charms | Tiny Finds Japan',
                 'Selected pieces from a personal collection of Japanese capsule toys and character charms, with photos and short notes.', main, image=personal[0]['photo'], current='', has_new=has_new)
 
@@ -619,7 +627,7 @@ def main():
         n = bool(new)
         pages = {'index.html': index_page(items, new, stories, personal), 'stories.html': journal_page(stories, n), 'retailers.html': retailers_page(items, market, n), 'market-report.html': report_page(market, n)}
         if personal:
-            pages['personal-collection.html'] = personal_page(personal, items, n)
+            pages['personal-collection.html'] = personal_page(personal, own['groups'], items, n)
         listed = [{'id': p['id'], 'slug': p['slug'], 'en': p['name']['en'], 'jp': p['name']['jp']} for p in items if p['slug']]
         pages['items-data.js'] = '// Generated by _collectibles/build.py: item names for the contact form\nwindow.TFJ_ITEMS = ' + json.dumps(listed, ensure_ascii=False, indent=1) + ';\n'
         pages.update({f'items/{p["slug"]}.html': item_page(p, items, stories, data['series'], n) for p in items if p['slug']})

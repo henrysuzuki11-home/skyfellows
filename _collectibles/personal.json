@@ -1,9 +1,60 @@
 {
  "publish": true,
+ "groups": [
+  {
+   "id": "animal-crossing",
+   "name": {
+    "en": "Animal Crossing",
+    "jp": "どうぶつの森"
+   }
+  },
+  {
+   "id": "sanrio",
+   "name": {
+    "en": "Kuromi and Hello Kitty",
+    "jp": "クロミとハローキティ"
+   }
+  },
+  {
+   "id": "pikmin",
+   "name": {
+    "en": "Pikmin",
+    "jp": "ピクミン"
+   }
+  },
+  {
+   "id": "super-mario",
+   "name": {
+    "en": "Super Mario",
+    "jp": "スーパーマリオ"
+   }
+  },
+  {
+   "id": "k-on",
+   "name": {
+    "en": "K-ON!",
+    "jp": "けいおん！"
+   }
+  },
+  {
+   "id": "hunter",
+   "name": {
+    "en": "Hunter × Hunter",
+    "jp": "HUNTER×HUNTER"
+   }
+  },
+  {
+   "id": "more",
+   "name": {
+    "en": "And a few more",
+    "jp": "そのほか"
+   }
+  }
+ ],
  "items": [
   {
    "slug": "raymond",
-   "category": "games",
+   "group": "animal-crossing",
    "name": {
     "en": "Raymond",
     "jp": "ジャック"
@@ -13,15 +64,16 @@
     "jp": "どうぶつの森"
    },
    "summary": {
-    "en": "A neat vest, dark glasses and a doubtful look.",
-    "jp": "きちんとしたベストに黒ぶち眼鏡、少し疑うような表情。"
+    "en": "A grey vest, dark glasses and a doubtful look.",
+    "jp": "グレーのベストに黒ぶち眼鏡。疑い深そうな顔です。"
    },
    "photo": "personal-raymond.jpg",
+   "cut": "personal-raymond-cut.webp",
    "same_design": "TFJ-005"
   },
   {
    "slug": "tom-nook",
-   "category": "games",
+   "group": "animal-crossing",
    "name": {
     "en": "Tom Nook",
     "jp": "たぬきち"
@@ -31,15 +83,16 @@
     "jp": "どうぶつの森"
    },
    "summary": {
-    "en": "Dressed for island life in a leaf-print shirt.",
-    "jp": "葉っぱ柄のシャツで、すっかり島の装い。"
+    "en": "Off duty in a leaf-print shirt.",
+    "jp": "葉っぱ柄のシャツで、島の休日。"
    },
    "photo": "personal-tom-nook.jpg",
+   "cut": "personal-tom-nook-cut.webp",
    "same_design": null
   },
   {
    "slug": "isabelle",
-   "category": "games",
+   "group": "animal-crossing",
    "name": {
     "en": "Isabelle",
     "jp": "しずえ"
@@ -49,195 +102,16 @@
     "jp": "どうぶつの森"
    },
    "summary": {
-    "en": "A coral shirt and a topknot tied with a bell.",
-    "jp": "さんご色のシャツと、鈴の付いた髪。"
+    "en": "A coral shirt and hair tied up on top.",
+    "jp": "さんご色のシャツと、頭の上で結んだ髪。"
    },
    "photo": "personal-isabelle.jpg",
-   "same_design": null
-  },
-  {
-   "slug": "pikmin-ice",
-   "category": "games",
-   "name": {
-    "en": "Ice Pikmin",
-    "jp": "氷ピクミン"
-   },
-   "series_label": {
-    "en": "Pikmin Mejirushi Accessory 2",
-    "jp": "ピクミン めじるしアクセサリー2"
-   },
-   "summary": {
-    "en": "Clear and faceted, like a small piece of ice.",
-    "jp": "氷のかけらのような、透明でカットのある体。"
-   },
-   "photo": "personal-pikmin-ice.jpg",
-   "same_design": null
-  },
-  {
-   "slug": "pikmin-purple",
-   "category": "games",
-   "name": {
-    "en": "Purple Pikmin",
-    "jp": "紫ピクミン"
-   },
-   "series_label": {
-    "en": "Pikmin Mejirushi Accessory 2",
-    "jp": "ピクミン めじるしアクセサリー2"
-   },
-   "summary": {
-    "en": "Round and sturdy, with a bud on its stem.",
-    "jp": "丸くてどっしりした体に、つぼみ付き。"
-   },
-   "photo": "personal-pikmin-purple.jpg",
-   "same_design": null
-  },
-  {
-   "slug": "pikmin-white",
-   "category": "games",
-   "name": {
-    "en": "White Pikmin",
-    "jp": "白ピクミン"
-   },
-   "series_label": {
-    "en": "Pikmin Mejirushi Accessory",
-    "jp": "ピクミン めじるしアクセサリー"
-   },
-   "summary": {
-    "en": "Red eyes and a purple flower on a slender stem.",
-    "jp": "赤い目と、細い茎の先の紫の花。"
-   },
-   "photo": "personal-pikmin-white.jpg",
-   "same_design": null
-  },
-  {
-   "slug": "pikmin-red",
-   "category": "games",
-   "name": {
-    "en": "Red Pikmin",
-    "jp": "赤ピクミン"
-   },
-   "series_label": {
-    "en": "Pikmin Mejirushi Accessory",
-    "jp": "ピクミン めじるしアクセサリー"
-   },
-   "summary": {
-    "en": "The pointed nose makes it easy to spot.",
-    "jp": "とがった鼻が目印です。"
-   },
-   "photo": "personal-pikmin-red.jpg",
-   "same_design": null
-  },
-  {
-   "slug": "pikmin-blue",
-   "category": "games",
-   "name": {
-    "en": "Blue Pikmin",
-    "jp": "青ピクミン"
-   },
-   "series_label": {
-    "en": "Pikmin Mejirushi Accessory 2",
-    "jp": "ピクミン めじるしアクセサリー2"
-   },
-   "summary": {
-    "en": "Clear as water, with a small mouth and a green leaf.",
-    "jp": "水のように透きとおった体に、小さな口と緑の葉。"
-   },
-   "photo": "personal-pikmin-blue.jpg",
-   "same_design": null
-  },
-  {
-   "slug": "mario",
-   "category": "games",
-   "name": {
-    "en": "Mario",
-    "jp": "マリオ"
-   },
-   "series_label": {
-    "en": "Super Mario Mejirushi Accessory 2",
-    "jp": "スーパーマリオ めじるしアクセサリー2"
-   },
-   "summary": {
-    "en": "Caught in mid-run, arms wide.",
-    "jp": "両腕を広げて走る、その一瞬。"
-   },
-   "photo": "personal-mario.jpg",
-   "same_design": null
-  },
-  {
-   "slug": "yoshi",
-   "category": "games",
-   "name": {
-    "en": "Yoshi",
-    "jp": "ヨッシー"
-   },
-   "series_label": {
-    "en": "Super Mario Mejirushi Accessory 2",
-    "jp": "スーパーマリオ めじるしアクセサリー2"
-   },
-   "summary": {
-    "en": "One big shoe forward and running.",
-    "jp": "大きな靴を前に出して、走っています。"
-   },
-   "photo": "personal-yoshi.jpg",
-   "same_design": null
-  },
-  {
-   "slug": "luma-spoon-charm",
-   "category": "games",
-   "name": {
-    "en": "Luma",
-    "jp": "チコ"
-   },
-   "series_label": {
-    "en": "Baskin-Robbins Japan campaign, 2026",
-    "jp": "サーティワン キャンペーン品（2026年）"
-   },
-   "summary": {
-    "en": "A spoon charm from a Super Mario Galaxy ice cream campaign, not a capsule toy.",
-    "jp": "「スーパーマリオギャラクシー」のアイスクリームのキャンペーンで付いたスプーンチャームで、カプセルトイではありません。"
-   },
-   "photo": "personal-luma-spoon-charm.jpg",
-   "same_design": null
-  },
-  {
-   "slug": "kuromi-little-devil",
-   "category": "kawaii",
-   "name": {
-    "en": "Kuromi, little devil",
-    "jp": "クロミ（こあくま）"
-   },
-   "series_label": {
-    "en": "Little Heart Devils",
-    "jp": "はーとのこあくま"
-   },
-   "summary": {
-    "en": "All in black, holding a bright red heart.",
-    "jp": "黒い衣装で、赤いハートを抱えています。"
-   },
-   "photo": "personal-kuromi-little-devil.jpg",
-   "same_design": null
-  },
-  {
-   "slug": "kuromi-frog-party",
-   "category": "kawaii",
-   "name": {
-    "en": "Kuromi in a frog suit",
-    "jp": "クロミ（かえる）"
-   },
-   "series_label": {
-    "en": "Kero Kero Party",
-    "jp": "けろけろパーティー"
-   },
-   "summary": {
-    "en": "A wink from inside a see-through lavender frog suit.",
-    "jp": "透けるラベンダー色のかえるの衣装で、ウインク。"
-   },
-   "photo": "personal-kuromi-frog-party.jpg",
+   "cut": "personal-isabelle-cut.webp",
    "same_design": null
   },
   {
    "slug": "kuromi-ice-cream",
-   "category": "kawaii",
+   "group": "sanrio",
    "name": {
     "en": "Kuromi, Ice Cream Mode",
     "jp": "クロミ（アイスクリームモード）"
@@ -247,51 +121,35 @@
     "jp": "サーティワン キャンペーン品（2026年）"
    },
    "summary": {
-    "en": "A spoon charm given with an ice cream set, not a capsule toy. She holds a tiny cone.",
-    "jp": "アイスクリームのセットに付いたスプーンチャームで、カプセルトイではありません。小さなコーンを持っています。"
+    "en": "A spoon charm, holding a tiny ice cream cone.",
+    "jp": "小さなアイスを持ったスプーンチャーム。"
    },
    "photo": "personal-kuromi-ice-cream.jpg",
+   "cut": "personal-kuromi-ice-cream-cut.webp",
    "same_design": "TFJ-023"
   },
   {
-   "slug": "kuromi-fruit",
-   "category": "kawaii",
+   "slug": "kuromi-little-devil",
+   "group": "sanrio",
    "name": {
-    "en": "Kuromi in a fruit hood",
-    "jp": "クロミ（くだもの）"
+    "en": "Kuromi, little devil",
+    "jp": "クロミ（こあくま）"
    },
    "series_label": {
-    "en": "Fruit Mejirushi Accessory",
-    "jp": "くだものめじるしアクセサリー"
+    "en": "Little Heart Devils",
+    "jp": "はーとのこあくま"
    },
    "summary": {
-    "en": "Peeking out from glossy purple fruit.",
-    "jp": "つやのある紫のくだものから、顔をのぞかせています。"
+    "en": "All in black, with a bright red heart.",
+    "jp": "黒い衣装に、真っ赤なハート。"
    },
-   "photo": "personal-kuromi-fruit.jpg",
-   "same_design": null
-  },
-  {
-   "slug": "hello-kitty-fruit",
-   "category": "kawaii",
-   "name": {
-    "en": "Hello Kitty in a fruit hood",
-    "jp": "ハローキティ（くだもの）"
-   },
-   "series_label": {
-    "en": "Fruit Mejirushi Accessory",
-    "jp": "くだものめじるしアクセサリー"
-   },
-   "summary": {
-    "en": "A rounded hood with a small green leaf, and her red bow.",
-    "jp": "緑の葉が付いた丸いかぶり物と、おなじみの赤いリボン。"
-   },
-   "photo": "personal-hello-kitty-fruit.jpg",
+   "photo": "personal-kuromi-little-devil.jpg",
+   "cut": "personal-kuromi-little-devil-cut.webp",
    "same_design": null
   },
   {
    "slug": "hello-kitty-uniform",
-   "category": "kawaii",
+   "group": "sanrio",
    "name": {
     "en": "Hello Kitty in school uniform",
     "jp": "ハローキティ（制服）"
@@ -301,51 +159,320 @@
     "jp": "あしながめじるしアクセサリー"
    },
    "summary": {
-    "en": "Blazer, bow tie and unusually long legs.",
-    "jp": "ブレザーにリボン、すらりと長い足。"
+    "en": "Blazer, pleated skirt, very long legs.",
+    "jp": "ブレザーにプリーツスカート、すらりと長い足。"
    },
    "photo": "personal-hello-kitty-uniform.jpg",
+   "cut": "personal-hello-kitty-uniform-cut.webp",
    "same_design": null
   },
   {
-   "slug": "hoppe-chan-rainbow-blue",
-   "category": "kawaii",
+   "slug": "kuromi-fruit",
+   "group": "sanrio",
    "name": {
-    "en": "Hoppe-chan, clear blue",
-    "jp": "ほっぺちゃん（ブルー）"
+    "en": "Kuromi in a fruit hood",
+    "jp": "クロミ（くだもの）"
    },
    "series_label": {
-    "en": "Rainbow Jewel Mejirushi Collection",
-    "jp": "レインボージュエルめじるしコレクション"
+    "en": "Fruit Mejirushi Accessory",
+    "jp": "くだものめじるしアクセサリー"
    },
    "summary": {
-    "en": "Cut like a jewel, with a blue bow on top.",
-    "jp": "宝石のようなカットに、青いリボン。"
+    "en": "Winking from inside a glossy purple fruit.",
+    "jp": "つやのある紫のくだものからウインク。"
    },
-   "photo": "personal-hoppe-chan-rainbow-blue.jpg",
+   "photo": "personal-kuromi-fruit.jpg",
+   "cut": "personal-kuromi-fruit-cut.webp",
    "same_design": null
   },
   {
-   "slug": "bubbles",
-   "category": "anime",
+   "slug": "hello-kitty-fruit",
+   "group": "sanrio",
    "name": {
-    "en": "Bubbles",
-    "jp": "バブルス"
+    "en": "Hello Kitty in a fruit hood",
+    "jp": "ハローキティ（くだもの）"
    },
    "series_label": {
-    "en": "The Powerpuff Girls",
-    "jp": "パワーパフガールズ"
+    "en": "Fruit Mejirushi Accessory",
+    "jp": "くだものめじるしアクセサリー"
    },
    "summary": {
-    "en": "Mid-flight, with a very big smile.",
-    "jp": "満面の笑顔で飛行中。"
+    "en": "A see-through fruit hood and a red bow.",
+    "jp": "透けるくだもののかぶり物に、赤いリボン。"
    },
-   "photo": "personal-bubbles.jpg",
+   "photo": "personal-hello-kitty-fruit.jpg",
+   "cut": "personal-hello-kitty-fruit-cut.webp",
    "same_design": null
+  },
+  {
+   "slug": "kuromi-frog-party",
+   "group": "sanrio",
+   "name": {
+    "en": "Kuromi in a frog suit",
+    "jp": "クロミ（かえる）"
+   },
+   "series_label": {
+    "en": "Kero Kero Party",
+    "jp": "けろけろパーティー"
+   },
+   "summary": {
+    "en": "Winking from a see-through frog suit.",
+    "jp": "透けるかえるの衣装でウインク。"
+   },
+   "photo": "personal-kuromi-frog-party.jpg",
+   "cut": "personal-kuromi-frog-party-cut.webp",
+   "same_design": null
+  },
+  {
+   "slug": "pikmin-red",
+   "group": "pikmin",
+   "name": {
+    "en": "Red Pikmin",
+    "jp": "赤ピクミン"
+   },
+   "series_label": {
+    "en": "Pikmin Mejirushi Accessory",
+    "jp": "ピクミン めじるしアクセサリー"
+   },
+   "summary": {
+    "en": "The pointed nose gives it away.",
+    "jp": "とがった鼻が目印。"
+   },
+   "photo": "personal-pikmin-red.jpg",
+   "cut": "personal-pikmin-red-cut.webp",
+   "same_design": null
+  },
+  {
+   "slug": "pikmin-blue",
+   "group": "pikmin",
+   "name": {
+    "en": "Blue Pikmin",
+    "jp": "青ピクミン"
+   },
+   "series_label": {
+    "en": "Pikmin Mejirushi Accessory 2",
+    "jp": "ピクミン めじるしアクセサリー2"
+   },
+   "summary": {
+    "en": "Clear as water, with a green leaf.",
+    "jp": "水のように透きとおる体に、緑の葉。"
+   },
+   "photo": "personal-pikmin-blue.jpg",
+   "cut": "personal-pikmin-blue-cut.webp",
+   "same_design": null
+  },
+  {
+   "slug": "pikmin-white",
+   "group": "pikmin",
+   "name": {
+    "en": "White Pikmin",
+    "jp": "白ピクミン"
+   },
+   "series_label": {
+    "en": "Pikmin Mejirushi Accessory",
+    "jp": "ピクミン めじるしアクセサリー"
+   },
+   "summary": {
+    "en": "Big red eyes and a purple flower.",
+    "jp": "大きな赤い目と、紫の花。"
+   },
+   "photo": "personal-pikmin-white.jpg",
+   "cut": "personal-pikmin-white-cut.webp",
+   "same_design": null
+  },
+  {
+   "slug": "pikmin-purple",
+   "group": "pikmin",
+   "name": {
+    "en": "Purple Pikmin",
+    "jp": "紫ピクミン"
+   },
+   "series_label": {
+    "en": "Pikmin Mejirushi Accessory 2",
+    "jp": "ピクミン めじるしアクセサリー2"
+   },
+   "summary": {
+    "en": "The sturdy one, with a bud on its stem.",
+    "jp": "どっしりした体に、つぼみ付き。"
+   },
+   "photo": "personal-pikmin-purple.jpg",
+   "cut": "personal-pikmin-purple-cut.webp",
+   "same_design": null
+  },
+  {
+   "slug": "pikmin-ice",
+   "group": "pikmin",
+   "name": {
+    "en": "Ice Pikmin",
+    "jp": "氷ピクミン"
+   },
+   "series_label": {
+    "en": "Pikmin Mejirushi Accessory 2",
+    "jp": "ピクミン めじるしアクセサリー2"
+   },
+   "summary": {
+    "en": "Cut like ice, with a yellow flower.",
+    "jp": "氷のように角ばった体に、黄色い花。"
+   },
+   "photo": "personal-pikmin-ice.jpg",
+   "cut": "personal-pikmin-ice-cut.webp",
+   "same_design": null
+  },
+  {
+   "slug": "mario",
+   "group": "super-mario",
+   "name": {
+    "en": "Mario",
+    "jp": "マリオ"
+   },
+   "series_label": {
+    "en": "Super Mario Mejirushi Accessory 2",
+    "jp": "スーパーマリオ めじるしアクセサリー2"
+   },
+   "summary": {
+    "en": "Mid-run, both arms out.",
+    "jp": "両腕を広げて、全力疾走。"
+   },
+   "photo": "personal-mario.jpg",
+   "cut": "personal-mario-cut.webp",
+   "same_design": null
+  },
+  {
+   "slug": "yoshi",
+   "group": "super-mario",
+   "name": {
+    "en": "Yoshi",
+    "jp": "ヨッシー"
+   },
+   "series_label": {
+    "en": "Super Mario Mejirushi Accessory 2",
+    "jp": "スーパーマリオ めじるしアクセサリー2"
+   },
+   "summary": {
+    "en": "One big orange shoe forward.",
+    "jp": "オレンジ色の大きな靴を、一歩前へ。"
+   },
+   "photo": "personal-yoshi.jpg",
+   "cut": "personal-yoshi-cut.webp",
+   "same_design": null
+  },
+  {
+   "slug": "luma-spoon-charm",
+   "group": "super-mario",
+   "name": {
+    "en": "Luma",
+    "jp": "チコ"
+   },
+   "series_label": {
+    "en": "Baskin-Robbins Japan campaign, 2026",
+    "jp": "サーティワン キャンペーン品（2026年）"
+   },
+   "summary": {
+    "en": "A spoon charm from a Super Mario Galaxy ice cream campaign.",
+    "jp": "「スーパーマリオギャラクシー」のキャンペーンで付いたスプーンチャーム。"
+   },
+   "photo": "personal-luma-spoon-charm.jpg",
+   "cut": "personal-luma-spoon-charm-cut.webp",
+   "same_design": null
+  },
+  {
+   "slug": "yui",
+   "group": "k-on",
+   "name": {
+    "en": "Yui Hirasawa",
+    "jp": "平沢 唯"
+   },
+   "series_label": {
+    "en": "K-ON!",
+    "jp": "けいおん！"
+   },
+   "summary": {
+    "en": "Two yellow hair clips and an open smile.",
+    "jp": "2本の黄色いヘアピンと、明るい笑顔。"
+   },
+   "photo": "personal-yui.jpg",
+   "cut": "personal-yui-cut.webp",
+   "same_design": "TFJ-014"
+  },
+  {
+   "slug": "mio",
+   "group": "k-on",
+   "name": {
+    "en": "Mio Akiyama",
+    "jp": "秋山 澪"
+   },
+   "series_label": {
+    "en": "K-ON!",
+    "jp": "けいおん！"
+   },
+   "summary": {
+    "en": "Long black hair and a calm look.",
+    "jp": "長い黒髪と、落ち着いた表情。"
+   },
+   "photo": "personal-mio.jpg",
+   "cut": "personal-mio-cut.webp",
+   "same_design": "TFJ-016"
+  },
+  {
+   "slug": "ritsu",
+   "group": "k-on",
+   "name": {
+    "en": "Ritsu Tainaka",
+    "jp": "田井中 律"
+   },
+   "series_label": {
+    "en": "K-ON!",
+    "jp": "けいおん！"
+   },
+   "summary": {
+    "en": "A yellow headband and a clear forehead.",
+    "jp": "黄色いカチューシャと、すっきり出したおでこ。"
+   },
+   "photo": "personal-ritsu.jpg",
+   "cut": "personal-ritsu-cut.webp",
+   "same_design": "TFJ-015"
+  },
+  {
+   "slug": "tsumugi",
+   "group": "k-on",
+   "name": {
+    "en": "Tsumugi Kotobuki",
+    "jp": "琴吹 紬"
+   },
+   "series_label": {
+    "en": "K-ON!",
+    "jp": "けいおん！"
+   },
+   "summary": {
+    "en": "Long fair hair and a gentle smile.",
+    "jp": "長い髪と、やさしい笑顔。"
+   },
+   "photo": "personal-tsumugi.jpg",
+   "cut": "personal-tsumugi-cut.webp",
+   "same_design": null
+  },
+  {
+   "slug": "azusa",
+   "group": "k-on",
+   "name": {
+    "en": "Azusa Nakano",
+    "jp": "中野 梓"
+   },
+   "series_label": {
+    "en": "K-ON!",
+    "jp": "けいおん！"
+   },
+   "summary": {
+    "en": "Black twin tails and a small red ribbon.",
+    "jp": "黒いツインテールと、小さな赤いリボン。"
+   },
+   "photo": "personal-azusa.jpg",
+   "cut": "personal-azusa-cut.webp",
+   "same_design": "TFJ-017"
   },
   {
    "slug": "gon",
-   "category": "anime",
+   "group": "hunter",
    "name": {
     "en": "Gon Freecss",
     "jp": "ゴン"
@@ -355,15 +482,16 @@
     "jp": "HUNTER×HUNTER キメラアント編Vol.2"
    },
    "summary": {
-    "en": "Hair almost as tall as he is.",
-    "jp": "背丈に迫る、立ち上がった髪。"
+    "en": "Almost half of him is hair.",
+    "jp": "身長の半分近くが髪です。"
    },
    "photo": "personal-gon.jpg",
+   "cut": "personal-gon-cut.webp",
    "same_design": null
   },
   {
    "slug": "killua",
-   "category": "anime",
+   "group": "hunter",
    "name": {
     "en": "Killua Zoldyck",
     "jp": "キルア"
@@ -377,11 +505,12 @@
     "jp": "ふわりと広がる白い髪と、小さな笑み。"
    },
    "photo": "personal-killua.jpg",
+   "cut": "personal-killua-cut.webp",
    "same_design": null
   },
   {
    "slug": "crazy-slots",
-   "category": "anime",
+   "group": "hunter",
    "name": {
     "en": "Crazy Slots",
     "jp": "クレイジースロット"
@@ -391,159 +520,16 @@
     "jp": "HUNTER×HUNTER キメラアント編Vol.2"
    },
    "summary": {
-    "en": "A clown with a question mark on his hat and enormous gloves.",
-    "jp": "帽子に「?」、手には大きな手袋のピエロ。"
+    "en": "A clown with his mouth wide open.",
+    "jp": "大きく口を開けたピエロ。"
    },
    "photo": "personal-crazy-slots.jpg",
+   "cut": "personal-crazy-slots-cut.webp",
    "same_design": null
-  },
-  {
-   "slug": "shinji",
-   "category": "anime",
-   "name": {
-    "en": "Shinji Ikari",
-    "jp": "碇シンジ"
-   },
-   "series_label": {
-    "en": "EVA POCKET",
-    "jp": "EVA POCKET"
-   },
-   "summary": {
-    "en": "A white shirt, dark trousers and a slouch.",
-    "jp": "白いシャツに黒いズボン、力の抜けた姿勢。"
-   },
-   "photo": "personal-shinji.jpg",
-   "same_design": null
-  },
-  {
-   "slug": "rei",
-   "category": "anime",
-   "name": {
-    "en": "Rei Ayanami",
-    "jp": "綾波レイ"
-   },
-   "series_label": {
-    "en": "EVA POCKET",
-    "jp": "EVA POCKET"
-   },
-   "summary": {
-    "en": "Pale blue hair and a school uniform.",
-    "jp": "淡い青の髪と制服姿。"
-   },
-   "photo": "personal-rei.jpg",
-   "same_design": null
-  },
-  {
-   "slug": "camera-man",
-   "category": "anime",
-   "name": {
-    "en": "Camera Man B",
-    "jp": "カメラ男B"
-   },
-   "series_label": {
-    "en": "NO MORE Movie Piracy",
-    "jp": "NO MORE映画泥棒"
-   },
-   "summary": {
-    "en": "The camera-headed figure from Japan’s cinema anti-piracy film.",
-    "jp": "日本の映画館で流れる、映画盗撮防止の映像でおなじみの姿。"
-   },
-   "photo": "personal-camera-man.jpg",
-   "same_design": null
-  },
-  {
-   "slug": "tsumugi",
-   "category": "anime",
-   "name": {
-    "en": "Tsumugi Kotobuki",
-    "jp": "琴吹 紬"
-   },
-   "series_label": {
-    "en": "K-ON!",
-    "jp": "けいおん！"
-   },
-   "summary": {
-    "en": "The band’s keyboard player, with long fair hair.",
-    "jp": "長い髪の、キーボード担当。"
-   },
-   "photo": "personal-tsumugi.jpg",
-   "same_design": null
-  },
-  {
-   "slug": "azusa",
-   "category": "anime",
-   "name": {
-    "en": "Azusa Nakano",
-    "jp": "中野 梓"
-   },
-   "series_label": {
-    "en": "K-ON!",
-    "jp": "けいおん！"
-   },
-   "summary": {
-    "en": "Twin tails and a red ribbon.",
-    "jp": "ツインテールと赤いリボン。"
-   },
-   "photo": "personal-azusa.jpg",
-   "same_design": "TFJ-017"
-  },
-  {
-   "slug": "mio",
-   "category": "anime",
-   "name": {
-    "en": "Mio Akiyama",
-    "jp": "秋山 澪"
-   },
-   "series_label": {
-    "en": "K-ON!",
-    "jp": "けいおん！"
-   },
-   "summary": {
-    "en": "Long dark hair and a quiet expression.",
-    "jp": "長い黒髪と、物静かな表情。"
-   },
-   "photo": "personal-mio.jpg",
-   "same_design": "TFJ-016"
-  },
-  {
-   "slug": "yui",
-   "category": "anime",
-   "name": {
-    "en": "Yui Hirasawa",
-    "jp": "平沢 唯"
-   },
-   "series_label": {
-    "en": "K-ON!",
-    "jp": "けいおん！"
-   },
-   "summary": {
-    "en": "Two hair clips and a cheerful smile.",
-    "jp": "2本のヘアピンと、明るい笑顔。"
-   },
-   "photo": "personal-yui.jpg",
-   "same_design": "TFJ-014"
-  },
-  {
-   "slug": "ritsu",
-   "category": "anime",
-   "name": {
-    "en": "Ritsu Tainaka",
-    "jp": "田井中 律"
-   },
-   "series_label": {
-    "en": "K-ON!",
-    "jp": "けいおん！"
-   },
-   "summary": {
-    "en": "A yellow headband and a wide-open forehead.",
-    "jp": "黄色いカチューシャと、すっきり出したおでこ。"
-   },
-   "photo": "personal-ritsu.jpg",
-   "same_design": "TFJ-015"
   },
   {
    "slug": "attention-cat-tuxedo",
-   "category": "animals",
+   "group": "more",
    "name": {
     "en": "Attention cat, black and white",
     "jp": "きをつけ猫（ハチワレ）"
@@ -553,10 +539,106 @@
     "jp": "バンザイ猫ときをつけ猫"
    },
    "summary": {
-    "en": "Standing very straight and taking it very seriously.",
-    "jp": "背筋を伸ばして、いたって真剣。"
+    "en": "Standing at attention. Very serious.",
+    "jp": "背筋をぴんと伸ばして、いたって真剣。"
    },
    "photo": "personal-attention-cat-tuxedo.jpg",
+   "cut": "personal-attention-cat-tuxedo-cut.webp",
+   "same_design": null
+  },
+  {
+   "slug": "bubbles",
+   "group": "more",
+   "name": {
+    "en": "Bubbles",
+    "jp": "バブルス"
+   },
+   "series_label": {
+    "en": "The Powerpuff Girls",
+    "jp": "パワーパフガールズ"
+   },
+   "summary": {
+    "en": "In flight, with a very big smile.",
+    "jp": "満面の笑顔で飛行中。"
+   },
+   "photo": "personal-bubbles.jpg",
+   "cut": "personal-bubbles-cut.webp",
+   "same_design": null
+  },
+  {
+   "slug": "hoppe-chan-rainbow-blue",
+   "group": "more",
+   "name": {
+    "en": "Hoppe-chan, clear blue",
+    "jp": "ほっぺちゃん（ブルー）"
+   },
+   "series_label": {
+    "en": "Rainbow Jewel Mejirushi Collection",
+    "jp": "レインボージュエルめじるしコレクション"
+   },
+   "summary": {
+    "en": "Cut like a jewel, with a blue bow.",
+    "jp": "宝石のようなカットに、青いリボン。"
+   },
+   "photo": "personal-hoppe-chan-rainbow-blue.jpg",
+   "cut": "personal-hoppe-chan-rainbow-blue-cut.webp",
+   "same_design": null
+  },
+  {
+   "slug": "shinji",
+   "group": "more",
+   "name": {
+    "en": "Shinji Ikari",
+    "jp": "碇シンジ"
+   },
+   "series_label": {
+    "en": "EVA POCKET",
+    "jp": "EVA POCKET"
+   },
+   "summary": {
+    "en": "A white shirt and a quiet half-smile.",
+    "jp": "白いシャツと、控えめな笑み。"
+   },
+   "photo": "personal-shinji.jpg",
+   "cut": "personal-shinji-cut.webp",
+   "same_design": null
+  },
+  {
+   "slug": "rei",
+   "group": "more",
+   "name": {
+    "en": "Rei Ayanami",
+    "jp": "綾波レイ"
+   },
+   "series_label": {
+    "en": "EVA POCKET",
+    "jp": "EVA POCKET"
+   },
+   "summary": {
+    "en": "Pale blue hair and red eyes.",
+    "jp": "淡い青の髪と、赤い目。"
+   },
+   "photo": "personal-rei.jpg",
+   "cut": "personal-rei-cut.webp",
+   "same_design": null
+  },
+  {
+   "slug": "camera-man",
+   "group": "more",
+   "name": {
+    "en": "Camera Man B",
+    "jp": "カメラ男B"
+   },
+   "series_label": {
+    "en": "NO MORE Movie Piracy",
+    "jp": "NO MORE映画泥棒"
+   },
+   "summary": {
+    "en": "From the anti-piracy film shown in Japanese cinemas.",
+    "jp": "日本の映画館で流れる、盗撮防止の映像でおなじみ。"
+   },
+   "photo": "personal-camera-man.jpg",
+   "cut": "personal-camera-man-cut.webp",
    "same_design": null
   }
  ]

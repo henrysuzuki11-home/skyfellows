@@ -40,8 +40,9 @@ Claude Codeへの依頼例：「新しい写真を2枚 Products に入れた。A
 ## 個人コレクションの紹介
 `personal.json` から `personal-collection.html` と、トップの紹介欄を作ります。ご紹介だけのページで、表示は「個人コレクション／売却未定」です。
 
-- 1件に書けるのは `slug`、`category`、`name`、`series_label`、`summary`、`photo`、`same_design` だけです。価格、在庫、販売先の項目を足すとエラーになります。
-- `photo` は `personal-○○.jpg` の形の名前にします。元の写真のファイル名やフォルダ名は使いません。
+- 1件に書けるのは `slug`、`group`、`name`、`series_label`、`summary`、`photo`、`cut`、`same_design` だけです。価格、在庫、販売先の項目を足すとエラーになります。
+- `photo` は背景付きの写真で `personal-○○.jpg`、`cut` は背景を切り抜いた写真で `personal-○○-cut.webp` の形の名前にします。どちらも必要です。元の写真のファイル名やフォルダ名は使いません。
+- `group` は、同じファイルの `groups` にある `id` から選びます。ページの見出しは `groups` の順、商品は `items` の順に並びます。
 - `same_design` には、同じデザインの商品が `products.json` にあるときだけ、その `id` を入れます。同じ現物という意味ではありません。
 - 「販売中」「希少」「正規品保証」など、確認していない言葉や販売を思わせる言葉は書きません。
 - 載せるのをやめるときは `publish` を `false` にして実行し、残った `personal-collection.html` を削除します。
