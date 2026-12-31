@@ -13,8 +13,8 @@ skyfellow-site/
 ├── skyfellow-logo.jpg              ← Official Skyfellow logo (header brand mark)
 ├── suzuki-profile-photo.jpeg       ← Suzuki photo for Founding Members section
 ├── miwa-profile-photo.jpeg         ← Miwa photo for Founding Members section
-├── suzuki-greeting-photo.jpg       ← Suzuki portrait for Greeting section (Representative)
-├── miwa-greeting-photo.jpg         ← Miwa portrait for Greeting section (Partner)
+├── suzuki-greeting-photo.jpg       ← Not used on the page (kept in the repository)
+├── miwa-greeting-photo.jpg         ← Not used on the page (kept in the repository)
 ├── skyfellow-hero-bg.jpeg          ← Hero section background image
 ├── skyfellow-global-network.jpeg   ← Purpose section supporting image
 ├── skyfellow-bridge-concept.jpeg   ← Approach section supporting image
@@ -22,7 +22,12 @@ skyfellow-site/
 ```
 
 ### Notes on photos
-- `suzuki-greeting-photo.jpg` and `miwa-greeting-photo.jpg` are currently set to the same images as the profile photos, so the site renders correctly out of the box. You may replace them with dedicated executive portraits (dark navy / charcoal business suit, conservative tie, professional studio framing) — keep the same filenames.
+- Only the two `*-profile-photo.jpeg` files are shown, once each, in the Profiles section.
+- `suzuki-greeting-photo.jpg` and `miwa-greeting-photo.jpg` are no longer shown on the page.
+
+### Collectibles photos
+- Files live in `collectibles/images/`. To replace a photo, save the new one under the same file name (square, 600px or larger).
+- `*-cut.webp` files are the same photos with the background removed (colours unchanged). Replace them together with the matching `.jpg`.
 
 ---
 

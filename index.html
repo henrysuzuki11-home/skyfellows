@@ -14,12 +14,14 @@
      crossorigin="anonymous"></script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Skyfellow Initiative | Connecting People, Ideas and Opportunities Across Borders</title>
-<meta name="description" content="Skyfellow Initiative is an independent initiative connecting people, ideas and business opportunities across borders: cross-border business development between global platforms and emerging technology ecosystems, plus Japanese collectibles and an upcoming classic cars theme." />
-<meta property="og:title" content="Skyfellow Initiative | Connecting People, Ideas and Opportunities Across Borders" />
-<meta property="og:description" content="Skyfellow Initiative is an independent initiative connecting people, ideas and business opportunities across borders: cross-border business development between global platforms and emerging technology ecosystems, plus Japanese collectibles and an upcoming classic cars theme." />
+<title>Skyfellow Initiative | Business development between Japan and the world</title>
+<meta name="description" content="Skyfellow Initiative helps businesses explore new markets, identify potential partners and prepare early discussions between Japan and the world. Also home to a Japanese collectibles preview and an upcoming classic cars theme." />
+<meta property="og:title" content="Skyfellow Initiative | Business development between Japan and the world" />
+<meta property="og:description" content="Skyfellow Initiative helps businesses explore new markets, identify potential partners and prepare early discussions between Japan and the world. Also home to a Japanese collectibles preview and an upcoming classic cars theme." />
 <meta property="og:type" content="website" />
-<meta property="og:image" content="skyfellow-ogp.jpeg" />
+<meta property="og:image" content="https://skyfellow-initiative.com/skyfellow-ogp.jpeg" />
+  <meta property="og:url" content="https://skyfellow-initiative.com/" />
+  <link rel="canonical" href="https://skyfellow-initiative.com/" />
 <style>
 /* ─── Reset ──────────────────────────────────────────────── */
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -99,113 +101,62 @@ nav{display:flex;align-items:center;gap:2px}
 .mob-lang{display:flex;gap:8px;padding-top:14px}
 
 /* ─── Hero ────────────────────────────────────────────────── */
-#hero{position:relative;min-height:90vh;display:flex;align-items:center;overflow:hidden}
-.h-bg{position:absolute;inset:0;background:url('skyfellow-hero-bg.jpeg') center/cover no-repeat}
-.h-ov{position:absolute;inset:0;background:linear-gradient(160deg,rgba(234,247,255,.72) 0%,rgba(14,36,56,.55) 100%)}
-.h-ct{position:relative;z-index:2;padding:100px 0 80px;max-width:760px}
-.h-glass{background:rgba(255,255,255,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(203,213,225,.7);border-radius:var(--r-lg);padding:44px 48px;box-shadow:0 8px 40px rgba(14,36,56,.12)}
-.h-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(14,165,233,.1);border:1px solid rgba(14,165,233,.25);border-radius:20px;padding:6px 14px;font-size:.71rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--sky-deep);margin-bottom:24px}
-.h-tag::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--sky-dark);animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.3)}}
-.h-title{font-size:clamp(2.1rem,5.5vw,3.6rem);font-weight:800;color:var(--navy);letter-spacing:-.03em;line-height:1.1;margin-bottom:18px}
-.h-sub{font-size:clamp(.93rem,1.7vw,1.13rem);color:var(--sky-deep);font-weight:600;margin-bottom:22px;line-height:1.5;max-width:620px}
-.h-body{font-size:.97rem;color:var(--slate);max-width:580px;line-height:1.8;margin-bottom:34px}
-.h-body + .h-body{margin-top:-20px}
+#hero{position:relative;padding:0;background:var(--navy-deep) url('skyfellow-hero-bg.jpeg') 62% 50%/cover no-repeat}
+#hero::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,36,56,.94) 0%,rgba(14,36,56,.8) 48%,rgba(14,36,56,.3) 100%)}
+.h-ct{position:relative;padding:clamp(72px,11vw,136px) 0 clamp(64px,9vw,116px);max-width:720px;color:var(--white)}
+.h-tag{font-size:.95rem;font-weight:600;color:var(--soft-blue);margin-bottom:18px}
+.h-title{font-size:clamp(2.2rem,5.4vw,3.9rem);font-weight:800;letter-spacing:-.03em;line-height:1.1;margin-bottom:22px;text-wrap:balance}
+.lang-jp .h-title{letter-spacing:0;line-height:1.25;font-size:clamp(2rem,4.8vw,3.4rem)}
+.nb{display:inline-block}
+.h-body{font-size:clamp(1.03rem,1.6vw,1.2rem);line-height:1.75;max-width:600px;margin-bottom:32px}
 .h-ctas{display:flex;gap:14px;flex-wrap:wrap}
 
 /* ─── Sections ────────────────────────────────────────────── */
-section{padding:88px 0}
-#purpose{background:var(--sky-mist)}
-#focus{background:var(--white)}
-#approach{background:var(--pale-sky)}
-#profiles{background:var(--white)}
-#why{background:var(--sky-mist)}
-#context{background:var(--pale-sky)}
-#backgrounds{background:var(--white);padding:60px 0}
+section{padding:84px 0}
+#purpose,#approach,#about{background:var(--sky-mist)}
+#focus,#profiles{background:var(--white)}
 #contact{background:var(--navy)}
 #disclaimer{background:var(--navy-deep);padding:36px 0;border-top:1px solid rgba(255,255,255,.07)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(32px,5vw,72px);align-items:start}
+.lead-p{font-size:1.06rem;line-height:1.85;margin-bottom:18px}
+.help{list-style:none}
+.help li{padding:24px 0;border-top:1px solid var(--silver-blue)}
+.help li:first-child{padding-top:0;border-top:0}
+h3{font-size:1.14rem;font-weight:700;color:var(--navy);line-height:1.4;margin-bottom:6px}
+.scope{margin-top:32px;padding-top:24px;border-top:1px solid var(--silver-blue);font-size:.95rem;max-width:860px}
 
-/* ─── Purpose ─────────────────────────────────────────────── */
-.purpose-g{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-.purpose-g p{color:var(--slate);font-size:1.01rem;line-height:1.85;margin-bottom:18px}
-.purpose-g p:last-child{margin-bottom:0}
-.img-wrap{border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-lg);background:var(--soft-blue)}
-.img-wrap.aspect-169{aspect-ratio:16/9}
-.img-wrap.aspect-43{aspect-ratio:4/3}
-.img-wrap img{width:100%;height:100%;object-fit:cover;opacity:.9}
+/* ─── Fields ──────────────────────────────────────────────── */
+.fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 40px;margin-top:40px}
+.fields p{font-size:.97rem}
+.fields .f-note{background:var(--pale-sky);border-radius:var(--r-md);padding:20px 22px;font-size:.88rem;line-height:1.7}
 
-/* ─── Focus ───────────────────────────────────────────────── */
-.focus-g{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
-.f-card{background:var(--white);border-radius:var(--r-md);padding:28px 26px;border:1px solid var(--soft-blue);transition:box-shadow var(--ease),transform var(--ease),border-color var(--ease);position:relative;overflow:hidden}
-.f-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--sky-dark);opacity:0;transition:opacity var(--ease)}
-.f-card:hover{box-shadow:var(--shadow-md);transform:translateY(-3px);border-color:rgba(14,165,233,.3)}
-.f-card:hover::before{opacity:1}
-.f-icon{width:40px;height:40px;border-radius:10px;background:var(--pale-sky);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
-.f-icon svg{width:20px;height:20px;stroke:var(--sky-dark);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.f-card h3{font-size:.94rem;font-weight:700;color:var(--navy);margin-bottom:10px;line-height:1.3}
-.f-card p{font-size:.87rem;color:var(--slate);line-height:1.75}
+/* ─── Steps ───────────────────────────────────────────────── */
+.steps{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px;margin-top:40px}
+.s-num{width:38px;height:38px;border-radius:50%;background:var(--sky-btn);color:var(--white);font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.steps p{font-size:.93rem;line-height:1.7}
 
-/* ─── Approach ────────────────────────────────────────────── */
-.approach-g{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:flex-start}
-.sticky-img{position:sticky;top:90px}
-.steps{display:flex;flex-direction:column}
-.step{display:flex;gap:20px;padding:24px 0;border-bottom:1px solid var(--soft-blue)}
-.step:last-child{border-bottom:none}
-.s-num{flex-shrink:0;width:36px;height:36px;border-radius:50%;background:var(--sky-dark);color:var(--white);font-size:.79rem;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:2px}
-.s-body h4{font-size:.94rem;font-weight:700;color:var(--navy);margin-bottom:6px}
-.s-body p{font-size:.89rem;color:var(--slate);line-height:1.75}
+/* ─── About ───────────────────────────────────────────────── */
+.vals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 32px}
+.vals p{font-size:.95rem}
 
 /* ─── Profiles ────────────────────────────────────────────── */
-.prof-intro{margin-bottom:52px}
-.prof-g{display:grid;grid-template-columns:1fr 1fr;gap:32px}
-.p-card{background:var(--white);border-radius:var(--r-lg);padding:36px 32px 32px;border:1px solid var(--soft-blue);box-shadow:var(--shadow-sm);transition:box-shadow var(--ease)}
-.p-card:hover{box-shadow:var(--shadow-md)}
-.p-photo{width:96px;height:96px;border-radius:50%;overflow:hidden;border:3px solid rgba(14,165,233,.3);background:var(--soft-blue);margin-bottom:20px}
+.prof-g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,64px);margin-top:44px}
+.p-photo{width:min(240px,64vw);aspect-ratio:1;border-radius:var(--r-lg);overflow:hidden;background:var(--soft-blue);margin-bottom:22px}
 .p-photo img{width:100%;height:100%;object-fit:cover}
-.p-name{font-size:1.18rem;font-weight:700;color:var(--navy);line-height:1.2;margin-bottom:2px}
-.p-name2{font-size:.94rem;color:var(--slate);font-weight:500;margin-bottom:14px}
-.p-role{font-size:.79rem;color:var(--slate);line-height:1.65;margin-bottom:20px;padding-bottom:18px;border-bottom:1px solid var(--soft-blue)}
-.p-bio{font-size:.9rem;color:var(--slate);line-height:1.8;margin-bottom:16px}
-.p-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
-.tag{background:var(--pale-sky);color:var(--navy);font-size:.72rem;font-weight:600;padding:4px 10px;border-radius:20px;border:1px solid rgba(14,165,233,.2)}
-.p-links{display:flex;flex-direction:column;gap:8px}
-.link-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:4px}
-.bg-link{font-size:.77rem;color:var(--sky-deep);text-decoration:underline;text-underline-offset:2px}
-.bg-link:hover{color:var(--navy)}
-.li-link{font-size:.78rem;color:var(--slate);display:inline-flex;align-items:center;gap:5px}
-.li-link:hover{color:var(--sky-deep);text-decoration:underline}
-.li-link svg{width:14px;height:14px;fill:currentColor;flex-shrink:0}
-.bg-lbl{font-size:.71rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mist);margin-bottom:4px}
-
-/* ─── Why ─────────────────────────────────────────────────── */
-.why-g{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-.why-g .sec-title{color:var(--navy)}
-.why-g .eyebrow{color:var(--sky-dark)}
-.why-g .bar{background:var(--sky-dark)}
-.why-txt p{color:var(--slate);font-size:1rem;line-height:1.85;margin-bottom:18px}
-.why-txt p:last-child{margin-bottom:0}
-.pillars{display:flex;flex-direction:column;gap:16px}
-.pillar{background:var(--white);border:1px solid var(--soft-blue);border-left:3px solid var(--sky-dark);border-radius:0 var(--r-sm) var(--r-sm) 0;padding:18px 20px;box-shadow:var(--shadow-sm)}
-.pillar h4{font-size:.88rem;font-weight:700;color:var(--sky-deep);margin-bottom:6px;letter-spacing:.02em}
-.pillar p{font-size:.87rem;color:var(--slate);line-height:1.7;margin:0}
-
-/* ─── Context ─────────────────────────────────────────────── */
-.ctx-g{display:grid;grid-template-columns:1fr 1fr;gap:52px;margin-top:48px}
-.ctx-h{font-size:.81rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--sky-deep);margin-bottom:16px}
-.ctx-list{list-style:none;display:flex;flex-direction:column;gap:10px}
-.ctx-list li{display:flex;align-items:flex-start;gap:10px;font-size:.91rem;color:var(--slate);line-height:1.6}
-.ctx-list li::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--sky-dark);flex-shrink:0;margin-top:7px}
-.cand-cards{display:flex;flex-direction:column;gap:12px}
-.cand{background:var(--white);border:1px solid var(--soft-blue);border-radius:var(--r-md);padding:14px 18px;display:flex;align-items:center;gap:14px;box-shadow:var(--shadow-sm)}
-.cdot{width:8px;height:8px;border-radius:50%;background:var(--sky-dark);flex-shrink:0}
-.cname{font-size:.9rem;font-weight:600;color:var(--navy)}
-.ctx-note{margin-top:32px;padding:14px 18px;background:rgba(14,165,233,.07);border-left:3px solid var(--sky-dark);border-radius:0 var(--r-sm) var(--r-sm) 0;font-size:.79rem;color:var(--slate);line-height:1.65;grid-column:1/-1}
-
-/* ─── Backgrounds ─────────────────────────────────────────── */
-.bg-inner p{font-size:.9rem;color:var(--slate);line-height:1.8;margin-bottom:18px}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
-.chip{font-size:.77rem;color:var(--navy);background:var(--pale-sky);border:1px solid rgba(14,165,233,.22);border-radius:20px;padding:5px 13px;transition:border-color var(--ease),background var(--ease)}
-.chip:hover{border-color:var(--sky-dark);background:var(--soft-blue);text-decoration:none}
+/* same head size in both photos; crop only, no retouching */
+.p-suzuki img{transform:scale(1.55);transform-origin:54% 16%}
+.p-miwa img{object-position:47% 50%}
+.p-name{font-size:1.4rem;margin-bottom:0}
+.p-name2{color:var(--mist);margin-bottom:12px}
+.p-role{font-size:.93rem;line-height:1.7;color:var(--navy);margin-bottom:18px;padding-bottom:18px;border-bottom:1px solid var(--soft-blue)}
+.p-bio{margin-bottom:14px}
+.p-links{margin-top:20px;font-size:.9rem}
+.bg-lbl{font-weight:700;color:var(--navy)}
+.link-row{display:flex;gap:4px 16px;flex-wrap:wrap}
+.p-links a{color:var(--sky-deep);text-decoration:underline;text-underline-offset:3px;padding:4px 0;display:inline-block}
+.together{margin-top:48px;background:var(--pale-sky);border-radius:var(--r-lg);padding:32px 36px}
+.together p{max-width:860px}.together p+p{margin-top:14px}
+.small{font-size:.86rem;color:var(--slate)}
 
 /* ─── Contact ─────────────────────────────────────────────── */
 .contact-ct{text-align:center;max-width:600px;margin:0 auto}
@@ -228,49 +179,6 @@ footer{background:var(--navy);padding:26px 0 22px;border-top:1px solid rgba(255,
 .brand-logo span{font-size:.93rem;font-weight:700;letter-spacing:.07em;color:var(--navy);white-space:nowrap}
 .brand-logo:hover{text-decoration:none}
 
-/* ─── Greeting ────────────────────────────────────────────── */
-#greeting{background:var(--white);padding:96px 0}
-.greet-title{font-size:clamp(2.2rem,5vw,3.4rem);font-weight:800;color:var(--navy);letter-spacing:-.02em;line-height:1;margin-bottom:14px}
-.greet-title-bar{width:48px;height:3px;background:var(--sky-dark);border-radius:2px;margin-bottom:28px}
-.greet-lead{font-size:clamp(1.15rem,2vw,1.45rem);font-weight:700;color:var(--navy);line-height:1.5;max-width:760px;margin-bottom:24px;letter-spacing:-.01em}
-.greet-intro{font-size:.95rem;color:var(--slate);line-height:1.85;max-width:680px;margin-bottom:14px}
-.greet-divider{height:1px;background:var(--soft-blue);margin:56px 0}
-.greet-block{display:grid;grid-template-columns:340px 1fr;gap:48px;align-items:flex-start}
-.greet-block.reverse{grid-template-columns:1fr 340px}
-.greet-block.reverse .greet-photo-wrap{order:2}
-.greet-block.reverse .greet-msg{order:1}
-.greet-photo-wrap{border-radius:var(--r-md);overflow:hidden;aspect-ratio:4/5;background:var(--soft-blue);box-shadow:var(--shadow-md)}
-.greet-photo-wrap img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block}
-.greet-label{font-size:.75rem;font-weight:700;letter-spacing:.16em;color:var(--navy);margin-bottom:18px}
-.greet-headline{font-size:clamp(1.4rem,2.4vw,1.85rem);font-weight:800;color:var(--navy);line-height:1.35;letter-spacing:-.01em;margin-bottom:24px}
-.greet-body{font-size:.95rem;color:var(--slate);line-height:1.9;margin-bottom:18px}
-.greet-body:last-of-type{margin-bottom:28px}
-.greet-sig{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;padding-top:6px}
-.sig-label{font-size:.85rem;font-weight:600;color:var(--slate)}
-.sig-name{font-size:1.2rem;font-weight:800;color:var(--navy);letter-spacing:.01em}
-.sig-name-en{font-size:.82rem;color:var(--mist);font-weight:500;margin-left:4px}
-.values{margin-top:64px;background:var(--pale-sky);border:1px solid rgba(14,165,233,.15);border-radius:var(--r-lg);padding:40px 44px;display:grid;grid-template-columns:160px 1fr;gap:36px;align-items:center}
-.values-title{font-size:1.15rem;font-weight:800;color:var(--navy);line-height:1.3;letter-spacing:.04em}
-.values-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-.v-card{text-align:center}
-.v-icon{width:48px;height:48px;margin:0 auto 12px;display:flex;align-items:center;justify-content:center;color:var(--navy)}
-.v-icon svg{width:36px;height:36px;fill:currentColor}
-.v-card h4{font-size:.88rem;font-weight:700;color:var(--navy);margin-bottom:8px;letter-spacing:.01em}
-.v-card p{font-size:.78rem;color:var(--slate);line-height:1.65}
-
-/* ─── Name Origin ──────────────────────────────────────────── */
-#nameorigin{background:var(--pale-sky);padding:60px 0}
-.nameorigin-inner{max-width:820px;margin:0 auto;text-align:center}
-.nameorigin-card{background:rgba(255,255,255,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(14,165,233,.18);border-radius:var(--r-lg);padding:44px 52px;position:relative;overflow:hidden}
-.nameorigin-card::before{content:'"';position:absolute;top:-10px;left:28px;font-size:9rem;line-height:1;color:rgba(14,165,233,.08);font-family:Georgia,serif;pointer-events:none}
-.nameorigin-word{display:inline-flex;align-items:center;gap:18px;margin-bottom:28px;flex-wrap:wrap;justify-content:center}
-.nw-block{display:flex;flex-direction:column;align-items:center;gap:4px}
-.nw-term{font-size:1.45rem;font-weight:800;color:var(--navy);letter-spacing:-.01em;font-style:italic}
-.nw-def{font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--sky-deep)}
-.nw-plus{font-size:1.6rem;font-weight:300;color:var(--silver-blue);line-height:1;margin-top:4px}
-.nameorigin-divider{width:1px;height:40px;background:var(--soft-blue);margin:0 4px;align-self:center}
-.nameorigin-body{font-size:1.02rem;color:var(--slate);line-height:1.85;max-width:680px;margin:0 auto}
-
 /* ─── Three areas ─────────────────────────────────────────── */
 #areas{background:var(--white);padding:80px 0}
 .area-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}
@@ -284,19 +192,16 @@ footer{background:var(--navy);padding:26px 0 22px;border-top:1px solid rgba(255,
 .a-body p{font-size:.94rem;line-height:1.75;margin-bottom:22px}
 .a-body .btn{margin-top:auto;align-self:flex-start}
 .area-note{margin-top:26px;font-size:.84rem;color:var(--mist);line-height:1.7;max-width:820px}
-#business{background:var(--navy);padding:52px 0}
-#business .sec-title{color:var(--white);margin-bottom:10px}
-#business p{color:var(--soft-blue);max-width:760px}
 .biz-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-.biz-links a{font-size:.88rem;font-weight:600;color:var(--white);border:1px solid rgba(255,255,255,.45);border-radius:24px;padding:9px 18px;transition:background var(--ease)}
-.biz-links a:hover{background:rgba(255,255,255,.16)}
+.biz-links a{font-size:.9rem;font-weight:600;color:var(--navy);background:var(--white);border:1px solid var(--silver-blue);border-radius:24px;padding:9px 18px;transition:background var(--ease)}
+.biz-links a:hover{border-color:var(--sky-deep)}
 .soon{display:inline-block;font-size:.68rem;font-weight:700;line-height:1;color:var(--sky-deep);background:var(--pale-sky);border:1px solid rgba(3,105,161,.3);border-radius:10px;padding:3px 7px;margin-left:5px;vertical-align:1px}
 .ft-links{display:flex;flex-wrap:wrap;gap:6px 18px}
 .ft-links a{font-size:.8rem;color:rgba(234,247,255,.85);padding:4px 0}
 .ft-links a:hover{color:var(--white);text-decoration:underline}
 :where(a,button):focus-visible{outline:3px solid var(--sky-deep);outline-offset:3px;border-radius:4px}
-#business a:focus-visible,#contact a:focus-visible,footer a:focus-visible{outline-color:var(--white)}
-section[id],#about{scroll-margin-top:64px}
+#hero a:focus-visible,#contact a:focus-visible,footer a:focus-visible{outline-color:var(--white)}
+section[id],[id^="a-"],#business,#greeting,#nameorigin,#context,#why,#backgrounds{scroll-margin-top:64px}
 
 @media(max-width:1080px){
   nav{display:none}
@@ -304,27 +209,20 @@ section[id],#about{scroll-margin-top:64px}
 }
 @media(max-width:960px){
   section{padding:64px 0}
-  .purpose-g,.approach-g,.why-g,.ctx-g,.prof-g{grid-template-columns:1fr;gap:36px}
-  .focus-g{grid-template-columns:repeat(2,1fr)}
-  .sticky-img{position:static}
+  .split{grid-template-columns:1fr}
+  .fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:1fr;gap:22px}
+  .steps li{display:grid;grid-template-columns:38px 1fr;gap:0 18px}
+  .steps .s-num{grid-row:span 2}
   .area-g{grid-template-columns:1fr;max-width:560px}
-  #greeting{padding:64px 0}
-  .greet-block,.greet-block.reverse{grid-template-columns:1fr;gap:28px}
-  .greet-block.reverse .greet-photo-wrap{order:0}
-  .greet-block.reverse .greet-msg{order:0}
-  .greet-photo-wrap{aspect-ratio:16/10;max-width:480px}
-  .values{grid-template-columns:1fr;gap:24px;padding:32px}
-  .values-grid{grid-template-columns:repeat(2,1fr);gap:24px}
 }
-@media(max-width:600px){
-  .container{padding:0 18px}
-  .focus-g{grid-template-columns:1fr}
-  .h-glass{padding:28px 24px}
-  .h-ctas{flex-direction:column}
-  .ctx-g{grid-template-columns:1fr}
-  .prof-g{grid-template-columns:1fr}
+@media(max-width:700px){
+  .container{padding:0 20px}
+  .fields,.prof-g,.vals{grid-template-columns:1fr}
+  .prof-g{gap:52px}
+  .together{padding:26px 22px}
   .ft{flex-direction:column;text-align:center}
-  .values-grid{grid-template-columns:1fr;gap:20px}
+  .ft-links{justify-content:center}
   .brand-logo span{display:none}
 }
 </style>
@@ -373,38 +271,14 @@ section[id],#about{scroll-margin-top:64px}
 
 <!-- HERO -->
 <section id="hero">
-  <div class="h-bg"></div>
-  <div class="h-ov"></div>
   <div class="container">
     <div class="h-ct">
-      <div class="h-glass">
-
-      <div class="en">
-        <div class="h-tag">Independent Initiative</div>
-        <h1 class="h-title">Skyfellow Initiative</h1>
-        <p class="h-sub">Connecting people, ideas and business opportunities across borders</p>
-        <p class="h-body">Our business development work, led by Hidemichi Suzuki and Akira Miwa, connects global platforms with emerging technology ecosystems. It supports early-stage market mapping, partner discovery, and the structuring of potential collaboration themes across technology, mobility, supply chain, and industrial domains.</p>
-        <p class="h-body">Skyfellow is also introducing Japanese collectibles and preparing a classic cars theme.</p>
-        <div class="h-ctas">
-          <a href="#areas" class="btn btn-primary">See our three areas</a>
-          <a href="#profiles" class="btn btn-outline-navy">View Profiles</a>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSeTvJIHD_VzCS0k62BAvbBZLiiRW53IRxG9vadKLNTo1fCPhw/viewform?usp=header" target="_blank" rel="noopener noreferrer" class="btn btn-outline-navy">Contact</a>
-        </div>
-      </div>
-
-      <div class="jp">
-        <div class="h-tag">独立型イニシアチブ</div>
-        <h1 class="h-title">Skyfellow Initiative</h1>
-        <p class="h-sub">国境を越えて、人・アイデア・事業機会をつなぐ</p>
-        <p class="h-body">事業開発では、鈴木 英道と三輪 明が中心となり、グローバル企業・産業プラットフォームと新興テクノロジー・エコシステムをつなぎます。初期段階の市場整理、候補企業探索、パートナー候補の把握、協業テーマの設計を支援します。</p>
-        <p class="h-body">あわせて、日本のコレクティブルの紹介と、クラシックカー企画の準備を進めています。</p>
-        <div class="h-ctas">
-          <a href="#areas" class="btn btn-primary">3つの分野を見る</a>
-          <a href="#profiles" class="btn btn-outline-navy">プロフィールを見る</a>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLScNIMPz_OXVuIODatJYVQcRsLdIjaANQI_PssBytsn-0CDx2g/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn btn-outline-navy">問い合わせる</a>
-        </div>
-      </div>
-
+      <p class="h-tag"><span class="en">Skyfellow Initiative, an independent business development initiative</span><span class="jp">Skyfellow Initiative｜独立型の事業開発イニシアチブ</span></p>
+      <h1 class="h-title"><span class="en">Connecting opportunities across Japan and the world</span><span class="jp"><span class=nb>日本と世界の</span><span class=nb>可能性を、</span><span class=nb>つなぐ。</span></span></h1>
+      <p class="h-body"><span class="en">We help businesses explore new markets, identify potential partners and turn early ideas into meaningful conversations.</span><span class="jp">新しい市場や事業機会を探す企業に向けて、市場の整理、パートナー候補の探索、初期段階の協議を支援します。</span></p>
+      <div class="h-ctas">
+        <a href="#business" class="btn btn-primary"><span class="en">How we can help</span><span class="jp">支援内容を見る</span></a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeTvJIHD_VzCS0k62BAvbBZLiiRW53IRxG9vadKLNTo1fCPhw/viewform?usp=header" target="_blank" rel="noopener noreferrer" class="btn btn-ghost en">Contact us</a><a href="https://docs.google.com/forms/d/e/1FAIpQLScNIMPz_OXVuIODatJYVQcRsLdIjaANQI_PssBytsn-0CDx2g/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn btn-ghost jp">問い合わせる</a>
       </div>
     </div>
   </div>
@@ -413,23 +287,23 @@ section[id],#about{scroll-margin-top:64px}
 <!-- THREE AREAS -->
 <section id="areas">
   <div class="container">
-    <h2 class="sec-title"><span class="en">Three areas to explore</span><span class="jp">3つの分野</span></h2>
+    <h2 class="sec-title"><span class="en">What you’ll find here</span><span class="jp">3つの入口</span></h2>
     <div class="bar"></div>
-    <p class="sec-intro"><span class="en">Choose the area that brought you here.</span><span class="jp">ご関心のある分野をお選びください。</span></p>
+    <p class="sec-intro"><span class="en">Business development is our main work. Alongside it, we are developing two smaller projects.</span><span class="jp">事業開発を主軸に、2つの企画をあわせて進めています。</span></p>
     <div class="area-g">
       <article class="a-card">
         <div class="a-img"><img src="skyfellow-bridge-concept.jpeg" alt="" width="640" height="400" loading="lazy" /></div>
         <div class="a-body">
           <h3><span class="en">Business Development</span><span class="jp">事業開発</span></h3>
-          <p><span class="en">Connecting businesses, ideas and opportunities across borders, from market mapping to structured collaboration themes.</span><span class="jp">市場整理から協業テーマの設計まで、国境を越えて企業・アイデア・機会をつなぎます。</span></p>
-          <a href="#business" class="btn btn-primary"><span class="en">Explore Business Development</span><span class="jp">事業開発を見る</span></a>
+          <p><span class="en">For companies looking beyond their home market: international business development, partner search and preparation for early discussions.</span><span class="jp">海外との事業開発、パートナー候補の探索、協議に向けた準備を支援します。</span></p>
+          <a href="#business" class="btn btn-primary"><span class="en">How we can help</span><span class="jp">支援内容を見る</span></a>
         </div>
       </article>
       <article class="a-card">
         <div class="a-img"><img src="collectibles/images/og-collectibles.jpg" alt="Miniature sleepy bulldog charm sitting on a wooden shelf" width="640" height="400" loading="lazy" /></div>
         <div class="a-body">
           <h3><span class="en">Japanese Collectibles</span><span class="jp">日本のコレクティブル</span></h3>
-          <p><span class="en">Discover Japanese capsule toys, character charms and miniature finds. A collection preview, not a shop.</span><span class="jp">日本のカプセルトイ、キャラクターチャーム、ミニチュアを紹介します。現在はコレクションの紹介のみで、販売は行っていません。</span></p>
+          <p><span class="en">Japanese capsule toys and character charms, with photos and short stories. A first look; sales have not started.</span><span class="jp">日本のカプセルトイやキャラクターチャームを、写真と読み物で紹介します。販売はまだ始めていません。</span></p>
           <a href="collectibles/index.html" class="btn btn-primary"><span class="en">Explore Collectibles</span><span class="jp">コレクティブルを見る</span></a>
         </div>
       </article>
@@ -437,7 +311,7 @@ section[id],#about{scroll-margin-top:64px}
         <div class="a-img"><img src="classic-cars/classic-cars-illustration.svg" alt="Illustration of a classic coupe on a coastal road" width="640" height="400" loading="lazy" /><span class="a-soon"><span class="en">Coming soon</span><span class="jp">準備中</span></span></div>
         <div class="a-body">
           <h3><span class="en">Classic Cars</span><span class="jp">クラシックカー</span></h3>
-          <p><span class="en">Exploring classic car connections between New Zealand and Japan. This area is still in preparation.</span><span class="jp">ニュージーランドと日本をつなぐクラシックカーの企画です。現在準備中です。</span></p>
+          <p><span class="en">A project in preparation about classic cars in New Zealand and Japan.</span><span class="jp">ニュージーランドと日本のクラシックカーに関する企画を準備しています。</span></p>
           <a href="classic-cars/index.html" class="btn btn-outline-navy"><span class="en">Read the preview</span><span class="jp">予告を見る</span></a>
         </div>
       </article>
@@ -446,756 +320,121 @@ section[id],#about{scroll-margin-top:64px}
   </div>
 </section>
 
-<!-- BUSINESS DEVELOPMENT (entry) -->
-<section id="business">
-  <div class="container">
-    <h2 class="sec-title"><span class="en">Business Development</span><span class="jp">事業開発</span></h2>
-    <p><span class="en">Connecting global platforms with emerging technology ecosystems.</span><span class="jp">グローバルプラットフォームと新興テクノロジー・エコシステムをつなぎます。</span></p>
-    <div class="biz-links">
-      <a href="#purpose"><span class="en">Purpose</span><span class="jp">目的</span></a>
-      <a href="#focus"><span class="en">Focus Areas</span><span class="jp">重点領域</span></a>
-      <a href="#approach"><span class="en">Approach</span><span class="jp">進め方</span></a>
-      <a href="#context"><span class="en">Initial Strategic Context</span><span class="jp">初期検討領域</span></a>
-      <a href="#profiles"><span class="en">Profiles</span><span class="jp">メンバー</span></a>
-      <a href="#contact"><span class="en">Contact</span><span class="jp">お問い合わせ</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- PURPOSE -->
+<!-- BUSINESS DEVELOPMENT: what we help with -->
 <section id="purpose">
   <div class="container">
-
-    <div class="en">
-      <div class="purpose-g">
-        <div>
-          <span class="eyebrow">Our Purpose</span>
-          <h2 class="sec-title">Purpose of the Initiative</h2>
-          <div class="bar"></div>
-          <p>Skyfellow supports global companies and industrial platforms that are exploring new business development opportunities through external technology collaboration.</p>
-          <p>The initiative focuses on identifying relevant emerging technologies, startup candidates, VC-connected opportunities, and IPO-near companies that may contribute to future collaboration discussions.</p>
-          <p>It is not designed as an acquisition mandate or investment solicitation. At the initial stage, Skyfellow focuses on market mapping, hypothesis development, informal temperature checks, and the preparation of practical discussion themes before formal commercial engagement.</p>
-        </div>
-        <div class="img-wrap aspect-169">
-          <img src="skyfellow-global-network.jpeg" alt="Global network and cross-border connectivity" />
-        </div>
+    <div id="business"></div>
+    <div class="split">
+      <div>
+        <h2 class="sec-title"><span class="en">Business Development</span><span class="jp">事業開発</span></h2>
+        <div class="bar"></div>
+        <p class="lead-p"><span class="en">Skyfellow works with international companies and industrial businesses that want to find new opportunities by working with outside technology companies. Our starting point is Japan.</span><span class="jp">新しい事業機会を求めて、社外のテクノロジー企業との連携を検討する国際企業・産業企業を支援しています。まずは日本に関わるテーマを中心に取り組んでいます。</span></p>
+        <p class="lead-p"><span class="en">We join at the early stage, before formal commercial talks begin.</span><span class="jp">正式な商談に入る前の、初期段階からお手伝いします。</span></p>
+        <div class="biz-links"><a href="#focus"><span class="en">Fields we follow</span><span class="jp">対象分野</span></a><a href="#approach"><span class="en">How we work</span><span class="jp">進め方</span></a><a href="#profiles"><span class="en">Who we are</span><span class="jp">メンバー</span></a></div>
       </div>
+      <ul class="help">
+<li><h3><span class="en">Understand a market</span><span class="jp">市場を整理する</span></h3><p><span class="en">We map the companies, startups and technologies relevant to your question, so you can see where to look first.</span><span class="jp">ご関心のテーマに関わる企業、スタートアップ、技術を整理し、どこから検討すべきかを見えるようにします。</span></p></li>
+<li><h3><span class="en">Identify potential partners</span><span class="jp">パートナー候補を探す</span></h3><p><span class="en">We look for companies that may fit, including startups, growth companies and companies approaching an IPO.</span><span class="jp">スタートアップ、成長企業、IPOが近い企業などから、テーマに合う候補を探します。</span></p></li>
+<li><h3><span class="en">Prepare the first conversation</span><span class="jp">最初の協議を準備する</span></h3><p><span class="en">We define what is worth discussing and prepare clear materials that make sense to both sides, across languages and business cultures.</span><span class="jp">協議すべき論点を整理し、言語や商習慣の異なる双方に伝わる、分かりやすい資料を用意します。</span></p></li>
+      </ul>
     </div>
-
-    <div class="jp">
-      <div class="purpose-g">
-        <div>
-          <span class="eyebrow">目的</span>
-          <h2 class="sec-title">イニシアチブの目的</h2>
-          <div class="bar"></div>
-          <p>Skyfellow Initiativeは、外部テクノロジーとの連携を通じて、新たな事業開発機会を探索するグローバル企業・産業プラットフォームを支援するための取り組みです。</p>
-          <p>主な役割は、新興テクノロジー企業、スタートアップ、VCネットワーク、IPO準備・IPO近接企業などを整理し、将来的な協業可能性を検討するための初期仮説を構築することです。</p>
-          <p>本イニシアチブは、買収・出資案件の斡旋を目的とするものではありません。初期段階では、市場整理、候補企業の抽出、非公式な温度感確認、正式協議前のテーマ設計を中心に行います。</p>
-        </div>
-        <div class="img-wrap aspect-169">
-          <img src="skyfellow-global-network.jpeg" alt="グローバルネットワークと国際接続" />
-        </div>
-      </div>
-    </div>
-
+    <p class="scope"><span class="en">This work is not intended as an acquisition mandate or an investment solicitation.</span><span class="jp">Skyfellow Initiativeは、買収・出資案件の斡旋を目的とするものではありません。</span></p>
   </div>
 </section>
 
-<!-- FOCUS AREAS -->
+<!-- FIELDS (Focus Areas + Initial Strategic Context) -->
 <section id="focus">
   <div class="container">
-
-    <div class="en">
-      <span class="eyebrow">What We Focus On</span>
-      <h2 class="sec-title">Focus Areas</h2>
-      <div class="bar"></div>
-      <div class="focus-g">
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div>
-          <h3>Emerging Technology Mapping</h3>
-          <p>Identifying relevant technology companies, startups, and innovation themes across selected industrial domains.</p>
-        </div>
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-          <h3>Mobility &amp; Industrial Platforms</h3>
-          <p>Exploring collaboration themes across mobility, automotive, logistics, infrastructure, and industrial technology fields.</p>
-        </div>
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
-          <h3>Supply Chain Resilience &amp; BCP</h3>
-          <p>Mapping solutions related to procurement visibility, supplier risk, business continuity, and supply chain resilience.</p>
-        </div>
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-          <h3>VC &amp; IPO-Near Company Interface</h3>
-          <p>Leveraging professional networks to understand promising companies before or around major growth stages.</p>
-        </div>
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
-          <h3>Strategic Communication</h3>
-          <p>Structuring clear narratives and discussion materials for global and regional stakeholders.</p>
-        </div>
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
-          <h3>Cross-Border Business Development</h3>
-          <p>Supporting practical coordination between global platforms and local technology ecosystems.</p>
-        </div>
-      </div>
+    <div id="context"></div>
+    <h2 class="sec-title"><span class="en">Fields we follow</span><span class="jp">対象分野</span></h2>
+    <div class="bar"></div>
+    <p class="sec-intro"><span class="en">We are not tied to one industry. These are the fields we are looking at first, mainly in connection with Japan.</span><span class="jp">特定の業界には限定していません。まずは日本に関わる次の分野を中心に検討しています。</span></p>
+    <div class="fields">
+<div><h3><span class="en">Mobility and location data</span><span class="jp">モビリティ・位置情報</span></h3><p><span class="en">Automotive, logistics and infrastructure, including location and mobility data services.</span><span class="jp">自動車、物流、インフラ、位置情報や移動データの活用など。</span></p></div>
+<div><h3><span class="en">Supply chains and business continuity</span><span class="jp">サプライチェーン・事業継続</span></h3><p><span class="en">Visibility in procurement, supplier risk, and keeping operations running through disruption (BCP).</span><span class="jp">調達の見える化、サプライヤーのリスク管理、災害時などの事業継続（BCP）。</span></p></div>
+<div><h3><span class="en">Security and authentication</span><span class="jp">セキュリティ・認証</span></h3><p><span class="en">Technologies that protect systems and confirm who or what can be trusted.</span><span class="jp">システムを守り、相手や情報が信頼できるかを確かめる技術。</span></p></div>
+<div><h3><span class="en">Industrial technology</span><span class="jp">産業技術</span></h3><p><span class="en">Tools and technologies that improve how industrial operations run.</span><span class="jp">産業の現場や業務の効率を高める技術やツール。</span></p></div>
+<div><h3><span class="en">Startups and growth companies</span><span class="jp">スタートアップ・成長企業</span></h3><p><span class="en">Promising companies, including those backed by venture capital or approaching an IPO.</span><span class="jp">ベンチャーキャピタルが支援する企業や、IPOが近い企業を含む有望企業。</span></p></div>
+<p class="f-note"><span class="en">These fields are examples only. They do not imply any formal relationship, endorsement, mandate, review process or ongoing transaction with a specific company.</span><span class="jp">ここに挙げた分野は例示です。特定企業との正式な関係、推奨、委任、検討プロセス、取引関係を示すものではありません。</span></p>
     </div>
-
-    <div class="jp">
-      <span class="eyebrow">重点領域</span>
-      <h2 class="sec-title">重点領域</h2>
-      <div class="bar"></div>
-      <div class="focus-g">
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div>
-          <h3>新興テクノロジーの整理</h3>
-          <p>特定の産業領域における有望なテクノロジー企業、スタートアップ、技術テーマを整理します。</p>
-        </div>
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-          <h3>モビリティ・産業プラットフォーム</h3>
-          <p>モビリティ、自動車、物流、インフラ、産業技術領域における協業テーマを検討します。</p>
-        </div>
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
-          <h3>サプライチェーン・BCP</h3>
-          <p>調達可視化、サプライヤーリスク、事業継続、サプライチェーン強靭化に関するソリューションを整理します。</p>
-        </div>
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-          <h3>VC・IPO近接企業との接点</h3>
-          <p>VCネットワークやIPO準備企業周辺の情報を活用し、成長企業の把握を支援します。</p>
-        </div>
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
-          <h3>戦略的コミュニケーション</h3>
-          <p>グローバル企業・地域側関係者向けに、分かりやすい提案ストーリーと協議資料を設計します。</p>
-        </div>
-        <div class="f-card">
-          <div class="f-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
-          <h3>クロスボーダー事業開発</h3>
-          <p>グローバルプラットフォームと各地域のテクノロジー・エコシステムをつなぐ実務的な調整を支援します。</p>
-        </div>
-      </div>
-    </div>
-
   </div>
 </section>
 
 <!-- APPROACH -->
 <section id="approach">
   <div class="container">
-
-    <div class="en">
-      <span class="eyebrow">How We Work</span>
-      <h2 class="sec-title">Project Approach</h2>
-      <div class="bar"></div>
-      <div class="approach-g">
-        <div class="img-wrap aspect-43 sticky-img">
-          <img src="skyfellow-bridge-concept.jpeg" alt="Bridge concept representing global platform connectivity" />
-        </div>
-        <div class="steps">
-          <div class="step"><div class="s-num">01</div><div class="s-body"><h4>Identify Relevant Domains</h4><p>Clarify the business themes, technology domains, and stakeholder needs.</p></div></div>
-          <div class="step"><div class="s-num">02</div><div class="s-body"><h4>Map Potential Candidates</h4><p>Identify startups, growth companies, IPO-near companies, and ecosystem players that may fit the initial themes.</p></div></div>
-          <div class="step"><div class="s-num">03</div><div class="s-body"><h4>Conduct Informal Temperature Checks</h4><p>Where appropriate, conduct informal discussions to understand interest level, timing, and practical feasibility.</p></div></div>
-          <div class="step"><div class="s-num">04</div><div class="s-body"><h4>Structure Collaboration Themes</h4><p>Organize possible discussion themes before any formal introduction or commercial negotiation.</p></div></div>
-          <div class="step"><div class="s-num">05</div><div class="s-body"><h4>Prepare Discussion Materials</h4><p>Create concise materials that help global and local stakeholders understand the opportunity clearly.</p></div></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="jp">
-      <span class="eyebrow">進め方</span>
-      <h2 class="sec-title">進め方</h2>
-      <div class="bar"></div>
-      <div class="approach-g">
-        <div class="img-wrap aspect-43 sticky-img">
-          <img src="skyfellow-bridge-concept.jpeg" alt="グローバルプラットフォームと新興エコシステムをつなぐコンセプト" />
-        </div>
-        <div class="steps">
-          <div class="step"><div class="s-num">01</div><div class="s-body"><h4>領域・テーマの整理</h4><p>事業テーマ、技術領域、関係者のニーズを明確化します。</p></div></div>
-          <div class="step"><div class="s-num">02</div><div class="s-body"><h4>候補企業の抽出</h4><p>スタートアップ、成長企業、IPO近接企業、関連エコシステムの中から初期テーマに合う候補を整理します。</p></div></div>
-          <div class="step"><div class="s-num">03</div><div class="s-body"><h4>非公式な温度感確認</h4><p>必要に応じて、先方の関心度、タイミング、実務上の可能性を非公式に確認します。</p></div></div>
-          <div class="step"><div class="s-num">04</div><div class="s-body"><h4>協業テーマの設計</h4><p>正式な紹介や商談に入る前に、協議すべきテーマや論点を整理します。</p></div></div>
-          <div class="step"><div class="s-num">05</div><div class="s-body"><h4>協議資料の準備</h4><p>グローバル企業側・地域側の双方が機会を理解しやすいよう、簡潔な資料を作成します。</p></div></div>
-        </div>
-      </div>
-    </div>
-
+    <h2 class="sec-title"><span class="en">How we work</span><span class="jp">進め方</span></h2>
+    <div class="bar"></div>
+    <ol class="steps">
+<li><div class="s-num" aria-hidden="true">1</div><h3><span class="en">Clarify the question</span><span class="jp">テーマを決める</span></h3><p><span class="en">We agree on the business theme, the technology area and what each side needs.</span><span class="jp">事業テーマ、技術領域、関係者のニーズを明確にします。</span></p></li>
+<li><div class="s-num" aria-hidden="true">2</div><h3><span class="en">Map the candidates</span><span class="jp">候補を整理する</span></h3><p><span class="en">We list companies that may fit the theme.</span><span class="jp">テーマに合いそうな企業を整理します。</span></p></li>
+<li><div class="s-num" aria-hidden="true">3</div><h3><span class="en">Check interest informally</span><span class="jp">関心を確かめる</span></h3><p><span class="en">Where appropriate, we speak informally with companies about interest, timing and feasibility.</span><span class="jp">必要に応じて、関心の有無、時期、実現性を非公式にうかがいます。</span></p></li>
+<li><div class="s-num" aria-hidden="true">4</div><h3><span class="en">Shape the discussion</span><span class="jp">論点をまとめる</span></h3><p><span class="en">We organise the topics before any formal introduction or commercial negotiation.</span><span class="jp">正式な紹介や商談の前に、話し合うテーマを整理します。</span></p></li>
+<li><div class="s-num" aria-hidden="true">5</div><h3><span class="en">Prepare the materials</span><span class="jp">資料を用意する</span></h3><p><span class="en">We write concise materials so both sides can judge the opportunity clearly.</span><span class="jp">双方が機会を判断しやすいよう、簡潔な資料を作成します。</span></p></li>
+    </ol>
   </div>
 </section>
 
-<!-- ABOUT: greeting, name origin, profiles -->
-<div id="about"></div>
-<!-- GREETING -->
-<section id="greeting">
-  <div class="container">
-
-    <!-- EN -->
-    <div class="en">
-      <h2 class="greet-title">GREETING</h2>
-      <div class="greet-title-bar"></div>
-      <p class="greet-lead">Connecting the world and the new technology ecosystem to support the creation of new value.</p>
-      <p class="greet-intro">Skyfellow Initiative serves as a bridge between global platforms and emerging technology ecosystems, supporting business development, strategic partnerships, and the creation of investment opportunities.</p>
-      <p class="greet-intro">We are committed to creating long-term value based on trust and integrity.</p>
-
-      <div class="greet-divider"></div>
-
-      <!-- Representative Message — Suzuki -->
-      <div class="greet-block">
-        <div class="greet-photo-wrap">
-          <img src="suzuki-greeting-photo.jpg" alt="Hidemichi Suzuki, Representative" />
-        </div>
-        <div class="greet-msg">
-          <div class="greet-label">MESSAGE FROM OUR REPRESENTATIVE</div>
-          <h3 class="greet-headline">Building on trust,<br />creating the future together.</h3>
-          <p class="greet-body">We are entering a period of significant transformation in the global market. Technological innovation, shifts in industrial structures, geopolitical risks, and the emergence of new players are reshaping the business landscape. In such an environment, sustainable growth requires trusted partners and collaboration.</p>
-          <p class="greet-body">Skyfellow Initiative leverages practical experience and global networks to support partners in taking on new challenges and creating the future together.</p>
-          <p class="greet-body">Thank you for your continued support.</p>
-          <div class="greet-sig">
-            <span class="sig-label">Representative</span>
-            <span class="sig-name">Hidemichi Suzuki</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="greet-divider"></div>
-
-      <!-- Partner Message — Miwa (reverse layout) -->
-      <div class="greet-block reverse">
-        <div class="greet-photo-wrap">
-          <img src="miwa-greeting-photo.jpg" alt="Akira Miwa, Partner" />
-        </div>
-        <div class="greet-msg">
-          <div class="greet-label">MESSAGE FROM OUR PARTNER</div>
-          <h3 class="greet-headline">Discovering new possibilities,<br />advancing together.</h3>
-          <p class="greet-body">Innovation is born at the intersection of diverse knowledge, cultures, and perspectives.</p>
-          <p class="greet-body">We connect startups, corporations, investors, research institutions, and government organizations to design opportunities for collaboration and co-creation.</p>
-          <p class="greet-body">Skyfellow Initiative is committed to supporting the growth of our partners' businesses and contributing to society.</p>
-          <div class="greet-sig">
-            <span class="sig-label">Partner</span>
-            <span class="sig-name">Akira Miwa</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Values -->
-      <div class="values">
-        <div class="values-title">OUR<br />VALUES</div>
-        <div class="values-grid">
-          <div class="v-card">
-            <div class="v-icon"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4l-1.41-1.41L12 11.17 9 8.17 7.59 9.59 9 11zM3.34 7.91l1.42 1.41L7.59 6.5l-1.42-1.41-2.83 2.82zm14.6 7.78l1.42-1.41 2.83 2.83-1.42 1.41-2.83-2.83zM12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12z"/></svg></div>
-            <h4>Trust &amp; Integrity</h4>
-            <p>We value relationships above all else and act with honesty and integrity.</p>
-          </div>
-          <div class="v-card">
-            <div class="v-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg></div>
-            <h4>Global Perspective</h4>
-            <p>We take a global perspective to identify the right opportunities and create the right connections.</p>
-          </div>
-          <div class="v-card">
-            <div class="v-icon"><svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg></div>
-            <h4>Collaboration</h4>
-            <p>We collaborate with diverse partners to co-create new value.</p>
-          </div>
-          <div class="v-card">
-            <div class="v-icon"><svg viewBox="0 0 24 24"><path d="M3 13h2v8H3v-8zm4-6h2v14H7V7zm4 3h2v11h-2V10zm4-4h2v15h-2V6zm4-3h2v18h-2V3z"/></svg></div>
-            <h4>Sustainable Impact</h4>
-            <p>We pursue long-term impact and contribute to a better future for society.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- JP -->
-    <div class="jp">
-      <h2 class="greet-title">ご挨拶</h2>
-      <div class="greet-title-bar"></div>
-      <p class="greet-lead">グローバルと新興技術エコシステムをつなぎ、<br />新しい価値創造を支えます。</p>
-      <p class="greet-intro">Skyfellow Initiativeは、グローバルプラットフォームと新興技術エコシステムの橋渡し役として、事業開発、戦略的提携、投資機会の創出を支援します。</p>
-      <p class="greet-intro">私たちは、信頼と誠実さを基盤に、長期的な価値創造に貢献します。</p>
-
-      <div class="greet-divider"></div>
-
-      <!-- 代表挨拶 — 鈴木 英道 -->
-      <div class="greet-block">
-        <div class="greet-photo-wrap">
-          <img src="suzuki-greeting-photo.jpg" alt="鈴木 英道 代表" />
-        </div>
-        <div class="greet-msg">
-          <div class="greet-label">代表挨拶</div>
-          <h3 class="greet-headline">信頼を基盤に、未来を共に創る</h3>
-          <p class="greet-body">グローバル市場は今、大きな変革期を迎えています。技術の進化、産業構造の変化、地政学的リスク、そして新興企業の台頭。こうした環境の中で、企業が持続的に成長し、新しい価値を生み出すためには、信頼できるパートナーとの連携が不可欠です。</p>
-          <p class="greet-body">Skyfellow Initiativeは、長年の実務経験とグローバルネットワークを活かし、皆様の挑戦を支え、共に未来を創っていくことを使命としています。</p>
-          <p class="greet-body">今後ともご指導ご鞭撻のほど、よろしくお願い申し上げます。</p>
-          <div class="greet-sig">
-            <span class="sig-label">代表</span>
-            <span class="sig-name">鈴木 英道</span>
-            <span class="sig-name-en">Hidemichi Suzuki</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="greet-divider"></div>
-
-      <!-- パートナー挨拶 — 三輪 明 -->
-      <div class="greet-block reverse">
-        <div class="greet-photo-wrap">
-          <img src="miwa-greeting-photo.jpg" alt="三輪 明 パートナー" />
-        </div>
-        <div class="greet-msg">
-          <div class="greet-label">パートナー挨拶</div>
-          <h3 class="greet-headline">新たな可能性を見出し、共に前進する</h3>
-          <p class="greet-body">イノベーションは、異なる知識、異なる文化、異なる視点が交わることで生まれます。</p>
-          <p class="greet-body">私たちは、スタートアップ、大企業、投資家、研究機関、政府機関など、多様なプレイヤーをつなぎ、協業と共創の機会を設計します。</p>
-          <p class="greet-body">Skyfellow Initiativeが、皆様の事業成長と社会への貢献の一助となることを心より願っております。</p>
-          <div class="greet-sig">
-            <span class="sig-label">パートナー</span>
-            <span class="sig-name">三輪 明</span>
-            <span class="sig-name-en">Akira Miwa</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- 私たちの価値観 -->
-      <div class="values">
-        <div class="values-title">私たちの<br />価値観</div>
-        <div class="values-grid">
-          <div class="v-card">
-            <div class="v-icon"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4l-1.41-1.41L12 11.17 9 8.17 7.59 9.59 9 11zM3.34 7.91l1.42 1.41L7.59 6.5l-1.42-1.41-2.83 2.82zm14.6 7.78l1.42-1.41 2.83 2.83-1.42 1.41-2.83-2.83zM12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12z"/></svg></div>
-            <h4>信頼と誠実</h4>
-            <p>信頼関係を最も大切にし、誠実な行動を貫きます。</p>
-          </div>
-          <div class="v-card">
-            <div class="v-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg></div>
-            <h4>グローバル視点</h4>
-            <p>国境を越えた視点で、最適な機会を見つけます。</p>
-          </div>
-          <div class="v-card">
-            <div class="v-icon"><svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg></div>
-            <h4>共創と協業</h4>
-            <p>多様なパートナーと共に、新しい価値を創造します。</p>
-          </div>
-          <div class="v-card">
-            <div class="v-icon"><svg viewBox="0 0 24 24"><path d="M3 13h2v8H3v-8zm4-6h2v14H7V7zm4 3h2v11h-2V10zm4-4h2v15h-2V6zm4-3h2v18h-2V3z"/></svg></div>
-            <h4>持続的な価値創造</h4>
-            <p>短期的な成果だけでなく、長期的な価値を追求します。</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- NAME ORIGIN -->
-<section id="nameorigin">
-  <div class="container">
-    <div class="nameorigin-inner">
-
-      <div class="en">
-        <span class="eyebrow">The Name</span>
-        <h2 class="sec-title">Name Origin</h2>
-        <div class="bar" style="margin:0 auto 32px"></div>
-        <div class="nameorigin-card">
-          <div class="nameorigin-word">
-            <div class="nw-block">
-              <span class="nw-term">Sky</span>
-              <span class="nw-def">Openness &amp; Perspective</span>
-            </div>
-            <span class="nw-plus">+</span>
-            <div class="nw-block">
-              <span class="nw-term">Fellow</span>
-              <span class="nw-def">Trusted Partner</span>
-            </div>
-          </div>
-          <p class="nameorigin-body">Skyfellow combines "sky," representing openness, global perspective, and future possibilities, with "fellow," representing a trusted companion and practical partner. The name reflects the initiative's role as a calm, independent bridge between global platforms and emerging technology ecosystems.</p>
-        </div>
-      </div>
-
-      <div class="jp">
-        <span class="eyebrow">名称について</span>
-        <h2 class="sec-title">名称の由来</h2>
-        <div class="bar" style="margin:0 auto 32px"></div>
-        <div class="nameorigin-card">
-          <div class="nameorigin-word">
-            <div class="nw-block">
-              <span class="nw-term">Sky</span>
-              <span class="nw-def">開かれた視野・可能性</span>
-            </div>
-            <span class="nw-plus">+</span>
-            <div class="nw-block">
-              <span class="nw-term">Fellow</span>
-              <span class="nw-def">信頼できる伴走者</span>
-            </div>
-          </div>
-          <p class="nameorigin-body">Skyfellowは、「空」を意味する "Sky" と、信頼できる伴走者・仲間を意味する "fellow" を組み合わせた名称です。国や業界を越えた広い視野、将来への可能性、そして実務的に伴走する姿勢を表しています。</p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- PROFILES -->
+<!-- PROFILES (with Why Suzuki and Miwa + Professional Backgrounds) -->
 <section id="profiles">
   <div class="container">
+    <h2 class="sec-title"><span class="en">Who we are</span><span class="jp">メンバー</span></h2>
+    <div class="bar"></div>
+    <p class="sec-intro"><span class="en">Skyfellow was founded by Hidemichi Suzuki and Akira Miwa, who lead its business development work.</span><span class="jp">Skyfellow Initiativeは、鈴木 英道と三輪 明が創設しました。両名が事業開発を担当しています。</span></p>
+    <div class="prof-g">
+        <article>
+          <div class="p-photo p-suzuki"><img src="suzuki-profile-photo.jpeg" alt="Hidemichi Suzuki, outdoors, in a blue striped shirt" loading="lazy" /></div>
+          <h3 class="p-name"><span class="en">Hidemichi Suzuki</span><span class="jp">鈴木 英道</span></h3>
+          <p class="p-name2"><span class="en">鈴木 英道</span><span class="jp">Hidemichi Suzuki</span></p>
+          <p class="p-role en">Co-Founder, Skyfellow Initiative<br />Director / Chief Communication Officer, IQ121.COM Limited<br />Director, Amazon Natural Spring Waters Limited</p><p class="p-role jp">Skyfellow Initiative 共同創設者<br />IQ121.COM Limited 取締役 / Chief Communication Officer<br />Amazon Natural Spring Waters Limited 取締役</p>
+          <p class="p-bio"><span class="en">Suzuki works in cross-border business development, investor relations and strategic communication. He is a director authorized to represent IQ121.COM Limited and Amazon Natural Spring Waters Limited.</span><span class="jp">海外との事業開発、投資家対応、戦略的コミュニケーションに携わっています。IQ121.COM LimitedおよびAmazon Natural Spring Waters Limitedの代表権を有する取締役です。</span></p><p class="p-bio"><span class="en">His earlier experience includes Minsetsu, A-STORY and Aicello, across technology, natural resources, consumer products and overseas sales. He studied Finance and Aerospace Engineering at Arizona State University.</span><span class="jp">これまでにMinsetsu、A-STORY、Aicelloで経験を積み、テクノロジー、天然資源、消費財、海外営業などに携わりました。Arizona State UniversityでFinanceとAerospace Engineeringを学びました。</span></p><p class="p-bio"><span class="en">At Skyfellow, he focuses on overall direction, international communication, and contact with investors and venture capital firms.</span><span class="jp">Skyfellow Initiativeでは、全体の方向づけ、海外とのコミュニケーション、投資家・ベンチャーキャピタルとの調整を担います。</span></p>
+          <div class="p-links">
+            <div class="bg-lbl"><span class="en">Current and previous organisations</span><span class="jp">現在・過去の所属先</span></div>
+            <div class="link-row"><a href="https://www.iq121.com/" target="_blank" rel="noopener noreferrer">IQ121.COM Limited</a><a href="https://amazonspringwaters.com/" target="_blank" rel="noopener noreferrer">Amazon Natural Spring Waters</a><a href="https://minsetsu.com/" target="_blank" rel="noopener noreferrer">Minsetsu</a></div>
+            <a href="https://www.linkedin.com/in/henry-s-a04029219/" target="_blank" rel="noopener noreferrer"><span class="en">Hidemichi Suzuki on LinkedIn</span><span class="jp">鈴木 英道のLinkedIn</span></a>
+          </div>
+        </article>
 
-    <!-- EN Profiles -->
-    <div class="en">
-      <div class="prof-intro">
-        <span class="eyebrow">The Team</span>
-        <h2 class="sec-title">Founding Members</h2>
+        <article>
+          <div class="p-photo p-miwa"><img src="miwa-profile-photo.jpeg" alt="Akira Miwa in a navy jacket and white shirt" loading="lazy" /></div>
+          <h3 class="p-name"><span class="en">Akira Miwa</span><span class="jp">三輪 明</span></h3>
+          <p class="p-name2"><span class="en">三輪 明</span><span class="jp">Akira Miwa</span></p>
+          <p class="p-role en">Co-Founder, Skyfellow Initiative<br />Japan Business Development, IQ121.COM Limited<br />Former Business Development Lead / Former Advisor, Figurout, Inc.<br />Former Senior Manager, TAKARA PRINTING CO., LTD.</p><p class="p-role jp">Skyfellow Initiative 共同創設者<br />IQ121.COM Limited 日本国内事業開拓<br />元 Figurout, Inc. 事業開拓統括 / 元顧問<br />元 宝印刷株式会社 参事</p>
+          <p class="p-bio"><span class="en">Miwa works in business development in Japan for IQ121.COM Limited.</span><span class="jp">IQ121.COM Limitedの日本国内における事業開拓に携わっています。</span></p><p class="p-bio"><span class="en">He spent more than 25 years at TAKARA PRINTING CO., LTD., working with listed companies and companies preparing to go public on disclosure and investor relations. He later held roles at Minsetsu, Inc. and Figurout, Inc.</span><span class="jp">宝印刷株式会社に25年以上在籍し、上場企業やIPO準備企業のディスクロージャー、IRに関わる実務に携わりました。その後、Minsetsu, Inc.およびFigurout, Inc.でも、IR関連サービスや事業開発を担当しました。</span></p><p class="p-bio"><span class="en">At Skyfellow, he focuses on contact with companies in Japan and on finding promising technology companies, including those approaching an IPO.</span><span class="jp">Skyfellow Initiativeでは、日本企業との窓口と、IPOが近い企業を含む有望なテクノロジー企業の探索を担います。</span></p>
+          <div class="p-links">
+            <div class="bg-lbl"><span class="en">Current and previous organisations</span><span class="jp">現在・過去の所属先</span></div>
+            <div class="link-row"><a href="https://www.iq121.com/" target="_blank" rel="noopener noreferrer">IQ121.COM Limited</a><a href="https://www.takara-print.co.jp/" target="_blank" rel="noopener noreferrer">TAKARA PRINTING</a><a href="https://figurout.co.jp/" target="_blank" rel="noopener noreferrer">Figurout</a><a href="https://minsetsu.com/" target="_blank" rel="noopener noreferrer">Minsetsu</a></div>
+            <a href="https://www.linkedin.com/in/akira-miwa-1b1859a5/" target="_blank" rel="noopener noreferrer"><span class="en">Akira Miwa on LinkedIn</span><span class="jp">三輪 明のLinkedIn</span></a>
+          </div>
+        </article>
+
+    </div>
+    <div class="together" id="why">
+      <h3><span class="en">Working together</span><span class="jp">2人の役割</span></h3>
+      <p><span class="en">Suzuki brings experience with international companies. Miwa brings long-standing working relationships with Japanese companies and the investor relations field. Together they can prepare a discussion with both sides in mind.</span><span class="jp">鈴木は国際企業での実務経験を、三輪は日本企業やIR分野での長年の実務を通じた関係性を持っています。双方の立場を踏まえて、協議の準備を進めます。</span></p>
+      <p class="small" id="backgrounds"><span class="en">Company names are listed only as current or previous professional background. These companies are not partners, sponsors, shareholders, endorsers or official supporters of Skyfellow Initiative.</span><span class="jp">会社名は、現在または過去の職務経歴として記載しています。これらの会社は、Skyfellow Initiativeの提携先、支援企業、出資者、スポンサー、正式関係会社ではありません。</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT (Greeting + Values + Name Origin) -->
+<section id="about">
+  <div class="container">
+    <div class="split">
+      <div id="greeting">
+        <h2 class="sec-title"><span class="en">About Skyfellow</span><span class="jp">Skyfellowについて</span></h2>
         <div class="bar"></div>
-        <p class="sec-intro">The founding members bring professional experience across technology, investor relations, disclosure services, listed-company communications, and cross-border business development.</p>
+        <p class="lead-p"><span class="en">Technology, industry and geopolitics are changing how companies grow. Few can do it alone. We believe new value comes from people with different knowledge, cultures and viewpoints working together, and that this starts with trust.</span><span class="jp">技術の進化、産業構造の変化、地政学的なリスクにより、企業の成長のあり方は変わりつつあります。異なる知識や文化、視点を持つ人が信頼のもとで協力することが、新しい価値につながると考えています。</span></p>
+        <div id="nameorigin"><h3><span class="en">Where the name comes from</span><span class="jp">名前の由来</span></h3>
+        <p><span class="en">“Sky” stands for openness and a wide view. “Fellow” is a companion you can trust. Skyfellow aims to be an independent bridge between the two sides of a conversation.</span><span class="jp">「Sky」は開かれた広い視野を、「Fellow」は信頼できる仲間を意味します。双方の間に立つ、独立した橋渡し役でありたいという思いを込めています。</span></p></div>
       </div>
-      <div class="prof-g">
-
-        <!-- Suzuki EN -->
-        <div class="p-card">
-          <div class="p-photo"><img src="suzuki-profile-photo.jpeg" alt="Hidemichi Suzuki profile photo" /></div>
-          <div class="p-name">Hidemichi Suzuki</div>
-          <div class="p-name2">鈴木 英道</div>
-          <div class="p-role">
-            Co-Founder, Skyfellow Initiative<br />
-            Director / Chief Communication Officer, IQ121.COM Limited<br />
-            Director, Amazon Natural Spring Waters Limited
-          </div>
-          <p class="p-bio">Hidemichi Suzuki brings executive-level experience in cross-border business development, investor relations, strategic communication, and international stakeholder coordination.</p>
-          <p class="p-bio">He currently serves as a director authorized to represent IQ121.COM Limited and Amazon Natural Spring Waters Limited, where he is involved in external business development, investor relations, and strategic communication.</p>
-          <p class="p-bio">His background spans technology, natural resources, consumer products, overseas sales, investor relations, and business development, with prior experience at Minsetsu, A-STORY, and Aicello. He studied Finance and Aerospace Engineering at Arizona State University.</p>
-          <p class="p-bio">Within Skyfellow Initiative, Suzuki focuses on strategic positioning, global communication, investor and VC network coordination, and the development of early collaboration themes between global platforms and emerging technology companies.</p>
-          <div class="p-tags">
-            <span class="tag">Cross-border business development</span>
-            <span class="tag">Investor relations</span>
-            <span class="tag">Strategic communication</span>
-            <span class="tag">Startup &amp; VC network access</span>
-            <span class="tag">Global platform coordination</span>
-          </div>
-          <div class="p-links">
-            <div class="bg-lbl">Professional Background</div>
-            <div class="link-row">
-              <a href="https://www.iq121.com/" target="_blank" rel="noopener noreferrer" class="bg-link">IQ121.COM Limited</a>
-              <a href="https://amazonspringwaters.com/" target="_blank" rel="noopener noreferrer" class="bg-link">Amazon Natural Spring Waters</a>
-              <a href="https://minsetsu.com/" target="_blank" rel="noopener noreferrer" class="bg-link">Minsetsu</a>
-            </div>
-            <a href="https://www.linkedin.com/in/henry-s-a04029219/" target="_blank" rel="noopener noreferrer" class="li-link">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-              linkedin.com/in/henry-s-a04029219
-            </a>
-          </div>
-        </div>
-
-        <!-- Miwa EN -->
-        <div class="p-card">
-          <div class="p-photo"><img src="miwa-profile-photo.jpeg" alt="Akira Miwa profile photo" /></div>
-          <div class="p-name">Akira Miwa</div>
-          <div class="p-name2">三輪 明</div>
-          <div class="p-role">
-            Co-Founder, Skyfellow Initiative<br />
-            Japan Business Development, IQ121.COM Limited<br />
-            Former Business Development Lead / Former Advisor, Figurout, Inc.<br />
-            Former Senior Manager, TAKARA PRINTING CO., LTD.
-          </div>
-          <p class="p-bio">Akira Miwa brings extensive experience in Japan's listed-company, investor relations, disclosure services, and IPO-adjacent ecosystem.</p>
-          <p class="p-bio">He is currently involved in Japan-side business development for IQ121.COM Limited.</p>
-          <p class="p-bio">Miwa previously spent more than 25 years at TAKARA PRINTING CO., LTD., where he developed deep practical knowledge and corporate relationships across listed companies, IPO-preparation companies, disclosure services, and investor relations communities.</p>
-          <p class="p-bio">He also held roles at Minsetsu, Inc. and Figurout, Inc. At Figurout, he was involved in business development leadership and advisory activities, supporting investor relations-related services and corporate network development.</p>
-          <p class="p-bio">Within Skyfellow Initiative, Miwa focuses on Japan-side corporate access, IPO-near company discovery, IR ecosystem intelligence, and practical coordination with high-potential technology companies.</p>
-          <div class="p-tags">
-            <span class="tag">Japan corporate network</span>
-            <span class="tag">IPO-near company access</span>
-            <span class="tag">Investor relations ecosystem</span>
-            <span class="tag">Listed-company communication</span>
-            <span class="tag">Business development execution</span>
-          </div>
-          <div class="p-links">
-            <div class="bg-lbl">Professional Background</div>
-            <div class="link-row">
-              <a href="https://www.iq121.com/" target="_blank" rel="noopener noreferrer" class="bg-link">IQ121.COM Limited</a>
-              <a href="https://www.takara-print.co.jp/" target="_blank" rel="noopener noreferrer" class="bg-link">TAKARA PRINTING</a>
-              <a href="https://figurout.co.jp/" target="_blank" rel="noopener noreferrer" class="bg-link">Figurout</a>
-              <a href="https://minsetsu.com/" target="_blank" rel="noopener noreferrer" class="bg-link">Minsetsu</a>
-            </div>
-            <a href="https://www.linkedin.com/in/akira-miwa-1b1859a5/" target="_blank" rel="noopener noreferrer" class="li-link">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-              linkedin.com/in/akira-miwa-1b1859a5
-            </a>
-          </div>
-        </div>
-
+      <div class="vals">
+<div><h3><span class="en">Trust and integrity</span><span class="jp">信頼と誠実</span></h3><p><span class="en">We put relationships first and act honestly.</span><span class="jp">信頼関係を大切にし、誠実に行動します。</span></p></div>
+<div><h3><span class="en">Global perspective</span><span class="jp">グローバルな視点</span></h3><p><span class="en">We look across borders for the right opportunities and connections.</span><span class="jp">国境を越えた視点で、適切な機会とつながりを探します。</span></p></div>
+<div><h3><span class="en">Collaboration</span><span class="jp">共創と協業</span></h3><p><span class="en">We work with a range of partners to create something new.</span><span class="jp">多様なパートナーとともに、新しい価値をつくります。</span></p></div>
+<div><h3><span class="en">Long-term value</span><span class="jp">長期的な価値</span></h3><p><span class="en">We aim for results that last and contribute to society.</span><span class="jp">短期的な成果だけでなく、社会にも役立つ長期的な価値を目指します。</span></p></div>
       </div>
     </div>
-
-    <!-- JP Profiles -->
-    <div class="jp">
-      <div class="prof-intro">
-        <span class="eyebrow">メンバー</span>
-        <h2 class="sec-title">創設メンバー</h2>
-        <div class="bar"></div>
-        <p class="sec-intro">創設メンバーは、テクノロジー、投資家対応、ディスクロージャー支援、上場企業コミュニケーション、クロスボーダー事業開発における実務経験を有しています。</p>
-      </div>
-      <div class="prof-g">
-
-        <!-- Suzuki JP -->
-        <div class="p-card">
-          <div class="p-photo"><img src="suzuki-profile-photo.jpeg" alt="鈴木 英道 プロフィール写真" /></div>
-          <div class="p-name">鈴木 英道</div>
-          <div class="p-name2">Hidemichi Suzuki</div>
-          <div class="p-role">
-            Skyfellow Initiative 共同創設者<br />
-            IQ121.COM Limited 取締役 / Chief Communication Officer<br />
-            Amazon Natural Spring Waters Limited 取締役
-          </div>
-          <p class="p-bio">鈴木 英道は、クロスボーダー事業開発、投資家対応、戦略的コミュニケーション、海外ステークホルダーとの調整において、経営レベルの実務経験を有しています。</p>
-          <p class="p-bio">現在は、IQ121.COM LimitedおよびAmazon Natural Spring Waters Limitedにおいて、代表権を有する取締役として、対外的な事業開発、投資家対応、戦略的コミュニケーションに携わっています。</p>
-          <p class="p-bio">これまで、テクノロジー、天然資源、消費財、海外営業、投資家対応、事業開発など幅広い領域に携わり、Minsetsu、A-STORY、Aicelloでの経験も有しています。Arizona State UniversityではFinanceおよびAerospace Engineeringを学びました。</p>
-          <p class="p-bio">Skyfellow Initiativeでは、戦略的ポジショニング、グローバルコミュニケーション、投資家・VCネットワークとの調整、グローバルプラットフォームと新興テクノロジー企業の初期協業テーマ設計を担います。</p>
-          <div class="p-tags">
-            <span class="tag">クロスボーダー事業開発</span>
-            <span class="tag">投資家対応</span>
-            <span class="tag">戦略的コミュニケーション</span>
-            <span class="tag">スタートアップ・VCネットワーク</span>
-            <span class="tag">グローバル企業との調整</span>
-          </div>
-          <div class="p-links">
-            <div class="bg-lbl">主な経歴</div>
-            <div class="link-row">
-              <a href="https://www.iq121.com/" target="_blank" rel="noopener noreferrer" class="bg-link">IQ121.COM Limited</a>
-              <a href="https://amazonspringwaters.com/" target="_blank" rel="noopener noreferrer" class="bg-link">Amazon Natural Spring Waters</a>
-              <a href="https://minsetsu.com/" target="_blank" rel="noopener noreferrer" class="bg-link">Minsetsu</a>
-            </div>
-            <a href="https://www.linkedin.com/in/henry-s-a04029219/" target="_blank" rel="noopener noreferrer" class="li-link">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-              linkedin.com/in/henry-s-a04029219
-            </a>
-          </div>
-        </div>
-
-        <!-- Miwa JP -->
-        <div class="p-card">
-          <div class="p-photo"><img src="miwa-profile-photo.jpeg" alt="三輪 明 プロフィール写真" /></div>
-          <div class="p-name">三輪 明</div>
-          <div class="p-name2">Akira Miwa</div>
-          <div class="p-role">
-            Skyfellow Initiative 共同創設者<br />
-            IQ121.COM Limited 日本国内事業開拓<br />
-            元 Figurout, Inc. 事業開拓統括 / 元顧問<br />
-            元 宝印刷株式会社 参事
-          </div>
-          <p class="p-bio">三輪 明は、日本の上場企業、投資家対応、ディスクロージャー支援、IPO準備企業周辺のエコシステムにおいて豊富な経験を有しています。</p>
-          <p class="p-bio">現在はIQ121.COM Limitedの日本国内における事業開拓に関与しています。</p>
-          <p class="p-bio">三輪は、宝印刷株式会社に25年以上在籍し、上場企業、IPO準備企業、ディスクロージャー支援、IR関連コミュニティにおいて深い実務知見と企業ネットワークを築いてきました。</p>
-          <p class="p-bio">また、Minsetsu, Inc.およびFigurout, Inc.においても、IR関連サービス、企業ネットワーク開拓、事業開発に携わりました。Figurout, Inc.では、事業開拓統括および顧問として、IR関連サービスおよび企業ネットワーク開拓に携わりました。</p>
-          <p class="p-bio">Skyfellow Initiativeでは、日本側の企業接点、IPO近接企業の探索、IRエコシステムに関する知見、成長可能性の高いテクノロジー企業との実務的な調整を担います。</p>
-          <div class="p-tags">
-            <span class="tag">日本企業ネットワーク</span>
-            <span class="tag">IPO近接企業への接点</span>
-            <span class="tag">IRエコシステム</span>
-            <span class="tag">上場企業コミュニケーション</span>
-            <span class="tag">事業開発の実行力</span>
-          </div>
-          <div class="p-links">
-            <div class="bg-lbl">主な経歴</div>
-            <div class="link-row">
-              <a href="https://www.iq121.com/" target="_blank" rel="noopener noreferrer" class="bg-link">IQ121.COM Limited</a>
-              <a href="https://www.takara-print.co.jp/" target="_blank" rel="noopener noreferrer" class="bg-link">宝印刷株式会社</a>
-              <a href="https://figurout.co.jp/" target="_blank" rel="noopener noreferrer" class="bg-link">Figurout</a>
-              <a href="https://minsetsu.com/" target="_blank" rel="noopener noreferrer" class="bg-link">Minsetsu</a>
-            </div>
-            <a href="https://www.linkedin.com/in/akira-miwa-1b1859a5/" target="_blank" rel="noopener noreferrer" class="li-link">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-              linkedin.com/in/akira-miwa-1b1859a5
-            </a>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- WHY THIS TEAM -->
-<section id="why">
-  <div class="container">
-
-    <div class="en">
-      <div class="why-g">
-        <div class="why-txt">
-          <span class="eyebrow">The Partnership</span>
-          <h2 class="sec-title">Why Suzuki and Miwa</h2>
-          <div class="bar"></div>
-          <p>Suzuki brings director-level responsibility across international companies, with practical experience in cross-border business development, investor relations, and strategic communication. Miwa brings deep Japan-side access — across listed companies, IPO-near companies, disclosure services, and the IR ecosystem — built through more than two decades of direct engagement.</p>
-          <p>Together, they form a practical business development interface suited for early-stage market mapping, structured collaboration themes, and careful relationship-driven coordination before any formal commercial discussions begin.</p>
-          <p>Through IQ121.COM Limited and related business development activities, both Suzuki and Miwa have developed practical access to corporate venture capital, corporate innovation, and large-company business development networks. The initiative does not rely on public name-dropping, but on careful relationship-driven coordination and properly structured discussion themes.</p>
-        </div>
-        <div class="pillars">
-          <div class="pillar">
-            <h4>Global Communication &amp; Strategic Positioning</h4>
-            <p>Structuring clear narratives and discussion materials for global enterprise stakeholders across different business and cultural contexts.</p>
-          </div>
-          <div class="pillar">
-            <h4>Japan Corporate &amp; IR Network Access</h4>
-            <p>Practical relationships across Japan's listed-company ecosystem, IPO-near companies, disclosure services, and IR communities.</p>
-          </div>
-          <div class="pillar">
-            <h4>CVC &amp; Corporate Innovation Access</h4>
-            <p>Relationship-based access to corporate venture capital and large-company business development networks, built through direct engagement rather than public affiliation.</p>
-          </div>
-          <div class="pillar">
-            <h4>Structured Cross-Border Coordination</h4>
-            <p>Developing well-framed discussion themes and candidate overviews that help both sides enter conversations with clarity and appropriate expectations.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="jp">
-      <div class="why-g">
-        <div class="why-txt">
-          <span class="eyebrow">チームの強み</span>
-          <h2 class="sec-title">鈴木 英道と三輪 明の組み合わせ</h2>
-          <div class="bar"></div>
-          <p>鈴木 英道は、国際企業における取締役としての実務責任を背景に、クロスボーダー事業開発、投資家対応、戦略的コミュニケーションの実践的な能力を有しています。三輪 明は、25年以上にわたる直接的な関与を通じて築かれた、日本の上場企業、IPO近接企業、ディスクロージャー支援、IRエコシステムへの深い実務ネットワークを有しています。</p>
-          <p>両名の組み合わせにより、正式な商業協議に入る前の市場整理、整理された協業テーマの設計、慎重な関係性を重視した調整に適した実務的なビジネス開発インターフェースを構築します。</p>
-          <p>鈴木 英道および三輪 明は、IQ121.COM Limitedにおける事業開発活動を通じて、CVC、大企業の新規事業部門、事業開発ネットワークとの実務的な接点を有しています。本イニシアチブは、特定企業名を前面に出すのではなく、関係性を重視した慎重な調整と、適切に整理された協業テーマ設計を重視します。</p>
-        </div>
-        <div class="pillars">
-          <div class="pillar">
-            <h4>グローバルコミュニケーション・戦略的ポジショニング</h4>
-            <p>異なる文化・ビジネス背景を持つグローバル企業のステークホルダー向けに、明確なストーリーと協議資料を設計します。</p>
-          </div>
-          <div class="pillar">
-            <h4>日本企業・IRネットワークへの接点</h4>
-            <p>上場企業エコシステム、IPO近接企業、ディスクロージャー支援・IRコミュニティにおける実務的な関係性を有しています。</p>
-          </div>
-          <div class="pillar">
-            <h4>CVC・大企業イノベーションネットワーク</h4>
-            <p>公式な提携関係ではなく、直接的な関与を通じて構築された、CVCおよび大企業の事業開発ネットワークへの関係性ベースのアクセスを有しています。</p>
-          </div>
-          <div class="pillar">
-            <h4>整理されたクロスボーダー調整</h4>
-            <p>双方が明確な認識と適切な期待値を持って協議に入れるよう、候補概要と協業テーマの枠組みを設計します。</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- INITIAL STRATEGIC CONTEXT -->
-<section id="context">
-  <div class="container">
-
-    <div class="en">
-      <span class="eyebrow">Early Focus</span>
-      <h2 class="sec-title">Initial Strategic Context</h2>
-      <div class="bar"></div>
-      <p class="sec-intro">Skyfellow Initiative is designed to remain sector-flexible. Its initial strategic context includes selected opportunities across Japan-linked technology ecosystems and industrial domains.</p>
-      <div class="ctx-g">
-        <div>
-          <div class="ctx-h">Initial Themes May Include</div>
-          <ul class="ctx-list">
-            <li>Supply chain resilience and BCP-related platforms</li>
-            <li>Location intelligence and mobility data solutions</li>
-            <li>Security, authentication, and trust-layer technologies</li>
-            <li>Industrial technology and operational efficiency solutions</li>
-            <li>Startup and IPO-near company discovery</li>
-            <li>VC-connected emerging technology opportunities</li>
-          </ul>
-        </div>
-        <div>
-          <div class="ctx-h">Illustrative Candidate Categories</div>
-          <div class="cand-cards">
-            <div class="cand"><div class="cdot"></div><div class="cname">Supply Chain / BCP Platforms</div></div>
-            <div class="cand"><div class="cdot"></div><div class="cname">Mobility Data / Location Intelligence</div></div>
-            <div class="cand"><div class="cdot"></div><div class="cname">Security / Authentication Technologies</div></div>
-            <div class="cand"><div class="cdot"></div><div class="cname">Industrial Technology Solutions</div></div>
-            <div class="cand"><div class="cdot"></div><div class="cname">IPO-Near Growth Companies</div></div>
-            <div class="cand"><div class="cdot"></div><div class="cname">VC-Connected Emerging Technology Companies</div></div>
-          </div>
-        </div>
-        <div class="ctx-note">These categories are illustrative only and do not imply any formal relationship, endorsement, mandate, review process, or ongoing transaction with any specific company.</div>
-      </div>
-    </div>
-
-    <div class="jp">
-      <span class="eyebrow">初期検討領域</span>
-      <h2 class="sec-title">初期検討領域</h2>
-      <div class="bar"></div>
-      <p class="sec-intro">Skyfellow Initiativeは、特定の業界や国に限定されない柔軟なイニシアチブとして設計されています。初期段階では、日本に関連するテクノロジー・エコシステムや産業領域を中心に、複数の可能性を検討します。</p>
-      <div class="ctx-g">
-        <div>
-          <div class="ctx-h">初期テーマ（例）</div>
-          <ul class="ctx-list">
-            <li>サプライチェーン強靭化・BCP関連プラットフォーム</li>
-            <li>位置情報インテリジェンス・モビリティデータソリューション</li>
-            <li>セキュリティ、認証、トラストレイヤー技術</li>
-            <li>産業技術・業務効率化ソリューション</li>
-            <li>スタートアップ・IPO近接企業の探索</li>
-            <li>VCネットワークに接続する新興テクノロジー機会</li>
-          </ul>
-        </div>
-        <div>
-          <div class="ctx-h">候補領域</div>
-          <div class="cand-cards">
-            <div class="cand"><div class="cdot"></div><div class="cname">サプライチェーン・BCP関連プラットフォーム</div></div>
-            <div class="cand"><div class="cdot"></div><div class="cname">モビリティデータ・位置情報インテリジェンス</div></div>
-            <div class="cand"><div class="cdot"></div><div class="cname">セキュリティ・認証技術</div></div>
-            <div class="cand"><div class="cdot"></div><div class="cname">産業技術ソリューション</div></div>
-            <div class="cand"><div class="cdot"></div><div class="cname">IPO近接の成長企業</div></div>
-            <div class="cand"><div class="cdot"></div><div class="cname">VC接続型の新興テクノロジー企業</div></div>
-          </div>
-        </div>
-        <div class="ctx-note">これらはあくまでも例示的な候補領域であり、特定企業との正式な関係、推奨、委任、検討プロセス、または取引関係を示すものではありません。</div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- PROFESSIONAL BACKGROUNDS -->
-<section id="backgrounds">
-  <div class="container">
-
-    <div class="en">
-      <span class="eyebrow">Background References</span>
-      <h2 class="sec-title" style="font-size:1.45rem">Professional Backgrounds</h2>
-      <div class="bar"></div>
-      <div class="bg-inner">
-        <p>Professional backgrounds include technology, investor relations, disclosure services, listed-company communications, global business development, corporate networks, and startup ecosystem access.</p>
-        <p style="font-size:.8rem;color:var(--mist)">Company names are listed as current or previous professional background references only. These companies are not partners, sponsors, shareholders, endorsers, or official supporters of Skyfellow Initiative.</p>
-        <div class="chips">
-          <a href="https://www.iq121.com/" target="_blank" rel="noopener noreferrer" class="chip">IQ121.COM Limited</a>
-          <a href="https://amazonspringwaters.com/" target="_blank" rel="noopener noreferrer" class="chip">Amazon Natural Spring Waters Limited</a>
-          <a href="https://www.takara-print.co.jp/" target="_blank" rel="noopener noreferrer" class="chip">TAKARA PRINTING CO., LTD.</a>
-          <a href="https://figurout.co.jp/" target="_blank" rel="noopener noreferrer" class="chip">Figurout, Inc.</a>
-          <a href="https://minsetsu.com/" target="_blank" rel="noopener noreferrer" class="chip">Minsetsu, Inc.</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="jp">
-      <span class="eyebrow">経歴参照</span>
-      <h2 class="sec-title" style="font-size:1.45rem">主な経歴領域</h2>
-      <div class="bar"></div>
-      <div class="bg-inner">
-        <p>創設メンバーの主な経歴領域には、テクノロジー、投資家対応、ディスクロージャー支援、上場企業コミュニケーション、グローバル事業開発、企業ネットワーク、スタートアップ・エコシステムとの接点が含まれます。</p>
-        <p style="font-size:.8rem;color:var(--mist)">会社名はあくまでも現在または過去の職務経歴として表示しています。これらの会社はSkyfellow Initiativeの提携先、支援企業、出資者、スポンサー、正式関係会社ではありません。</p>
-        <div class="chips">
-          <a href="https://www.iq121.com/" target="_blank" rel="noopener noreferrer" class="chip">IQ121.COM Limited</a>
-          <a href="https://amazonspringwaters.com/" target="_blank" rel="noopener noreferrer" class="chip">Amazon Natural Spring Waters Limited</a>
-          <a href="https://www.takara-print.co.jp/" target="_blank" rel="noopener noreferrer" class="chip">宝印刷株式会社</a>
-          <a href="https://figurout.co.jp/" target="_blank" rel="noopener noreferrer" class="chip">Figurout, Inc.</a>
-          <a href="https://minsetsu.com/" target="_blank" rel="noopener noreferrer" class="chip">Minsetsu, Inc.</a>
-        </div>
-      </div>
-    </div>
-
   </div>
 </section>
 
@@ -1205,10 +444,9 @@ section[id],#about{scroll-margin-top:64px}
     <div class="contact-ct">
 
       <div class="en">
-        <span class="eyebrow">Get in Touch</span>
-        <h2 class="sec-title">Contact</h2>
+                <h2 class="sec-title">Contact</h2>
         <div class="bar"></div>
-        <p>For exploratory discussions, professional introductions, or initial collaboration themes, please use the contact form below.</p>
+        <p>Have a market, a technology or an early idea you would like to talk through? Tell us briefly what you are looking for. The form opens in Google Forms.</p>
         <div class="contact-ctas">
           <a href="https://docs.google.com/forms/d/e/1FAIpQLSeTvJIHD_VzCS0k62BAvbBZLiiRW53IRxG9vadKLNTo1fCPhw/viewform?usp=header"
              target="_blank" rel="noopener noreferrer" class="btn btn-primary">Contact Skyfellow Initiative</a>
@@ -1216,10 +454,9 @@ section[id],#about{scroll-margin-top:64px}
       </div>
 
       <div class="jp">
-        <span class="eyebrow">お問い合わせ</span>
-        <h2 class="sec-title">お問い合わせ</h2>
+                <h2 class="sec-title">お問い合わせ</h2>
         <div class="bar"></div>
-        <p>初期的な協議、専門的な紹介、協業テーマの整理に関するご相談は、以下のお問い合わせフォームよりご連絡ください。</p>
+        <p>検討中の市場や技術、まだ形になっていないアイデアも、お気軽にご相談ください。お問い合わせフォーム（Googleフォーム）が開きます。</p>
         <div class="contact-ctas">
           <a href="https://docs.google.com/forms/d/e/1FAIpQLScNIMPz_OXVuIODatJYVQcRsLdIjaANQI_PssBytsn-0CDx2g/viewform?usp=publish-editor"
              target="_blank" rel="noopener noreferrer" class="btn btn-primary">Skyfellow Initiativeに問い合わせる</a>
