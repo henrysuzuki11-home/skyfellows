@@ -12,32 +12,41 @@
   },
   "series": [
     {
-      "name": {
-        "en": "2024 survey",
-        "jp": "2024年度調査"
-      },
-      "jpy_100m": 1410
+      "year": 2022,
+      "jpy_100m": 720,
+      "makers": 30,
+      "released": "2023-01-30",
+      "url": "https://www.atpress.ne.jp/news/343822",
+      "change": null
     },
     {
-      "name": {
-        "en": "2025 survey",
-        "jp": "2025年度調査"
-      },
-      "jpy_100m": 1960
+      "year": 2023,
+      "jpy_100m": 1150,
+      "makers": 34,
+      "released": "2024-02-15",
+      "url": "https://www.atpress.ne.jp/news/385230",
+      "change": 59.7
+    },
+    {
+      "year": 2024,
+      "jpy_100m": 1410,
+      "makers": 35,
+      "released": "2025-02-13",
+      "url": "https://www.atpress.ne.jp/news/426115",
+      "change": 22.6
+    },
+    {
+      "year": 2025,
+      "jpy_100m": 1960,
+      "makers": 41,
+      "released": "2026-02-19",
+      "url": "https://prtimes.com/main/html/rd/p/000000001.000178228.html",
+      "change": 39.0
     }
   ],
-  "growth_in_source": 39.0,
-  "source": {
-    "label": {
-      "en": "Japan Capsule Toy Association, 2025 Capsule Toy Market Survey, 19 February 2026 (Japanese)",
-      "jp": "一般社団法人日本カプセルトイ協会「令和7年度（2025年）カプセルトイ市場動向調査 結果報告」2026年2月19日"
-    },
-    "url": "https://prtimes.com/main/html/rd/p/000000001.000178228.html",
-    "checked": "2026-12-31"
-  },
   "scope": {
-    "en": "Estimate for Japan only, on a maker-shipment basis. Covers products made for capsule toy machines in Japan.",
-    "jp": "日本国内の推計（製造元出荷ベース）。国内向けのカプセルトイマシン専用商品が対象です。"
+    "en": "Estimates for Japan only, published by the association on a maker-shipment basis for products made for capsule toy machines in Japan. They are not sales to consumers.",
+    "jp": "協会が公表した日本国内の推計です。国内向けのカプセルトイマシン専用商品を対象とした製造元出荷ベースの金額で、消費者への販売額ではありません。"
   },
   "definition": [
     {
@@ -46,8 +55,8 @@
         "jp": "調査主体"
       },
       "text": {
-        "en": "Japan Capsule Toy Association (JACTA)",
-        "jp": "一般社団法人日本カプセルトイ協会（JACTA）"
+        "en": "Japan Capsule Toy Association (JACTA), all four surveys",
+        "jp": "一般社団法人日本カプセルトイ協会（JACTA）。4回とも同じです。"
       }
     },
     {
@@ -56,8 +65,8 @@
         "jp": "対象"
       },
       "text": {
-        "en": "Products made for capsule toy machines in Japan. Event merchandise and company originals sold in capsule form are not included.",
-        "jp": "国内向けのカプセルトイマシン専用商品。カプセルトイの形で販売されたイベント物販や企業オリジナル商品は含みません。"
+        "en": "Products made for capsule toy machines in Japan, as defined in the 2025 release. See the notes on comparing the years.",
+        "jp": "国内向けのカプセルトイマシン専用商品（2025年度の資料の定義）。年度による違いは「比べるときの注意」をご覧ください。"
       }
     },
     {
@@ -66,8 +75,8 @@
         "jp": "方法"
       },
       "text": {
-        "en": "Interviews with makers. The association calculated the figure on a maker-shipment basis from the total suggested retail prices of the 41 makers that replied, together with other sales information.",
-        "jp": "メーカーへのヒアリング。回答した41社のメーカー希望小売価格の合計と、その他の販売状況などを考慮し、製造元出荷ベースとして協会が算出しています。"
+        "en": "Interviews with makers. The association starts from the total suggested retail prices of the makers that replied, takes sales conditions into account and calculates a figure on a maker-shipment basis.",
+        "jp": "メーカーへのヒアリング。回答したメーカーの希望小売価格の合計をもとに、販売状況などを考慮して、製造元出荷ベースの金額を協会が算出しています。"
       }
     },
     {
@@ -76,8 +85,8 @@
         "jp": "集計期間"
       },
       "text": {
-        "en": "The most recent year. The exact months differ by maker, for example with each financial year.",
-        "jp": "直近1年間。会計年度などにより、ヒアリング先ごとに異なります。"
+        "en": "The most recent year. The exact months differ by maker. Not stated in the 2023 release.",
+        "jp": "直近1年間。時期はメーカーごとに異なります。2023年度の資料には記載がありません。"
       }
     }
   ],
@@ -85,8 +94,8 @@
     {
       "kind": "fact",
       "text": {
-        "en": "Japan’s capsule toy market was estimated at about ¥196 billion in the 2025 survey, up 39.0% from about ¥141 billion a year earlier.",
-        "jp": "日本国内のカプセルトイ市場は、2025年度調査で約1,960億円と推計されました。前回の約1,410億円から39.0％の増加です。"
+        "en": "The association’s estimates rose from about ¥72 billion in the 2022 survey to about ¥196 billion in 2025, about 2.7 times. The latest annual increase was 39.0%.",
+        "jp": "協会の推計は、2022年度の約720億円から2025年度の約1,960億円へ、公表値で約2.7倍になりました。直近1年の増加率は39.0％です。"
       }
     },
     {
@@ -105,6 +114,43 @@
     }
   ],
   "sections": [
+    {
+      "id": "background",
+      "title": {
+        "en": "Background: before 2022",
+        "jp": "背景：2022年度より前の動き"
+      },
+      "rows": [
+        {
+          "kind": "report",
+          "text": {
+            "en": "In its 2024 integrated report, Bandai Namco Holdings says that the market in Japan was once around ¥30 billion and was still at about ¥35 billion in the second half of the 2010s. It points to the spread of specialist shops, with 2020 as the turning point.",
+            "jp": "バンダイナムコホールディングスの2024年の統合レポートは、国内の市場規模がかつては300億円近辺で、2010年代後半になっても350億円前後だったと説明しています。その後の変化の要因には専門店の誕生を挙げ、2020年を転機としています。"
+          }
+        },
+        {
+          "kind": "report",
+          "text": {
+            "en": "The same report gives ¥80 billion for the year to March 2024, based on Japan Toy Association data. The Japan Capsule Toy Association’s 2023 figure is ¥115 billion.",
+            "jp": "同じレポートは、日本玩具協会のデータをもとに、2024年3月期の市場規模を800億円としています。日本カプセルトイ協会の2023年度の数字は約1,150億円です。"
+          }
+        },
+        {
+          "kind": "view",
+          "text": {
+            "en": "The gap shows that figures from different bodies cannot be joined up. We therefore keep the ¥35 billion level out of the chart and do not calculate growth from it.",
+            "jp": "この差から分かるように、調査主体の異なる数字はつなげて比べられません。そのため、350億円前後という水準はグラフに入れず、そこからの増加率も計算していません。"
+          }
+        },
+        {
+          "kind": "open",
+          "text": {
+            "en": "We could not find ten years of figures based on one definition.",
+            "jp": "同じ定義で続く10年分の数字は、確認できませんでした。"
+          }
+        }
+      ]
+    },
     {
       "id": "trends",
       "title": {
@@ -261,20 +307,53 @@
   ],
   "limits": [
     {
-      "en": "The survey is an estimate for Japan. It is not a figure for the world, North America or Europe, and it is not a sales forecast for this project.",
-      "jp": "調査は日本国内の推計です。世界、北米、欧州の市場規模や、当企画の売上見込みを示すものではありません。"
+      "en": "The surveys are estimates for Japan. They are not figures for the world, North America or Europe, and they are not a sales forecast for this project.",
+      "jp": "調査は日本国内の推計です。世界、北米、欧州の市場規模や海外での販売額、当企画の売上見込みを示すものではありません。"
     },
     {
-      "en": "It rests on one association’s survey. Makers’ own figures may use other definitions and periods, so we have not combined or compared them.",
-      "jp": "ひとつの協会の調査に基づいています。メーカーなどが公表する数字は定義や期間が異なる場合があるため、合算や比較はしていません。"
+      "en": "The chart rests on one association’s surveys. Other bodies use other definitions and periods, so we have not combined their figures with it.",
+      "jp": "グラフは、ひとつの協会の調査に基づいています。ほかの調査主体の数字は定義や期間が異なるため、合わせていません。"
     },
     {
-      "en": "The US dollar amounts are for reference only. Both years use the same rate, so they do not show the market’s actual dollar value in each year.",
-      "jp": "米ドルの金額は参考です。両年に同じレートを使っているため、各年の実際のドル建ての市場規模を示すものではありません。"
+      "en": "The US dollar amounts are for reference only. All four years use the same rate, so they do not show the market’s actual dollar value in each year.",
+      "jp": "米ドルの金額は参考です。4年すべてに同じレートを使っているため、各年の実際の為替レートによる市場規模ではありません。"
     },
     {
       "en": "This report is for general information. It is not investment, legal or tax advice.",
       "jp": "本レポートは一般的な情報提供を目的としています。投資、法律、税務に関する助言ではありません。"
+    }
+  ],
+  "sources_checked": "2026-12-31",
+  "compare": [
+    {
+      "en": "The number of makers that replied rose from 30 to 41, so the four surveys do not cover the same group of companies.",
+      "jp": "回答したメーカーは30社から41社に増えています。4回の調査は、同じ企業を対象にした比較ではありません。"
+    },
+    {
+      "en": "The 2022, 2024 and 2025 releases say that each figure covers the most recent year and that the months differ by maker. The 2023 release does not state the period.",
+      "jp": "2022・2024・2025年度の資料には、直近1年間の集計で、時期は会計年度などによりメーカーごとに異なるとあります。2023年度の資料には、期間の記載がありません。"
+    },
+    {
+      "en": "The 2024 and 2025 releases say that event merchandise and company originals are left out. The 2022 and 2023 releases do not say how they were treated.",
+      "jp": "イベント物販や企業オリジナル商品を含まないことは、2024・2025年度の資料に書かれています。2022・2023年度の資料には、扱いの記載がありません。"
+    },
+    {
+      "en": "Shipments are not the same as sales. For 2023, the association said that about 10% may have remained as stock, and put sales at around ¥100 billion.",
+      "jp": "出荷額は、売れた金額とは異なります。協会は2023年度について、約10％が在庫として残っているとみられ、販売ベースでは1,000億円ほどとしています。"
+    },
+    {
+      "en": "The 2023 and 2024 releases describe growth as “159.7%” and “122.6%”. Those are ratios to the year before. Calculated from the yen figures, the increases are 59.7% and 22.6%, as in the table.",
+      "jp": "2023年度と2024年度の資料には「159.7％アップ」「122.6％アップ」とありますが、これは前年度に対する比率です。金額から計算した増加率は、表のとおり59.7％と22.6％です。"
+    }
+  ],
+  "other_sources": [
+    {
+      "label": {
+        "en": "Bandai Namco Holdings, Integrated Report 2024, feature on GASHAPON",
+        "jp": "バンダイナムコホールディングス「統合レポート2024」ガシャポン特集"
+      },
+      "url_en": "https://www.bandainamco.co.jp/en/ir/library/feature05_01_2024.html",
+      "url_jp": "https://www.bandainamco.co.jp/ir/library/feature05_01_2024.html"
     }
   ]
 }

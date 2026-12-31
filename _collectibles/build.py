@@ -415,7 +415,7 @@ def story_page(s, items, stories, has_new):
     image = s['photo'].replace('-cut.webp', '.jpg')
     return page(f'journal/{s["slug"]}.html', f'{s["title_en"]} | Tiny Finds Japan', s['body'][0].strip().split('. ')[0].strip() + '.', main, image=image, current='journal', has_new=has_new)
 
-KIND = {'fact': ('Survey', '調査結果'), 'view': ('Our view', '私たちの見方'), 'open': ('Not confirmed', '未確認')}
+KIND = {'fact': ('Survey', '調査結果'), 'report': ('Published source', '公表資料'), 'view': ('Our view', '私たちの見方'), 'open': ('Not confirmed', '未確認')}
 
 def rows(items):
     return '<ul class="rows">' + ''.join(f'<li><span class="k k-{x["kind"]}">{two(*KIND[x["kind"]])}</span><p>{T(x["text"])}</p></li>' for x in items) + '</ul>'
@@ -430,32 +430,52 @@ def usd(v, rate):
 
 def fx_line(fx):
     d = date(fx['date'], 'market.json fx.date')
-    return f"""{two("US dollar amounts are reference conversions, with US$1 = ¥" + f"{fx['jpy_per_usd']:g}" + " used for both years. ", f"米ドルは参考換算です。両年とも1ドル＝{fx['jpy_per_usd']:g}円で計算しています。")}{T(fx["note"])}{two(", ", "、")}{show_date(d)}{two(". ", "。")}{link(fx["url"], two("Rate source", "レートの出典"))}"""
+    return f"""{two("US dollar amounts are reference conversions, with US$1 = ¥" + f"{fx['jpy_per_usd']:g}" + " used for every year. They do not show the market’s actual dollar value in each year. ", f"米ドルは参考換算です。すべての年を1ドル＝{fx['jpy_per_usd']:g}円で計算しており、各年の実際の為替レートによる市場規模ではありません。")}{T(fx["note"])}{two(", ", "、")}{show_date(d)}{two(". ", "。")}{link(fx["url"], two("Rate source", "レートの出典"))}"""
+
+def survey(y):
+    return two(f'{y} survey', f'{y}年度調査')
+
+def multiple(m):
+    return f"{m['series'][-1]['jpy_100m'] / m['series'][0]['jpy_100m']:.1f}"
+
+def check_series(m):
+    last = None
+    for x in m['series']:
+        date(x['released'], f"market.json {x['year']} released")
+        if last:
+            if x['year'] != last['year'] + 1:
+                errors.append(f"market.json: {last['year']}年度の次が{x['year']}年度です。抜けた年を推測で埋めず、連続する年だけを載せてください")
+            g = round((x['jpy_100m'] / last['jpy_100m'] - 1) * 100, 1)
+            if g != x['change']:
+                errors.append(f"market.json: {x['year']}年度の増加率が計算と合いません（計算 {g}％、change {x['change']}％）")
+        last = x
 
 def chart(m):
-    rate, top = m['fx']['jpy_per_usd'], 2000
-    while top < max(x['jpy_100m'] for x in m['series']):
-        top += 1000
-    bars = ''.join(f"""<div class="bar"><p class="b-n">{T(x["name"])}</p><div class="track"><div class="fill" style="width:{x["jpy_100m"] / top * 100:.2f}%"></div></div><p class="b-v"><strong>{two("About ", "約")}{yen(x["jpy_100m"])}</strong> <span>{two("(about ", "（約")}{usd(x["jpy_100m"], rate)}{two(")", "）")}</span></p></div>""" for x in m['series'])
-    ticks = ''.join(f'<span style="left:{i * 25}%">{two(f"{top * i // 40:,}", f"{top * i // 4:,}")}</span>' for i in range(5))
-    return f"""<figure class="chart"><figcaption><strong>{two("Capsule toy market in Japan, estimated", "日本国内のカプセルトイ市場（推計）")}</strong><span>{two("¥ billion, with US dollar equivalents for reference", "単位：億円、米ドルは参考換算")}</span></figcaption>
-<div class="plot">{bars}<div class="axis" aria-hidden="true">{ticks}</div></div>
-<p class="tiny">{T(m["scope"])} {link(m["source"]["url"], two("Source: Japan Capsule Toy Association", "出典：日本カプセルトイ協会"))}</p>
+    rate, s = m['fx']['jpy_per_usd'], m['series']
+    top = -(-max(x['jpy_100m'] for x in s) // 500) * 500  # the axis always starts at zero
+    steps = range(top, -1, -500)
+    ticks = ''.join(f'<span style="bottom:{t / top * 100:.4g}%">{two(f"{t / 10:g}", f"{t:,}")}</span>' for t in steps)
+    lines = ''.join(f'<i style="bottom:{t / top * 100:.4g}%"></i>' for t in steps)
+    cols = ''.join(f'<div class="col"><strong>{two(f"{x["jpy_100m"] / 10:g}", f"{x["jpy_100m"]:,}")}</strong><div class="fill" style="height:{x["jpy_100m"] / top * 100:.2f}%"></div></div>' for x in s)
+    names = ''.join(f'<div><b>{two(x["year"], f"{x["year"]}年度")}</b><span>{two(f"US$<wbr>{x["jpy_100m"] * 100 / rate:,.0f}m", f"{x["jpy_100m"] / rate:.2f}億<wbr>ドル")}</span></div>' for x in s)
+    return f"""<figure class="chart"><figcaption><strong>{two("Capsule toy market in Japan, estimated", "日本国内のカプセルトイ市場（推計）")}</strong><span>{two("¥ billion, approximate. US dollars below each year are for reference.", "単位：億円（概数）。年度の下は米ドルの参考換算です。")}</span></figcaption>
+<div class="cols" aria-hidden="true"><div class="y">{ticks}</div><div class="plot">{lines}{cols}</div><div class="x">{names}</div></div>
+<p class="tiny">{T(m["scope"])} {two("Source: Japan Capsule Toy Association, surveys for " + f"{s[0]['year']} to {s[-1]['year']}" + " (links in the table).", f"出典：日本カプセルトイ協会、{s[0]['year']}〜{s[-1]['year']}年度の調査（リンクは表にあります）。")}</p>
 <p class="tiny">{fx_line(m["fx"])}</p></figure>"""
-
-def growth(m):
-    a, b = m['series'][-2]['jpy_100m'], m['series'][-1]['jpy_100m']
-    g = round((b / a - 1) * 100, 1)
-    if g != m['growth_in_source']:
-        errors.append(f'market.json: 増加率が計算と合いません（計算 {g}％、growth_in_source {m["growth_in_source"]}％）')
-    return g
 
 def market_table(m):
     rate = m['fx']['jpy_per_usd']
-    body = ''.join(f'<tr><th scope="row">{T(x["name"])}</th><td>{yen(x["jpy_100m"])}</td><td>{usd(x["jpy_100m"], rate)}</td></tr>' for x in m['series'])
-    return f"""<div class="tbl"><table><caption>{two("The same figures as a table (all approximate)", "同じ数字の表（いずれも概数）")}</caption>
-<thead><tr><th scope="col">{two("Survey", "調査")}</th><th scope="col">{two("Japanese yen", "日本円")}</th><th scope="col">{two("US dollars, for reference", "米ドル（参考換算）")}</th></tr></thead>
-<tbody>{body}<tr><th scope="row">{two("Change", "増減")}</th><td>+{m["growth_in_source"]}%</td><td>{two("Not shown: one rate is used for both years", "両年に同じレートを使うため省略")}</td></tr></tbody></table></div>"""
+    body = ''
+    for x in m['series']:
+        d = date(x['released'], 'market.json released')
+        change = f'+{x["change"]}%' if x['change'] is not None else two('First survey shown', '掲載の最初の年')
+        body += f'<tr><th scope="row">{survey(x["year"])}</th><td>{yen(x["jpy_100m"])}</td><td>{usd(x["jpy_100m"], rate)}</td><td>{change}</td><td>{x["makers"]}</td><td>{link(x["url"], show_date(d))}</td></tr>'
+    return f"""<div class="tbl" tabindex="0" role="region" aria-label="Market figures"><table><caption>{two("The same figures as a table (all approximate)", "同じ数字の表（いずれも概数）")}</caption>
+<thead><tr><th scope="col">{two("Survey", "調査")}</th><th scope="col">{two("Japanese yen", "日本円")}</th><th scope="col">{two("US dollars, for reference", "米ドル（参考換算）")}</th><th scope="col">{two("Change in yen", "前年度からの増減（円）")}</th><th scope="col">{two("Makers that replied", "回答メーカー数")}</th><th scope="col">{two("Source, release date", "出典（発表日）")}</th></tr></thead>
+<tbody>{body}</tbody></table></div>"""
+
+def compare(m):
+    return f'<h3>{two("When comparing the years", "比べるときの注意")}</h3><ul class="pts">' + ''.join(f'<li>{T(x)}</li>' for x in m['compare']) + '</ul>'
 
 def retailers_page(items, m, has_new):
     genres = ''
@@ -482,8 +502,8 @@ def retailers_page(items, m, has_new):
 <p>{two("Every shop and country is different, so we look at these points one by one. We cannot promise the result in advance.", "お店や国によって条件が異なるため、一つずつ確認します。事前に結果をお約束することはできません。")}</p></div>
 <dl class="facts"><div><dt>{two("Supply", "供給")}</dt><dd>{two("Whether an item can be sourced, and in what quantity", "商品を調達できるか、どのくらいの数量か")}</dd></div><div><dt>{two("Terms", "取引条件")}</dt><dd>{two("Price, payment and minimum order", "価格、お支払い、最低数量")}</dd></div><div><dt>{two("Delivery", "配送")}</dt><dd>{two("Shipping country, cost, import duty and tax", "発送先の国、送料、輸入時の関税・税金")}</dd></div><div><dt>{two("Rules and rights", "規制と権利")}</dt><dd>{two("Toy safety, labelling and permission to sell branded goods", "玩具の安全基準、表示、ブランド商品の販売に必要な権利")}</dd></div></dl></div></section>
 
-<section class="sec tint" id="market"><div class="wrap"><p class="ser">{two("Market preview", "市場レポートの要点")}</p><h2>{two(f"Japan’s capsule toy market grew {growth(m)}% in the latest survey", nb("日本のカプセルトイ市場は、", f"最新の調査で{growth(m)}％増加"))}</h2>
-<div class="fig">{chart(m)}<div>{rows(m["summary"])}<p class="more-link"><a href="market-report.html">{two("Read the market report", "市場レポートを読む")}</a></p></div></div></div></section>
+<section class="sec tint" id="market"><div class="wrap"><p class="ser">{two("Market preview", "市場レポートの要点")}</p><h2>{two(f"Japan’s capsule toy market: about {multiple(m)} times larger in the published figures, {m['series'][0]['year']} to {m['series'][-1]['year']}", nb("日本のカプセルトイ市場、", f"{m['series'][0]['year']}〜{m['series'][-1]['year']}年度の", f"公表値で約{multiple(m)}倍"))}</h2>
+<div class="fig">{chart(m)}<div>{rows(m["summary"])}<p class="more-link"><a href="market-report.html">{two("Read the market report", "市場レポートを読む")}</a></p></div></div>{market_table(m)}<div class="cmp">{compare(m)}</div></div></section>
 
 <section class="sec p-end"><div class="wrap"><h2>{two("Tell us about your shop", "お店のことをお聞かせください")}</h2>
 <p class="intro">{two("Your country, the kind of shop you run and the products you have in mind are enough to start.", "国、お店の種類、気になっている商品をお知らせください。")}</p>{ask}</div></section>'''
@@ -492,7 +512,8 @@ def retailers_page(items, m, has_new):
 
 def report_page(m, has_new):
     pub, upd = date(m['published'], 'market.json published'), date(m['updated'], 'market.json updated')
-    chk = date(m['source']['checked'], 'market.json source.checked')
+    chk = date(m['sources_checked'], 'market.json sources_checked')
+    check_series(m)
     if pub and upd and upd < pub:
         errors.append('market.json: updated が published より前になっています')
     toc = [('summary', 'Executive summary', '要約'), ('size', 'Market size', '市場規模')] + [(x['id'], x['title']['en'], x['title']['jp']) for x in m['sections']] + [('limits', 'Limitations', 'ご利用にあたって'), ('sources', 'Methodology and sources', '調査方法と出典')]
@@ -505,14 +526,14 @@ def report_page(m, has_new):
 <article>
 <p class="key">{two("Each point is marked so you can tell survey results from our own reading.", "調査で確認できた内容と、私たちの見方を区別して記載しています。")}</p>
 <section id="summary"><h2>{two("Executive summary", "要約")}</h2>{rows(m["summary"])}</section>
-<section id="size"><h2>{two("Market size", "市場規模")}</h2><p>{two(f"The association’s estimate rose {growth(m)}% between its 2024 and 2025 surveys.", f"協会の推計は、2024年度から2025年度の調査にかけて{growth(m)}％増加しました。")}</p>{chart(m)}{market_table(m)}</section>
+<section id="size"><h2>{two("Market size", "市場規模")}</h2><p>{two(f"Across the four published figures, the association’s estimate for {m['series'][-1]['year']} is about {multiple(m)} times the one for {m['series'][0]['year']}.", f"4年分の公表値を比べると、{m['series'][-1]['year']}年度の推計は{m['series'][0]['year']}年度の約{multiple(m)}倍です。")}</p>{chart(m)}{market_table(m)}{compare(m)}</section>
 {secs}
 <section id="limits"><h2>{two("Limitations", "ご利用にあたって")}</h2><ul class="pts">{"".join(f"<li>{T(x)}</li>" for x in m["limits"])}</ul></section>
 <section id="sources"><h2>{two("Methodology and sources", "調査方法と出典")}</h2>
 <dl class="facts">{"".join(f"<div><dt>{T(x['name'])}</dt><dd>{T(x['text'])}</dd></div>" for x in m["definition"])}
 <div><dt>{two("Dollar conversion", "ドル換算")}</dt><dd>{two(f"Yen amount ÷ {m['fx']['jpy_per_usd']:g}, rounded to the nearest US$1 million", f"円の金額÷{m['fx']['jpy_per_usd']:g}（100万ドル未満を四捨五入）")}</dd></div></dl>
-<ul class="src"><li>{link(m["source"]["url"], T(m["source"]["label"]))}</li><li>{link(m["fx"]["url"], two("Bank of Japan, Foreign Exchange Rates (Daily)", "日本銀行「外国為替市況（日次）」"))}</li></ul>
-<p class="tiny">{two("Points marked “Survey” come from the association’s release and are summarised in our own words. The association has not reviewed or endorsed this report.", "「調査結果」は、協会の発表資料をもとに要約したものです。本レポートは、協会の監修や推薦を受けたものではありません。")}</p></section>
+<ul class="src">{"".join(f'<li>{link(x["url"], two(f"Japan Capsule Toy Association, {x["year"]} Capsule Toy Market Survey (Japanese)", f"日本カプセルトイ協会「カプセルトイ市場動向調査」{x["year"]}年度 結果報告"))}</li>' for x in m["series"])}{"".join(f'<li><span class="en">{link(x["url_en"], esc(x["label"]["en"]))}</span><span class="jp" lang="ja">{link(x["url_jp"], esc(x["label"]["jp"]))}</span></li>' for x in m["other_sources"])}<li>{link(m["fx"]["url"], two("Bank of Japan, Foreign Exchange Rates (Daily)", "日本銀行「外国為替市況（日次）」"))}</li></ul>
+<p class="tiny">{two("Points marked “Survey” come from the association’s releases and those marked “Published source” from the company report above, summarised in our own words. Neither has reviewed or endorsed this report.", "「調査結果」は協会の発表資料を、「公表資料」は上記の企業レポートをもとに要約したものです。本レポートは、いずれの監修や推薦も受けていません。")}</p></section>
 <div class="ask"><p><strong>{two("Thinking about capsule toys for your shop?", "お店での取り扱いを検討されていますか？")}</strong></p><p>{two("Tell us what you have in mind. We are not taking orders yet.", "お考えのことをお聞かせください。現在、ご注文は承っていません。")}</p>{contact("retailer", "Contact us about your shop", "店舗・法人のお問い合わせ")}</div>
 </article></div>'''
     return page('market-report.html', 'Japan’s capsule toy market: a guide for retailers | Tiny Finds Japan',
