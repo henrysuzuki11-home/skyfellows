@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy notice | Skyfellow Initiative</title>
+<meta name="description" content="How Skyfellow Initiative handles the information you send through its contact page." />
+<!-- DRAFT: remove the next line and every <mark> before publishing -->
+<meta name="robots" content="noindex" />
+<link rel="canonical" href="https://skyfellow-initiative.com/privacy.html" />
+<meta property="og:title" content="Privacy notice | Skyfellow Initiative" />
+<meta property="og:description" content="How Skyfellow Initiative handles the information you send through its contact page." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://skyfellow-initiative.com/privacy.html" />
+<meta property="og:image" content="https://skyfellow-initiative.com/skyfellow-ogp.jpeg" />
+<!-- Google tag (gtag.js): same property as the rest of the site, loaded only on the live domain -->
+<script>
+if(location.hostname==='skyfellow-initiative.com'){
+  var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id=G-QJZBGP9JZZ';document.head.appendChild(g);
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date());gtag('config','G-QJZBGP9JZZ');
+}
+</script>
+<style>/* ─── Reset ──────────────────────────────────────────────── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --navy:#12324A;
+  --navy-deep:#0e2438;
+  --navy-mid:#1a4060;
+  --charcoal:#1e3a50;
+  --slate:#334155;
+  --mist:#64748b;
+  --silver-blue:#CBD5E1;
+  --pale-sky:#EAF7FF;
+  --sky-mist:#F3F8FC;
+  --soft-blue:#D8EAF5;
+  --soft-gray:#F3F8FC;
+  --white:#FFFFFF;
+  --sky:#38BDF8;
+  --sky-dark:#0EA5E9;
+  --sky-deep:#0369A1;
+  --sky-btn:#0273B0;
+  --shadow-sm:0 2px 10px rgba(14,36,56,.07);
+  --shadow-md:0 6px 28px rgba(14,36,56,.10);
+  --shadow-lg:0 16px 52px rgba(14,36,56,.13);
+  --r-sm:6px;
+  --r-md:12px;
+  --r-lg:20px;
+  --font:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --ease:.22s ease
+}
+
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:var(--font);background:var(--white);color:var(--slate);line-height:1.75;-webkit-font-smoothing:antialiased}
+
+/* ─── Language ────────────────────────────────────────────── */
+body.lang-en .jp{display:none!important}
+body.lang-jp .en{display:none!important}
+span.en,span.jp{display:inline}
+body.lang-en span.jp{display:none!important}
+body.lang-jp span.en{display:none!important}
+
+/* ─── Util ────────────────────────────────────────────────── */
+.container{max-width:1140px;margin:0 auto;padding:0 28px}
+.eyebrow{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--sky-deep);margin-bottom:10px}
+.sec-title{font-size:clamp(1.5rem,2.8vw,2.25rem);font-weight:700;color:var(--navy);letter-spacing:-.02em;line-height:1.25;margin-bottom:18px}
+.sec-intro{font-size:1.02rem;color:var(--slate);max-width:700px;line-height:1.8}
+.bar{width:38px;height:3px;background:var(--sky-dark);border-radius:2px;margin-bottom:28px}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+
+/* ─── Buttons ─────────────────────────────────────────────── */
+.btn{display:inline-flex;align-items:center;padding:13px 26px;border-radius:var(--r-sm);font-size:.88rem;font-weight:600;letter-spacing:.03em;cursor:pointer;transition:all var(--ease);border:none;text-decoration:none;white-space:nowrap}
+.btn-primary{background:var(--sky-btn);color:var(--white)}
+.btn-primary:hover{background:var(--sky-deep);box-shadow:0 4px 18px rgba(14,165,233,.3);transform:translateY(-1px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.15);color:var(--white);border:1.5px solid rgba(255,255,255,.55);backdrop-filter:blur(4px)}
+.btn-ghost:hover{background:rgba(255,255,255,.28);border-color:var(--white);text-decoration:none}
+.btn-outline-navy{background:transparent;color:var(--navy);border:1.5px solid rgba(18,50,74,.35)}
+.btn-outline-navy:hover{background:rgba(18,50,74,.06);border-color:var(--navy);text-decoration:none}
+
+/* ─── Header ──────────────────────────────────────────────── */
+header{position:sticky;top:0;z-index:200;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(203,213,225,.55)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:64px;gap:20px}
+.logo{font-size:.93rem;font-weight:700;letter-spacing:.07em;color:var(--navy);white-space:nowrap;flex-shrink:0}
+.logo-sky{color:var(--sky-dark)}
+nav{display:flex;align-items:center;gap:2px}
+.nav-a{font-size:.8rem;font-weight:500;color:var(--slate);padding:6px 10px;border-radius:var(--r-sm);letter-spacing:.02em;transition:color var(--ease),background var(--ease);white-space:nowrap}
+.nav-a:hover{color:var(--navy);background:rgba(14,165,233,.08);text-decoration:none}
+.lang-tgl{display:flex;align-items:center;background:var(--sky-mist);border:1px solid rgba(203,213,225,.7);border-radius:20px;padding:3px;gap:2px;margin-left:10px;flex-shrink:0}
+.lbtn{padding:5px 13px;border-radius:16px;font-size:.75rem;font-weight:600;letter-spacing:.06em;cursor:pointer;border:none;background:transparent;color:var(--mist);transition:all var(--ease)}
+.lbtn.act{background:var(--sky-btn);color:var(--white)}
+.lbtn:hover:not(.act){color:var(--navy)}
+.ham{display:none;flex-direction:column;justify-content:center;align-items:center;width:44px;height:44px;gap:5px;cursor:pointer;padding:6px;background:none;border:none}
+.ham span{display:block;width:22px;height:2px;background:var(--slate);border-radius:2px}
+.mob-nav{display:none;flex-direction:column;background:rgba(255,255,255,.97);border-top:1px solid rgba(203,213,225,.5);padding:16px 28px 20px;gap:4px}
+.mob-nav.open{display:flex}
+.mob-nav a{font-size:.88rem;font-weight:500;color:var(--slate);padding:10px 0;border-bottom:1px solid rgba(203,213,225,.3)}
+.mob-lang{display:flex;gap:8px;padding-top:14px}
+
+footer{background:var(--navy);padding:26px 0 22px;border-top:1px solid rgba(255,255,255,.07)}
+.ft{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.ft-logo{font-size:.82rem;font-weight:700;color:rgba(203,213,225,.65);letter-spacing:.06em}
+.ft-copy{font-size:.74rem;color:rgba(203,213,225,.75)}
+
+/* ─── Brand Logo ──────────────────────────────────────────── */
+.brand-logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
+.brand-logo img{width:34px;height:34px;border-radius:8px;object-fit:cover;display:block;background:var(--white);border:1px solid var(--soft-blue)}
+.brand-logo span{font-size:.93rem;font-weight:700;letter-spacing:.07em;color:var(--navy);white-space:nowrap}
+.brand-logo:hover{text-decoration:none}
+
+.soon{display:inline-block;font-size:.68rem;font-weight:700;line-height:1;color:var(--sky-deep);background:var(--pale-sky);border:1px solid rgba(3,105,161,.3);border-radius:10px;padding:3px 7px;margin-left:5px;vertical-align:1px}
+.ft-links{display:flex;flex-wrap:wrap;gap:6px 18px}
+.ft-links a{font-size:.8rem;color:rgba(234,247,255,.85);padding:4px 0}
+.ft-links a:hover{color:var(--white);text-decoration:underline}
+:where(a,button):focus-visible{outline:3px solid var(--sky-deep);outline-offset:3px;border-radius:4px}
+#business a:focus-visible,#contact a:focus-visible,footer a:focus-visible{outline-color:var(--white)}
+section[id],#about{scroll-margin-top:64px}
+@media(max-width:1080px){
+  nav{display:none}
+  .ham{display:flex}
+}
+
+.nav-a[aria-current]{color:var(--navy);font-weight:700}
+.pv{padding:clamp(44px,6vw,76px) 0 90px}
+.pv .container{max-width:800px}
+.pv h1{font-size:clamp(2rem,4.6vw,3rem);font-weight:800;color:var(--navy);letter-spacing:-.03em;line-height:1.2;margin-bottom:14px}
+.lang-jp .pv h1{letter-spacing:0}.nb{display:inline-block}
+.pv .intro{font-size:1.1rem}
+.pv section{padding:0;margin-top:36px;background:none}
+.pv h2{font-size:1.3rem;color:var(--navy);margin-bottom:8px;line-height:1.45}
+.pv p,.pv ul{margin-bottom:12px}.pv ul{padding-left:1.3em}.pv li{margin-bottom:6px}
+.pv a{color:var(--sky-deep);text-decoration:underline}
+.pv mark{background:#ffe58a;color:#3d3100;padding:2px 6px;border-radius:4px;font-weight:600}
+.draft{background:#fff6d6;border:1px solid #e3c65b;border-radius:var(--r-md);padding:14px 20px;margin-bottom:30px;color:#3d3100;font-weight:600}
+@media(max-width:600px){.container{padding:0 18px}.brand-logo span{display:none}.ft{flex-direction:column;text-align:center}.ft-links{justify-content:center}}
+</style>
+</head>
+
+<body class="lang-en">
+
+<!-- HEADER -->
+<header>
+  <div class="container">
+    <div class="hd">
+      <a href="index.html" class="brand-logo" aria-label="Skyfellow Initiative">
+        <img src="skyfellow-logo.jpg" alt="Skyfellow Initiative logo" />
+        <span>Skyfellow Initiative</span>
+      </a>
+      <nav>
+        <a href="index.html#business" class="nav-a"><span class="en">Business Development</span><span class="jp">事業開発</span></a>
+        <a href="collectibles/index.html" class="nav-a"><span class="en">Collectibles</span><span class="jp">コレクティブル</span></a>
+        <a href="classic-cars/index.html" class="nav-a"><span class="en">Classic Cars</span><span class="jp">クラシックカー</span><span class="soon"><span class="en">Soon</span><span class="jp">準備中</span></span></a>
+        <a href="insights.html" class="nav-a"><span class="en">Insights</span><span class="jp">インサイト</span></a>
+        <a href="index.html#about" class="nav-a"><span class="en">About</span><span class="jp">私たちについて</span></a>
+        <a href="contact.html" class="nav-a"><span class="en">Contact</span><span class="jp">お問い合わせ</span></a>
+        <div class="lang-tgl">
+          <button type="button" class="lbtn act" data-l="en" aria-pressed="true">EN</button>
+          <button type="button" class="lbtn" data-l="jp" aria-pressed="false">JP</button>
+        </div>
+      </nav>
+      <button class="ham" id="ham" onclick="toggleMob()" aria-label="Menu" aria-expanded="false" aria-controls="mob-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mob-nav" id="mob-nav">
+    <a href="index.html#business"><span class="en">Business Development</span><span class="jp">事業開発</span></a>
+    <a href="collectibles/index.html"><span class="en">Collectibles</span><span class="jp">コレクティブル</span></a>
+    <a href="classic-cars/index.html"><span class="en">Classic Cars</span><span class="jp">クラシックカー</span><span class="soon"><span class="en">Soon</span><span class="jp">準備中</span></span></a>
+    <a href="insights.html"><span class="en">Insights</span><span class="jp">インサイト</span></a>
+    <a href="index.html#about"><span class="en">About</span><span class="jp">私たちについて</span></a>
+    <a href="contact.html"><span class="en">Contact</span><span class="jp">お問い合わせ</span></a>
+    <div class="mob-lang">
+      <button type="button" class="lbtn act" data-l="en" aria-pressed="true">EN</button>
+      <button type="button" class="lbtn" data-l="jp" aria-pressed="false">JP</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="pv"><div class="container">
+<p class="draft"><span class="en">Draft. Not published. Items marked in yellow are still to be decided.</span><span class="jp" lang="ja">案です。公開していません。黄色の項目は、まだ決まっていません。</span></p>
+<h1><span class="en">Privacy notice</span><span class="jp" lang="ja"><span class="nb">個人情報の</span><span class="nb">取り扱い</span></span></h1>
+<p class="intro"><span class="en">This notice explains what happens to the information you send through our contact page.</span><span class="jp" lang="ja">お問い合わせページから送信された情報を、どのように扱うかをまとめています。</span></p>
+<section><h2><span class="en">Who runs this site</span><span class="jp" lang="ja">運営者</span></h2><p><span class="en">Skyfellow Initiative. <mark>[To decide: legal name of the operator, address and person responsible]</mark></span><span class="jp" lang="ja">Skyfellow Initiative　<mark>【要決定：運営者の正式名称、住所、責任者】</mark></span></p></section>
+<section><h2><span class="en">What we receive</span><span class="jp" lang="ja">お預かりする情報</span></h2><p><span class="en">When you send a message from the contact page, we receive:</span><span class="jp" lang="ja">お問い合わせページから送信された場合、次の情報をお預かりします。</span></p><ul><li><span class="en">your name, email address, topic and message</span><span class="jp" lang="ja">お名前、メールアドレス、ご用件、お問い合わせ内容</span></li><li><span class="en">details you add for some topics: company or shop name, country or region, item, products of interest, quantity and timing</span><span class="jp" lang="ja">ご用件に応じて入力された内容（会社名・店舗名、国・地域、商品、関心のある商品、数量・時期）</span></li><li><span class="en">the time it arrived, the display language and a number that prevents the same message from being recorded twice</span><span class="jp" lang="ja">受付日時、表示言語、同じ内容の二重記録を防ぐための番号</span></li></ul><p><span class="en">Please do not include payment details, identity numbers or other sensitive information.</span><span class="jp" lang="ja">クレジットカード番号、身分証の番号、健康に関する情報などは書かないでください。</span></p></section>
+<section><h2><span class="en">How we use it</span><span class="jp" lang="ja">利用目的</span></h2><ul><li><span class="en">to reply to you and look into your request</span><span class="jp" lang="ja">お問い合わせへの回答と、ご相談内容の確認</span></li><li><span class="en">to keep a record of our conversation</span><span class="jp" lang="ja">やり取りの記録</span></li><li><span class="en">to deal with spam and misuse</span><span class="jp" lang="ja">迷惑送信や不正利用への対応</span></li></ul><p><span class="en">We do not use it to send newsletters or advertising.</span><span class="jp" lang="ja">お知らせの一斉配信や広告には使いません。</span></p></section>
+<section><h2><span class="en">Where it is kept, and who can see it</span><span class="jp" lang="ja">保管場所と閲覧できる人</span></h2><p><span class="en">Messages are stored in a Google spreadsheet that belongs to a Google account used only for Skyfellow. Google’s servers may be outside Japan. When a message arrives, we receive an email with its topic and reference number only, not what you wrote.</span><span class="jp" lang="ja">送信された内容は、Skyfellow専用のGoogleアカウントのスプレッドシートに保存します。Googleのサーバーは、日本国外にある場合があります。受信時に担当者へ届く通知メールに書かれるのは、ご用件と受付番号だけです。</span></p><p><span class="en">Only these people can open the spreadsheet: <mark>[To decide: names or roles]</mark>.</span><span class="jp" lang="ja">スプレッドシートを閲覧できるのは、次の担当者だけです。<mark>【要決定：担当者の氏名または役割】</mark></span></p></section>
+<section><h2><span class="en">Sharing</span><span class="jp" lang="ja">第三者への提供</span></h2><p><span class="en">We do not sell your information. We do not pass it to a company or potential partner without your agreement, unless the law requires it.</span><span class="jp" lang="ja">お預かりした情報を販売することはありません。法令に基づく場合を除き、ご本人の同意なく、パートナー候補の企業などに渡すこともありません。</span></p></section>
+<section><h2><span class="en">How long we keep it</span><span class="jp" lang="ja">保存期間</span></h2><p><span class="en">We delete messages after <mark>[To decide: period, for example one year after our last reply]</mark>.</span><span class="jp" lang="ja">次の期間が過ぎたら削除します。<mark>【要決定：期間。例：最後のやり取りから1年】</mark></span></p></section>
+<section><h2><span class="en">Your requests</span><span class="jp" lang="ja">開示・訂正・削除のご依頼</span></h2><p><span class="en">You can ask us to show, correct or delete your information, or to stop using it. Write to us through the <a href="contact.html?type=other">contact page</a> with your reference number, if you have it. We may ask a question to confirm that the message was yours.</span><span class="jp" lang="ja">ご自身の情報の開示、訂正、削除、利用の停止を依頼できます。<a href="contact.html?type=other">お問い合わせページ</a>から、受付番号（お分かりの場合）を添えてご連絡ください。ご本人からのご依頼か確かめるため、質問させていただくことがあります。</span></p></section>
+<section><h2><span class="en">Analytics, advertising and cookies</span><span class="jp" lang="ja">アクセス解析・広告・Cookie</span></h2><ul><li><span class="en">We use Google Analytics to see which pages are read. It uses cookies and collects information such as pages viewed, device and approximate location. We do not send it what you type in the contact form. You can use Google’s <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">opt-out add-on</a>.</span><span class="jp" lang="ja">どのページが読まれているかを知るため、Google アナリティクスを使っています。Cookieを使い、閲覧したページ、端末の種類、おおよその地域などの情報を集めます。お問い合わせの入力内容は送りません。Googleの<a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">無効化アドオン</a>で停止できます。</span></li><li><span class="en">The home and Insights pages load Google AdSense, which may use cookies for advertising. See <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">how Google uses cookies in advertising</a>.</span><span class="jp" lang="ja">トップページとインサイトのページでは、Google AdSenseを読み込んでいます。広告のためにCookieが使われる場合があります。詳しくは<a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Googleの広告とCookieの説明</a>をご覧ください。</span></li><li><span class="en">Your browser remembers the language you chose. This stays on your device.</span><span class="jp" lang="ja">選んだ言語をブラウザに記録します。この情報は、お使いの端末の中だけに保存されます。</span></li><li><span class="en">The site is hosted on GitHub Pages. GitHub may record visitors’ IP addresses for security.</span><span class="jp" lang="ja">このサイトはGitHub Pagesで公開しています。安全管理のため、GitHubが訪問者のIPアドレスを記録する場合があります。</span></li></ul><p><span class="en">See <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">how Google uses information from sites that use its services</a>.</span><span class="jp" lang="ja">Googleによる情報の扱いは、<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Googleの説明ページ</a>をご確認ください。</span></p></section>
+<section><h2><span class="en">Changes</span><span class="jp" lang="ja">変更</span></h2><p><span class="en">If we change this notice, we will update this page and its date.</span><span class="jp" lang="ja">内容を変更したときは、このページと日付を更新します。</span></p><p><span class="en">Effective from: <mark>[To decide: date of publication]</mark></span><span class="jp" lang="ja">適用開始日：<mark>【要決定：公開日】</mark></span></p></section>
+</div></div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="ft">
+      <div class="ft-logo"><span style="color:var(--sky)">Sky</span>fellow Initiative</div>
+      <div class="ft-links">
+        <a href="index.html#business"><span class="en">Business Development</span><span class="jp">事業開発</span></a>
+        <a href="collectibles/index.html"><span class="en">Collectibles</span><span class="jp">コレクティブル</span></a>
+        <a href="classic-cars/index.html"><span class="en">Classic Cars</span><span class="jp">クラシックカー</span><span class="en">&nbsp;(coming soon)</span><span class="jp">（準備中）</span></a>
+        <a href="insights.html"><span class="en">Insights</span><span class="jp">インサイト</span></a>
+        <a href="index.html#about"><span class="en">About</span><span class="jp">私たちについて</span></a>
+        <a href="contact.html"><span class="en">Contact</span><span class="jp">お問い合わせ</span></a>
+      </div>
+      <div class="ft-copy">&copy; 2025 Skyfellow Initiative. Independent business development initiative.</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+function setLang(l){
+  document.body.className='lang-'+l;
+  document.documentElement.lang=l==='jp'?'ja':'en';
+  document.querySelectorAll('.lbtn').forEach(function(b){var on=b.dataset.l===l;b.classList.toggle('act',on);b.setAttribute('aria-pressed',on);});
+  try{localStorage.setItem('skyfellow-lang',l);}catch(e){}
+}
+document.querySelectorAll('.lbtn').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l);});});
+(function(){var l=null;try{l=localStorage.getItem('skyfellow-lang');}catch(e){}if(l==='jp')setLang('jp');})();
+function toggleMob(){
+  var open=document.getElementById('mob-nav').classList.toggle('open');
+  document.getElementById('ham').setAttribute('aria-expanded',open);
+}
+</script>
+</body>
+</html>
