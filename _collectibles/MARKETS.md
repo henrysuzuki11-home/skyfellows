@@ -67,12 +67,13 @@ EMSは、次の場合だけ個別に検討します。
 - **まとめ買い：** 2月1日から、EMSは1kgまで同じ料金です。何点からEMSが合うかは、梱包後の重さを測ってから計算します。
 - **急ぎの発送**
 
-EMSでも、関税、VAT・GST、商品安全の確認は省けません。国際エアパケットの損害賠償の範囲は未確認です。販売前に確認します。
+EMSでも、関税、VAT・GST、商品安全の確認は省けません。国際エアパケットには損害賠償がありません（[日本郵便の英語版](https://www.post.japanpost.jp/service/send/oversea/list/delivery/airpacket_en.html)に「Compensation: Not provided」）。破損や不着のときの負担者を、販売前に決めます。
 
 出典：[現在のEMS料金](https://www.post.japanpost.jp/int/charge/list/ems_all.html)、[2月1日からの新料金表](https://www.post.japanpost.jp/service/send/oversea/information/fee_revision_2027/charges.pdf)
 
 ## 米国
-- **関税：** 日本郵便で2,500ドル以下の販売品を送るときは、差出人が認定事業者のアプリで申告し、関税などを先に払います。[日本郵便](https://www.post.japanpost.jp/service/send/oversea/information/2026/1225_01.html)
+- **関税：** 日本郵便で2,500ドル以下の販売品を送るときは、差出人が認定事業者のアプリで申告し、関税などを先に払います。購入者が受け取るときに払う方法は使えません。免税の場合も、事業者の手数料がかかります。[日本郵便](https://www.post.japanpost.jp/service/send/oversea/information/2026/1225_01.html)
+- **2027年1月20日から：** 301条などの追加関税の対象品と、ほかの省庁が規制する品は、新しい電子申告が必須になります。商品が当たるか、認定事業者のアプリが対応するかは未確認です。販売前に確認します。[米国税関](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/42f29b6)
 - **商品安全：** 主に12歳以下の子ども向けの商品は、第三者の試験と証明書が必要な場合があります。証明書が必要な輸入品は、金額が少なくても電子申告の対象です。大人向けの収集品に当たるかは、商品の見た目や売り方も含めて判断されます。[CPSC](https://www.cpsc.gov/FAQ/eFiling-Frequently-Asked-Questions-FAQ)、[子ども向け商品の考え方](https://www.cpsc.gov/Business--Manufacturing/Business-Education/Childrens-Products)
 - **注文後：** 発送が遅れる場合の連絡や返金に規則があります。[FTC](https://www.ftc.gov/legal-library/browse/rules/mail-internet-or-telephone-order-merchandise-rule)
 - **確認すること：** 関税の率、購入者からの受け取り方、州の売上税、返品の条件

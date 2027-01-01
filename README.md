@@ -43,6 +43,14 @@ Other pages: `contact.html`, `insights.html`, `classic-cars/index.html`, and the
 
 ---
 
+### Water & Natural Resources (`water/`)
+- `water/en/` and `water/ja/` are generated. Edit `_water/content.py` (text and figures) or `_water/build.py` (layout) and run `python3 _water/build.py`.
+- `water/style.css` is edited by hand. `_water/strata.py` draws the two illustrations. `_water/og.py` makes the share images (needs Google Chrome).
+- Sources, image rights and the next data updates are in `_water/README.md` (Japanese).
+- Links to the contact form use `?type=…&topic=water-…`; the subjects are listed in `contact.js`.
+
+---
+
 ## Integrations Built In
 
 - **Google Analytics 4** — Measurement ID `G-QJZBGP9JZZ`

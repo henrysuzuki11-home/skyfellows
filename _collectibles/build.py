@@ -442,7 +442,7 @@ def destinations(selling):
 <p><a href="../contact.html?type=collector">{two("Tell us what you like", "気になる商品を知らせる")}</a></p>'''
     return f'''<section class="sec" id="destinations"><div class="wrap two-col"><div><h2>{two("Delivery by destination", "地域別の配送状況")}</h2>
 {lead}{closed}{hold}
-<p class="fine">{two("Prices are shown in US dollars only. We have not set up payment in any other currency.", "価格は米ドルだけで表示しています。ほかの通貨でのお支払いには対応していません。")}</p>
+<p class="fine">{two("Prices are shown in US dollars only. We are not taking payments yet.", "価格は米ドルだけで表示しています。現在、お支払いは受け付けていません。")}</p>
 {bundle}</div>
 <dl class="facts">{rows}</dl></div></section>'''
 
@@ -540,7 +540,7 @@ def buy_box(p):
         n, places = esc(p['indicative_price_usd']), region_names(policies['priority'])
         guide = f'''<p class="price">{two(f"Indicative price: USD&nbsp;${n}", f"参考価格：{n.removesuffix('.00')}米ドル")}</p>
 <p>{two("Shipping, taxes and availability to be confirmed.", "送料、税金、在庫状況は確認中です。")}</p>
-<p class="tiny">{two("An estimate for one item, not an offer to sell. Shipping is not included and would be paid by the buyer. Taxes and import duties are not included either.", "1個あたりの目安で、販売のご案内ではありません。送料は含まず、購入される方のご負担となる予定です。税金と関税も含みません。")}</p>
+<p class="tiny">{two("An estimate for one item, not an offer to sell. Shipping is not included, and we expect the buyer to pay it. Taxes and import duties are not included either; how they will be handled is still being checked.", "1個あたりの目安で、販売のご案内ではありません。送料は含まず、購入される方のご負担となる予定です。税金と関税も含みません。その扱いは確認中です。")}</p>
 <p>{two(f"Delivery and sales conditions are being checked for {places[0]}.", f"{places[1]}への配送・販売条件を確認中です。") + " " if not open_countries else ""}{two("Sales to EU countries are on hold.", "EU加盟国向けの販売は保留しています。") + " " if any(r["id"] == "eu" for r in policies["hold"]) else ""}<a href="../index.html#destinations">{two("Status by destination", "地域別の状況")}</a></p>
 '''
     return f'''<div class="ask">{guide}<p><strong>{two(s[2], s[3])}</strong></p>

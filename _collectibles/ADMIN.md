@@ -21,10 +21,10 @@ python3 _collectibles/build.py
 | 問い合わせページ | `../_contact/SETUP.md` を参照 |
 | 写真 | `../collectibles/images/` |
 
-Claude Codeへの依頼例：「新しい写真を2枚 Products に入れた。ADMIN.md に沿って商品を追加して。分からない項目は空欄のままにして」
+Claude Codeへの依頼例：「新しい写真を2枚 E-commerce/01_Products に入れた。ADMIN.md に沿って商品を追加して。分からない項目は空欄のままにして」
 
 ## 写真
-- 元の写真は、リポジトリの外の `Desktop/Skyfellow/Products/` に残します。
+- 元の写真は、リポジトリの外の `Desktop/Skyfellow/E-commerce/01_Products/` に残します。
 - 掲載用は正方形・600px以上のJPGにして `collectibles/images/` に置きます。ファイル名は半角の小文字・数字・ハイフンだけです。
 - 撮り直した写真は、同じファイル名で置き換えればページに反映されます。背景を消した写真（`-cut.webp`）がある商品は、そちらも作り直すか、`cut` を `null` にします。
 - 色を推測で補正したり、形や部品を描き足したりしません。白い自然光での撮影がおすすめです。

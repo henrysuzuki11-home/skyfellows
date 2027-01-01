@@ -24,6 +24,19 @@
     unsure: ['We could not confirm that your message arrived. What you entered is still here, so you can try again. The same message will not be recorded twice.', '受付を確認できませんでした。入力内容は残っていますので、もう一度お試しください。同じ内容が二重に記録されることはありません。'],
     rejected: ['Your message was not accepted. Please check what you entered, or use the Google Form.', '受け付けできませんでした。入力内容をご確認いただくか、Googleフォームをご利用ください。']
   };
+  // ?topic= puts a subject line at the top of the message (used by the Water pages)
+  var SUBJECTS = {
+    'water-distribution': ['Water / ANSW: beverage and distribution partnership', '水・ANSW：飲料・流通のパートナーシップ'],
+    'water-hospitality': ['Water / ANSW: hotels, restaurants and sport', '水・ANSW：ホテル・レストラン・スポーツ'],
+    'water-company': ['Water / ANSW: company and business information', '水・ANSW：企業情報・事業について'],
+    'water-media': ['Water / ANSW: media and interviews', '水・ANSW：メディア・取材']
+  };
+  var subject = null, filled = '';
+  function subjectLine() { return subject ? (jp() ? '【' + subject[1] + '】' : '[' + subject[0] + ']') + '\n\n' : ''; }
+  function fillSubject() { // never overwrites what the visitor has typed
+    var m = form.elements.message;
+    if (subject && m.value === filled) m.value = filled = subjectLine();
+  }
   var lastMessage = null;
   function say(key, kind, extra, mailed) {
     lastMessage = key ? [key, kind, extra, mailed] : null;
@@ -55,6 +68,7 @@
   // ?type= and ?item= are only compared with known values, never written to the page as given
   var q = new URLSearchParams(location.search);
   var wanted = q.get('type');
+  if (Object.prototype.hasOwnProperty.call(SUBJECTS, q.get('topic'))) subject = SUBJECTS[q.get('topic')];
   if (TYPES.indexOf(wanted) !== -1) form.querySelector('input[name="type"][value="' + wanted + '"]').checked = true;
   var items = window.TFJ_ITEMS || [];
   linked = items.filter(function (p) { return p.slug === q.get('item'); })[0] || null;
@@ -87,6 +101,7 @@
       var el = form.elements.namedItem(n); if (el.disabled) return;
       clear(el);
       var v = el.value.trim();
+      if (n === 'message' && filled && v === filled.trim()) v = ''; // only the subject line, nothing written yet
       if (el.required && !v) { fail(el, 'required'); bad.push(el); }
       else if (n === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) { fail(el, 'email'); bad.push(el); }
     });
@@ -148,7 +163,7 @@
   send.disabled = !connected;
   if (connected) document.querySelectorAll('.cf-privacy').forEach(function (a) { a.href = cfg.privacyUrl; });
   function relabel() {
-    fillItems();
+    fillItems(); fillSubject();
     form.querySelectorAll('.err[data-key]').forEach(function (m) { m.textContent = T[m.dataset.key][jp() ? 1 : 0]; });
     if (lastMessage) say.apply(null, lastMessage);
   }

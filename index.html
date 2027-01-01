@@ -12,9 +12,9 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Skyfellow Initiative | Business development between Japan and the world</title>
-<meta name="description" content="Skyfellow Initiative helps businesses explore new markets, identify potential partners and prepare early discussions between Japan and the world. Also home to a Japanese collectibles preview and an upcoming classic cars theme." />
+<meta name="description" content="Skyfellow Initiative helps businesses explore new markets, identify potential partners and prepare early discussions between Japan and the world. Also home to pages on water and natural resources, a Japanese collectibles preview and an upcoming classic cars theme." />
 <meta property="og:title" content="Skyfellow Initiative | Business development between Japan and the world" />
-<meta property="og:description" content="Skyfellow Initiative helps businesses explore new markets, identify potential partners and prepare early discussions between Japan and the world. Also home to a Japanese collectibles preview and an upcoming classic cars theme." />
+<meta property="og:description" content="Skyfellow Initiative helps businesses explore new markets, identify potential partners and prepare early discussions between Japan and the world. Also home to pages on water and natural resources, a Japanese collectibles preview and an upcoming classic cars theme." />
 <meta property="og:type" content="website" />
 <meta property="og:image" content="https://skyfellow-initiative.com/skyfellow-ogp.jpeg" />
   <meta property="og:url" content="https://skyfellow-initiative.com/" />
@@ -185,14 +185,14 @@ footer{background:var(--navy);padding:26px 0 22px;border-top:1px solid rgba(255,
 
 /* ─── Three areas ─────────────────────────────────────────── */
 #areas{background:var(--white);padding:80px 0}
-.area-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}
+.area-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:40px}
 .a-card{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--soft-blue);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-sm);transition:box-shadow var(--ease),transform var(--ease)}
 .a-card:hover{box-shadow:var(--shadow-md);transform:translateY(-3px)}
 .a-img{aspect-ratio:16/10;background:var(--soft-blue);position:relative}
 .a-img img{width:100%;height:100%;object-fit:cover}
 .a-cars{background:#17352c;overflow:hidden}.a-cars img{object-position:50% 22%}
 .a-soon{position:absolute;top:14px;left:14px;background:var(--navy);color:var(--white);font-size:.78rem;font-weight:700;padding:5px 12px;border-radius:20px}
-.a-body{display:flex;flex-direction:column;flex:1;padding:26px 26px 28px}
+.a-body{display:flex;flex-direction:column;flex:1;padding:24px 22px 26px}
 .a-body h3{font-size:1.2rem;font-weight:700;color:var(--navy);line-height:1.3;margin-bottom:8px}
 .a-body p{font-size:.94rem;line-height:1.75;margin-bottom:22px}
 .a-body .btn{margin-top:auto;align-self:flex-start}
@@ -208,9 +208,10 @@ footer{background:var(--navy);padding:26px 0 22px;border-top:1px solid rgba(255,
 #hero a:focus-visible,#contact a:focus-visible,footer a:focus-visible{outline-color:var(--white)}
 section[id],[id^="a-"],#business,#greeting,#nameorigin,#context,#why,#backgrounds{scroll-margin-top:64px}
 
-@media(max-width:1080px){
+@media(max-width:1140px){
   nav{display:none}
   .ham{display:flex}
+  .area-g{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:960px){
   section{padding:64px 0}
@@ -245,6 +246,7 @@ section[id],[id^="a-"],#business,#greeting,#nameorigin,#context,#why,#background
       </a>
       <nav>
         <a href="#business" class="nav-a"><span class="en">Business Development</span><span class="jp">事業開発</span></a>
+        <a href="water/en/index.html" class="nav-a en">Water</a><a href="water/ja/index.html" class="nav-a jp">水・天然資源</a>
         <a href="collectibles/index.html" class="nav-a"><span class="en">Collectibles</span><span class="jp">コレクティブル</span></a>
         <a href="classic-cars/index.html" class="nav-a"><span class="en">Classic Cars</span><span class="jp">クラシックカー</span><span class="soon"><span class="en">Soon</span><span class="jp">準備中</span></span></a>
         <a href="insights.html" class="nav-a"><span class="en">Insights</span><span class="jp">インサイト</span></a>
@@ -262,6 +264,7 @@ section[id],[id^="a-"],#business,#greeting,#nameorigin,#context,#why,#background
   </div>
   <div class="mob-nav" id="mob-nav">
     <a href="#business" onclick="closeMob()"><span class="en">Business Development</span><span class="jp">事業開発</span></a>
+    <a href="water/en/index.html" class="en">Water</a><a href="water/ja/index.html" class="jp">水・天然資源</a>
     <a href="collectibles/index.html"><span class="en">Collectibles</span><span class="jp">コレクティブル</span></a>
     <a href="classic-cars/index.html"><span class="en">Classic Cars</span><span class="jp">クラシックカー</span><span class="soon"><span class="en">Soon</span><span class="jp">準備中</span></span></a>
     <a href="insights.html"><span class="en">Insights</span><span class="jp">インサイト</span></a>
@@ -292,9 +295,9 @@ section[id],[id^="a-"],#business,#greeting,#nameorigin,#context,#why,#background
 <!-- THREE AREAS -->
 <section id="areas">
   <div class="container">
-    <h2 class="sec-title"><span class="en">What you’ll find here</span><span class="jp">3つのご案内</span></h2>
+    <h2 class="sec-title"><span class="en">What you’ll find here</span><span class="jp">4つのご案内</span></h2>
     <div class="bar"></div>
-    <p class="sec-intro"><span class="en">Business development is our main work. Alongside it, we are developing two smaller projects.</span><span class="jp">中心となるのは事業開発です。あわせて、2つの小さな企画を準備しています。</span></p>
+    <p class="sec-intro"><span class="en">Business development is our main work. Alongside it, we share information about water and natural resources, and are developing two smaller projects.</span><span class="jp">中心となるのは事業開発です。あわせて、水・天然資源に関する情報を発信し、2つの小さな企画を準備しています。</span></p>
     <div class="area-g">
       <article class="a-card">
         <div class="a-img"><img src="skyfellow-bridge-concept.jpeg" alt="" width="640" height="400" loading="lazy" /></div>
@@ -302,6 +305,14 @@ section[id],[id^="a-"],#business,#greeting,#nameorigin,#context,#why,#background
           <h3><span class="en">Business Development</span><span class="jp">事業開発</span></h3>
           <p><span class="en">For companies looking beyond their home market: international business development, partner search and preparation for early discussions.</span><span class="jp">海外の企業との新しい事業について、相手探しや話し合いの準備をお手伝いします。</span></p>
           <a href="#business" class="btn btn-primary"><span class="en">How we can help</span><span class="jp">支援内容を見る</span></a>
+        </div>
+      </article>
+      <article class="a-card">
+        <div class="a-img"><img src="water/images/strata-card.svg" alt="" width="640" height="400" loading="lazy" /></div>
+        <div class="a-body">
+          <h3><span class="en">Water &amp; Natural Resources</span><span class="jp">水・天然資源</span></h3>
+          <p><span class="en">A spring water brand from Brazil, the water markets of Japan and the world, and the questions facing water as a resource.</span><span class="jp">ブラジルの天然水ブランド、日本と世界の水市場、水資源をめぐる課題を紹介しています。</span></p>
+          <a href="water/en/index.html" class="btn btn-primary en">Explore Water</a><a href="water/ja/index.html" class="btn btn-primary jp">水のページを見る</a>
         </div>
       </article>
       <article class="a-card">
@@ -321,7 +332,7 @@ section[id],[id^="a-"],#business,#greeting,#nameorigin,#context,#why,#background
         </div>
       </article>
     </div>
-    <p class="area-note"><span class="en">Japanese Collectibles and Classic Cars are separate from the business development work. They are not joint projects with, or endorsed by, any company named on this site.</span><span class="jp">コレクティブルとクラシックカーは、事業開発とは別の企画です。本サイトに記載のある企業・団体との共同事業ではなく、推薦や公認を受けたものでもありません。</span></p>
+    <p class="area-note"><span class="en">Japanese Collectibles and Classic Cars are separate from the business development work. They are not joint projects with, or endorsed by, any company named on this site. The Water pages introduce Amazon Natural Spring Waters, where our co-founder Hidemichi Suzuki is a director. They are not its official website.</span><span class="jp">コレクティブルとクラシックカーは、事業開発とは別の企画です。本サイトに記載のある企業・団体との共同事業ではなく、推薦や公認を受けたものでもありません。水のページでは、共同創設者の鈴木英道が取締役を務めるAmazon Natural Spring Watersを紹介しています。同社の公式サイトではありません。</span></p>
   </div>
 </section>
 
@@ -518,6 +529,7 @@ section[id],[id^="a-"],#business,#greeting,#nameorigin,#context,#why,#background
       <div class="ft-logo"><span style="color:var(--sky)">Sky</span>fellow Initiative</div>
       <div class="ft-links">
         <a href="#business"><span class="en">Business Development</span><span class="jp">事業開発</span></a>
+        <a href="water/en/index.html" class="en">Water</a><a href="water/ja/index.html" class="jp">水・天然資源</a>
         <a href="collectibles/index.html"><span class="en">Collectibles</span><span class="jp">コレクティブル</span></a>
         <a href="classic-cars/index.html"><span class="en">Classic Cars</span><span class="jp">クラシックカー</span><span class="en">&nbsp;(coming soon)</span><span class="jp">（準備中）</span></a>
         <a href="insights.html"><span class="en">Insights</span><span class="jp">インサイト</span></a>
