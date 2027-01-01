@@ -3,33 +3,58 @@
   "regions": [
     {
       "id": "us",
+      "policy": "priority",
       "name": {"en": "United States", "jp": "米国"},
-      "confirmed": {"tax": null, "safety": null, "consumer": null}
+      "confirmed": {"tax": null, "safety": null, "consumer": null, "payment": null, "privacy": null}
     },
     {
       "id": "ca",
+      "policy": "priority",
       "name": {"en": "Canada", "jp": "カナダ"},
-      "confirmed": {"tax": null, "safety": null, "consumer": null}
+      "confirmed": {"tax": null, "safety": null, "consumer": null, "payment": null, "privacy": null}
     },
     {
       "id": "uk",
+      "policy": "priority",
       "name": {"en": "United Kingdom", "jp": "英国"},
-      "confirmed": {"tax": null, "safety": null, "consumer": null}
+      "confirmed": {"tax": null, "safety": null, "consumer": null, "payment": null, "privacy": null}
+    },
+    {
+      "id": "ch",
+      "policy": "priority",
+      "name": {"en": "Switzerland", "jp": "スイス"},
+      "confirmed": {"tax": null, "safety": null, "consumer": null, "payment": null, "privacy": null}
+    },
+    {
+      "id": "au",
+      "policy": "priority",
+      "name": {"en": "Australia", "jp": "オーストラリア"},
+      "confirmed": {"tax": null, "safety": null, "consumer": null, "payment": null, "privacy": null}
     },
     {
       "id": "eu",
+      "policy": "hold",
       "name": {"en": "European Union countries", "jp": "EU加盟国"},
-      "confirmed": {"tax": null, "safety": null, "consumer": null}
+      "confirmed": {"tax": null, "safety": null, "consumer": null, "payment": null, "privacy": null}
     },
     {
       "id": "europe_other",
+      "policy": "individual",
       "name": {"en": "Other European countries, outside the EU", "jp": "EU以外の欧州諸国"},
-      "confirmed": {"tax": null, "safety": null, "consumer": null}
+      "confirmed": {"tax": null, "safety": null, "consumer": null, "payment": null, "privacy": null}
+    },
+    {
+      "id": "other",
+      "policy": "individual",
+      "name": {"en": "Other countries and regions", "jp": "その他の国・地域"},
+      "confirmed": {"tax": null, "safety": null, "consumer": null, "payment": null, "privacy": null}
     }
   ],
   "countries": {
     "US": {"name": {"en": "United States", "jp": "米国"}, "region": "us", "delivery": null, "ordering": null, "sales": null, "tax_note": null},
     "CA": {"name": {"en": "Canada", "jp": "カナダ"}, "region": "ca", "delivery": null, "ordering": null, "sales": null, "tax_note": null},
-    "GB": {"name": {"en": "United Kingdom", "jp": "英国"}, "region": "uk", "delivery": null, "ordering": null, "sales": null, "tax_note": null}
+    "GB": {"name": {"en": "United Kingdom", "jp": "英国"}, "region": "uk", "delivery": null, "ordering": null, "sales": null, "tax_note": null},
+    "CH": {"name": {"en": "Switzerland", "jp": "スイス"}, "region": "ch", "delivery": null, "ordering": null, "sales": null, "tax_note": null},
+    "AU": {"name": {"en": "Australia", "jp": "オーストラリア"}, "region": "au", "delivery": null, "ordering": null, "sales": null, "tax_note": null}
   }
 }

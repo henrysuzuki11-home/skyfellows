@@ -27,7 +27,10 @@ STATUS = {  # key: label shown to visitors, sentence shown on the item page
     'sold_out': ('Sold out', '売り切れ', 'This item is no longer available.', 'この商品の販売は終了しました。'),
 }
 EU = set('AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE'.split())   # 27 member states
-EUROPE_OTHER = set('AD AL BA CH FO GI IS LI MC MD ME MK NO RS SM UA VA XK'.split())
+EUROPE_OTHER = set('AD AL BA FO GI IS LI MC MD ME MK NO RS SM UA VA XK'.split())
+OWN_REGION = {'US': 'us', 'CA': 'ca', 'GB': 'uk', 'CH': 'ch', 'AU': 'au'}   # handled one by one; GB and CH are not in the EU
+REGION_CHECKS = {'tax', 'safety', 'consumer', 'payment', 'privacy'}
+policies = {'priority': [], 'hold': [], 'individual': []}   # regions of markets.json by policy
 open_countries = {}   # country code: entry of markets.json, only when every check is dated
 errors, warnings = [], []
 
@@ -128,22 +131,29 @@ def check_ready(data):
             errors.append(f'sales_ready: 「販売中」の商品を出す前に、次の確認が必要です: {", ".join(missing)}')
 
 def load_markets(data):
-    """Each country needs its own delivery, ordering and sales checks. Naming a region never opens it."""
+    """Each country needs its own delivery, ordering and sales checks. Naming a region never opens it, and "hold" keeps it closed."""
     regions = {r['id']: r for r in data['regions']}
     date(data['checked'], 'markets.json checked')
     for r in data['regions']:
-        if set(r['confirmed']) != {'tax', 'safety', 'consumer'}:
-            errors.append(f'markets.json {r["id"]}: confirmed は tax / safety / consumer の3つです')
+        if r['policy'] not in policies:
+            errors.append(f'markets.json {r["id"]}: policy は {" / ".join(policies)} のどれかにしてください')
+            continue
+        policies[r['policy']].append(r)
+        if set(r['confirmed']) != REGION_CHECKS:
+            errors.append(f'markets.json {r["id"]}: confirmed は {" / ".join(sorted(REGION_CHECKS))} の5つです')
         for k, v in r['confirmed'].items():
             date(v, f'markets.json {r["id"]} confirmed.{k}')
     for code, c in data['countries'].items():
         w = f'markets.json {code}'
-        right = {'US': 'us', 'CA': 'ca', 'GB': 'uk'}.get(code) or ('eu' if code in EU else 'europe_other' if code in EUROPE_OTHER else None)
+        right = OWN_REGION.get(code) or ('eu' if code in EU else 'europe_other' if code in EUROPE_OTHER else 'other')
+        if not re.fullmatch('[A-Z]{2}', code) or code in ('UK', 'EL', 'EU', 'JP'):
+            errors.append(f'{w}: 使えない国コードです（英国は GB、ギリシャは GR。EUは国ごとに書きます）')
+            continue
         if c['region'] != right:
-            errors.append(f'{w}: region は {right} です（英国とスイスなどはEUに入れません）' if right else f'{w}: 対象地域にない国コードです（英国は GB）')
+            errors.append(f'{w}: region は {right} です（英国とスイスはEUに、オーストラリアは欧州に入れません）')
             continue
         done = [date(c[k], f'{w} {k}') for k in ('delivery', 'ordering', 'sales')]
-        if all(done) and c['tax_note'] and all(regions[right]['confirmed'].values()):
+        if regions[right]['policy'] != 'hold' and all(done) and c['tax_note'] and all(regions[right]['confirmed'].values()):
             open_countries[code] = c
 
 def check_sale(p, w):
@@ -178,7 +188,7 @@ def check_sale(p, w):
             errors.append(f'{w}: {k} には、ships_to のすべての国の額を {{"国コード": "0.00"}} の形で書いてください')
     closed = [c for c in p['ships_to'] if c not in open_countries]
     if closed:
-        errors.append(f'{w}: 確認が終わっていない国には販売できません（{", ".join(closed)}）。markets.json を確認してください')
+        errors.append(f'{w}: 確認が終わっていない国、保留中の国には販売できません（{", ".join(closed)}）。markets.json を確認してください')
     if p['currency'] and p['currency'] != 'USD':
         errors.append(f'{w}: 送料と合計を計算するため、currency は USD にしてください')
     if url['stripe']:
@@ -406,19 +416,32 @@ def personal_page(personal, groups_of, items, has_new):
     return page('personal-collection.html', 'Personal Collection: Japanese character charms | Tiny Finds Japan',
                 'Selected pieces from a personal collection of Japanese capsule toys and character charms, with photos and short notes.', main, image=personal[0]['photo'], current='', has_new=has_new)
 
-def destinations(markets):
+def region_names(regions):
+    en = [('the ' if r['name']['en'].startswith('United') else '') + esc(r['name']['en']) for r in regions]
+    return ', '.join(en[:-1]) + ' and ' + en[-1] if len(en) > 1 else ''.join(en), '、'.join(esc(r['name']['jp']) for r in regions)
+
+def destinations(selling):
+    opened = {c['region'] for c in open_countries.values()}
     rows = ''
-    for r in markets['regions']:
-        ok = [c['name'] for c in open_countries.values() if c['region'] == r['id']]
-        state = two('Delivery available: ' + ', '.join(esc(n['en']) for n in ok), '発送できる国：' + '、'.join(esc(n['jp']) for n in ok)) if ok else two('Delivery conditions being checked', '配送条件を確認中')
+    for r in policies['priority']:
+        state = two('Delivery available', '発送できます') if r['id'] in opened else two('Delivery and sales conditions being checked', '配送・販売条件を確認中')
         rows += f'<div><dt>{T(r["name"])}</dt><dd>{state}</dd></div>'
-    lead = '' if open_countries else two('We are not selling to any country yet.', '現在は、どの国にも販売していません。') + ' '
+    for r in policies['hold']:
+        rows += f'<div><dt>{T(r["name"])}</dt><dd>{two("Sales on hold for now. We are checking delivery, tax and product safety requirements.", "販売開始を当面保留しています。配送、税金、商品の安全などの条件を確認中です。")}</dd></div>'
+    others = [c['name'] for c in open_countries.values() if c['region'] in [r['id'] for r in policies['individual']]]
+    more = two('Delivery available: ' + ', '.join(esc(n['en']) for n in others) + '. ', '発送できる国：' + '、'.join(esc(n['jp']) for n in others) + '。') if others else ''
+    rows += f'<div><dt>{two("Other countries and regions", "その他の国・地域")}</dt><dd>{more}{two("Checked case by case", "個別に確認します")}</dd></div>'
+    en, jp = region_names(policies['priority'])
+    lead = '' if opened else f'''<p>{two(f"We are looking into serving customers in {en}.", f"{jp}への販売を検討しています。")}</p>
+<p>{two("Shipping, taxes, product requirements and availability are still being reviewed.", "送料、税金、商品に関する条件、在庫状況などは確認中です。")}</p>'''
+    closed = '' if selling else f'<p><strong>{two("We are not accepting orders yet.", "現在、注文は受け付けていません。")}</strong></p>'
+    hold = f'<p>{two("Orders to EU countries are on hold while we review the requirements.", "EU加盟国向けの販売は、必要な条件を確認するまで保留しています。")}</p>' if any(r['id'] == 'eu' for r in policies['hold']) else ''
     return f'''<section class="sec" id="destinations"><div class="wrap two-col"><div><h2>{two("Delivery by destination", "地域別の配送状況")}</h2>
-<p>{lead}{two("We are checking postage, taxes, import rules and product safety rules country by country.", "送料、税金、輸入の規則、商品の安全に関する規則を、国ごとに確認しています。")}</p>
-<p class="fine">{two("Prices are shown in US dollars only. We have not set up payment in pounds, euros or Canadian dollars.", "価格は米ドルだけで表示しています。ポンド、ユーロ、カナダドルでのお支払いには対応していません。")}</p></div>
+{lead}{closed}{hold}
+<p class="fine">{two("Prices are shown in US dollars only. We have not set up payment in any other currency.", "価格は米ドルだけで表示しています。ほかの通貨でのお支払いには対応していません。")}</p></div>
 <dl class="facts">{rows}</dl></div></section>'''
 
-def index_page(items, new, stories, markets, personal=()):
+def index_page(items, new, stories, personal=()):
     shown = [p for p in items if p['slug']]
     unknown = [p for p in items if not p['slug']]
     byslug = {p['slug']: p for p in shown}
@@ -478,7 +501,7 @@ def index_page(items, new, stories, markets, personal=()):
 <p>{two("See what we are introducing, how to get in touch, and what is happening in Japan’s capsule toy market.", "ご紹介しているジャンル、お問い合わせの方法、日本のカプセルトイ市場の動きをまとめました。")}</p><a class="btn" href="retailers.html">{two("Information for retailers", "法人向けのご案内を見る")}</a></div>
 </div>
 
-{destinations(markets)}
+{destinations(selling)}
 
 <section class="sec about" id="about"><div class="wrap">
 <h2>{two("About this project", "この企画について")}</h2>
@@ -509,11 +532,11 @@ def buy_box(p):
     s = STATUS[p['status']]
     guide = ''
     if p.get('indicative_price_usd'):
-        n = esc(p['indicative_price_usd'])
+        n, places = esc(p['indicative_price_usd']), region_names(policies['priority'])
         guide = f'''<p class="price">{two(f"Indicative price: USD&nbsp;${n}", f"参考価格：{n.removesuffix('.00')}米ドル")}</p>
 <p>{two("Shipping, taxes and availability to be confirmed.", "送料、税金、在庫状況は確認中です。")}</p>
 <p class="tiny">{two("An estimate for one item, not an offer to sell. Shipping is not included and would be paid by the buyer. Taxes and import duties are not included either.", "1個あたりの目安で、販売のご案内ではありません。送料は含まず、購入される方のご負担となる予定です。税金と関税も含みません。")}</p>
-<p>{two("Delivery conditions for the United States, Canada, the United Kingdom and Europe are being checked.", "米国、カナダ、英国・欧州への配送条件を確認中です。") + " " if not open_countries else ""}<a href="../index.html#destinations">{two("Status by destination", "地域別の状況")}</a></p>
+<p>{two(f"Delivery and sales conditions are being checked for {places[0]}.", f"{places[1]}への配送・販売条件を確認中です。") + " " if not open_countries else ""}{two("Sales to EU countries are on hold.", "EU加盟国向けの販売は保留しています。") + " " if any(r["id"] == "eu" for r in policies["hold"]) else ""}<a href="../index.html#destinations">{two("Status by destination", "地域別の状況")}</a></p>
 '''
     return f'''<div class="ask">{guide}<p><strong>{two(s[2], s[3])}</strong></p>
 <p>{two("Have a question about it? The item name will be filled in for you.", "気になることがあれば、お問い合わせください。商品名は自動で入力されます。")}</p>{contact("collector", "Ask about this item", "この商品について問い合わせる", "../", p["slug"])}</div>'''
@@ -731,7 +754,7 @@ def main():
     if not errors:
         new = sorted((p for p in items if p['arrived'] and p['slug'] and p['status'] != 'sold_out'), key=lambda p: p['arrived'], reverse=True)[:8]
         n = bool(new)
-        pages = {'index.html': index_page(items, new, stories, markets, personal), 'stories.html': journal_page(stories, n), 'retailers.html': retailers_page(items, market, n), 'market-report.html': report_page(market, n)}
+        pages = {'index.html': index_page(items, new, stories, personal), 'stories.html': journal_page(stories, n), 'retailers.html': retailers_page(items, market, n), 'market-report.html': report_page(market, n)}
         if personal:
             pages['personal-collection.html'] = personal_page(personal, own['groups'], items, n)
         listed = [{'id': p['id'], 'slug': p['slug'], 'en': p['name']['en'], 'jp': p['name']['jp']} for p in items if p['slug']]
