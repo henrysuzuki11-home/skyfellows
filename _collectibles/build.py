@@ -436,9 +436,14 @@ def destinations(selling):
 <p>{two("Shipping, taxes, product requirements and availability are still being reviewed.", "送料、税金、商品に関する条件、在庫状況などは確認中です。")}</p>'''
     closed = '' if selling else f'<p><strong>{two("We are not accepting orders yet.", "現在、注文は受け付けていません。")}</strong></p>'
     hold = f'<p>{two("Orders to EU countries are on hold while we review the requirements.", "EU加盟国向けの販売は、必要な条件を確認するまで保留しています。")}</p>' if any(r['id'] == 'eu' for r in policies['hold']) else ''
+    # Pre-sale wording: it disappears once something is on sale, so write new text then.
+    bundle = '' if selling else f'''<h3>{two("Interested in more than one?", "気になる商品が2つ以上ある方へ")}</h3>
+<p>{two("Small items can often travel together in one parcel, which may lower the shipping cost per item. We are not accepting orders yet, but you are welcome to tell us which items you like.", "小さな商品は、1つの荷物にまとめると、1点あたりの送料を抑えられることがあります。現在、注文は受け付けていませんが、気になる商品をお気軽にお知らせください。")}</p>
+<p><a href="../contact.html?type=collector">{two("Tell us what you like", "気になる商品を知らせる")}</a></p>'''
     return f'''<section class="sec" id="destinations"><div class="wrap two-col"><div><h2>{two("Delivery by destination", "地域別の配送状況")}</h2>
 {lead}{closed}{hold}
-<p class="fine">{two("Prices are shown in US dollars only. We have not set up payment in any other currency.", "価格は米ドルだけで表示しています。ほかの通貨でのお支払いには対応していません。")}</p></div>
+<p class="fine">{two("Prices are shown in US dollars only. We have not set up payment in any other currency.", "価格は米ドルだけで表示しています。ほかの通貨でのお支払いには対応していません。")}</p>
+{bundle}</div>
 <dl class="facts">{rows}</dl></div></section>'''
 
 def index_page(items, new, stories, personal=()):

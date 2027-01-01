@@ -51,8 +51,25 @@ EUは、`policy` が `hold` の間、全部の日付を入れても有効にな�
 ## 5か国に共通：配送
 - 日本郵便の「差出可」は、その国への航空便を受け付けているという意味です。自分の商品を輸入してよいという確認ではありません。[差出可否早見表](https://www.post.japanpost.jp/service/send/oversea/information/overview.pdf)、[国別の条件と禁制品](https://www.post.japanpost.jp/cgi-kokusai/index_ja.php)
 - 国際エアパケットは、2kgまでの追跡付きの航空便です。国の状況によって、追跡できない場合があります。[日本郵便](https://www.post.japanpost.jp/service/send/oversea/list/delivery/airpacket.html)
-- 2027年2月1日に料金が変わります。100gまでの新料金は、第3地帯が1,190円、第4地帯が1,680円です。重さを測るまで、この額を使うとは決まりません。[料金改定](https://www.post.japanpost.jp/service/send/oversea/information/fee_revision_2027/)
+- 料金は2027年2月1日に変わります（下の表）。重さを測るまで、この額を使うとは決まりません。[料金改定](https://www.post.japanpost.jp/service/send/oversea/information/fee_revision_2027/)
 - 複数の商品をまとめて送る場合は、重さ、送料、税の計算を別に確認します。
+
+### 発送方法の方針（2027年1月1日決定）
+**国際エアパケットを基本にします。** 8〜10ドルの商品1点では、EMSの送料が商品代の数倍になるためです。これは発送方法の方針で、販売や配送の開始を決めたものではありません。
+
+| 宛先 | 国際エアパケット 100gまで：1月31日まで | 同：2月1日から | EMS 500gまで：1月31日まで | EMS 1kgまで：2月1日から |
+|---|---|---|---|---|
+| 米国（第4地帯） | 1,200円 | 1,680円 | 3,900円 | 7,400円 |
+| カナダ、英国、スイス、オーストラリア（第3地帯） | 880円 | 1,190円 | 3,150円 | 5,100円 |
+
+EMSは、次の場合だけ個別に検討します。
+- **高額な商品：** EMSの損害賠償は、申し出がなければ2万円までです。超える額は、追加料金を払って申し出ます。[日本郵便](https://www.post.japanpost.jp/service/send/oversea/list/damage.html)
+- **まとめ買い：** 2月1日から、EMSは1kgまで同じ料金です。何点からEMSが合うかは、梱包後の重さを測ってから計算します。
+- **急ぎの発送**
+
+EMSでも、関税、VAT・GST、商品安全の確認は省けません。国際エアパケットの損害賠償の範囲は未確認です。販売前に確認します。
+
+出典：[現在のEMS料金](https://www.post.japanpost.jp/int/charge/list/ems_all.html)、[2月1日からの新料金表](https://www.post.japanpost.jp/service/send/oversea/information/fee_revision_2027/charges.pdf)
 
 ## 米国
 - **関税：** 日本郵便で2,500ドル以下の販売品を送るときは、差出人が認定事業者のアプリで申告し、関税などを先に払います。[日本郵便](https://www.post.japanpost.jp/service/send/oversea/information/2026/1225_01.html)
