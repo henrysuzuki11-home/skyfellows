@@ -220,7 +220,7 @@
         }
       ],
       "condition": null,
-      "indicative_price_usd": "5",
+      "indicative_price_usd": {"us": "13", "ca_uk_eu": "11"},
       "price": null,
       "currency": null,
       "stock": null,
@@ -279,7 +279,7 @@
         }
       ],
       "condition": null,
-      "indicative_price_usd": "5",
+      "indicative_price_usd": {"us": "13", "ca_uk_eu": "11"},
       "price": null,
       "currency": null,
       "stock": null,
@@ -338,7 +338,7 @@
         }
       ],
       "condition": null,
-      "indicative_price_usd": "3",
+      "indicative_price_usd": {"us": "13", "ca_uk_eu": "11"},
       "price": null,
       "currency": null,
       "stock": null,
@@ -397,7 +397,7 @@
         }
       ],
       "condition": null,
-      "indicative_price_usd": "4",
+      "indicative_price_usd": {"us": "13", "ca_uk_eu": "11"},
       "price": null,
       "currency": null,
       "stock": null,
@@ -515,7 +515,7 @@
         }
       ],
       "condition": null,
-      "indicative_price_usd": "3",
+      "indicative_price_usd": {"us": "15", "ca_uk_eu": "13"},
       "price": null,
       "currency": null,
       "stock": null,
@@ -574,7 +574,7 @@
         }
       ],
       "condition": null,
-      "indicative_price_usd": "3",
+      "indicative_price_usd": {"us": "15", "ca_uk_eu": "13"},
       "price": null,
       "currency": null,
       "stock": null,
@@ -633,7 +633,7 @@
         }
       ],
       "condition": null,
-      "indicative_price_usd": "3",
+      "indicative_price_usd": {"us": "13", "ca_uk_eu": "11"},
       "price": null,
       "currency": null,
       "stock": null,
@@ -692,7 +692,7 @@
         }
       ],
       "condition": null,
-      "indicative_price_usd": "3",
+      "indicative_price_usd": {"us": "13", "ca_uk_eu": "11"},
       "price": null,
       "currency": null,
       "stock": null,
@@ -751,7 +751,7 @@
         }
       ],
       "condition": null,
-      "indicative_price_usd": "3",
+      "indicative_price_usd": {"us": "13", "ca_uk_eu": "11"},
       "price": null,
       "currency": null,
       "stock": null,
@@ -810,7 +810,7 @@
         }
       ],
       "condition": null,
-      "indicative_price_usd": "3",
+      "indicative_price_usd": {"us": "13", "ca_uk_eu": "11"},
       "price": null,
       "currency": null,
       "stock": null,
@@ -869,7 +869,7 @@
         }
       ],
       "condition": null,
-      "indicative_price_usd": "3",
+      "indicative_price_usd": {"us": "13", "ca_uk_eu": "11"},
       "price": null,
       "currency": null,
       "stock": null,
@@ -928,7 +928,7 @@
         }
       ],
       "condition": null,
-      "indicative_price_usd": "3",
+      "indicative_price_usd": {"us": "13", "ca_uk_eu": "11"},
       "price": null,
       "currency": null,
       "stock": null,
@@ -1248,7 +1248,7 @@
         }
       ],
       "condition": null,
-      "indicative_price_usd": "4",
+      "indicative_price_usd": {"us": "13", "ca_uk_eu": "11"},
       "price": null,
       "currency": null,
       "stock": null,
@@ -1307,7 +1307,7 @@
         }
       ],
       "condition": null,
-      "indicative_price_usd": "3",
+      "indicative_price_usd": {"us": "13", "ca_uk_eu": "11"},
       "price": null,
       "currency": null,
       "stock": null,
@@ -1366,7 +1366,7 @@
         }
       ],
       "condition": null,
-      "indicative_price_usd": "3",
+      "indicative_price_usd": {"us": "15", "ca_uk_eu": "13"},
       "price": null,
       "currency": null,
       "stock": null,

@@ -77,9 +77,9 @@ Claude Codeへの依頼例：「新しい写真を2枚 Products に入れた。A
 確認していない日付を入れないでください。
 
 ## 参考価格を付ける（`indicative_price_usd`）
-販売前の商品に、目安の価格だけを載せる項目です。`"5"` のように1ドル単位で書き、載せないときは `null` にします。
+販売前の商品に、目安の価格だけを載せる項目です。`{"us": "13", "ca_uk_eu": "11"}` のように、送り先ごと（米国／カナダ・英国・EU）に1ドル単位で書き、載せないときは `null` にします。
 
-- 商品ページに「Indicative price: $5／Shipping and availability to be confirmed.」と出ます。購入ボタンは出ません。
+- 商品ページに「Indicative price by destination」と送り先別の価格、「Shipping and availability to be confirmed.」と出ます。購入ボタンは出ません。
 - 計算の根拠や原価は、このリポジトリに書きません。
 - 商品名を特定できない商品（`slug` が `null`）には付けられません。
 - 個人コレクションに同じデザインがある商品には付けられません。別の現物と確認できたら、その日付を `separate_from_personal` に入れます（例 `"2027-01-15"`）。

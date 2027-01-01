@@ -103,12 +103,14 @@ def load_products(data, images):
         check_sale(p, w)
     return [p for p in items if p['publish']]
 
+REGIONS = {'us': ('United States', '米国'), 'ca_uk_eu': ('Canada, UK and EU', 'カナダ・英国・EU')}
+
 def check_sale(p, w):
     url = p['sales_url']
     ind = p.get('indicative_price_usd')
     if ind is not None:
-        if not re.fullmatch(r'[1-9]\d*', str(ind)):
-            errors.append(f'{w}: indicative_price_usd は "5" のように1ドル単位で書いてください')
+        if not isinstance(ind, dict) or set(ind) != set(REGIONS) or not all(re.fullmatch(r'[1-9]\d*', str(v)) for v in ind.values()):
+            errors.append(f'{w}: indicative_price_usd は {{"us": "13", "ca_uk_eu": "11"}} のように、送り先ごとに1ドル単位で書いてください')
         if not p['slug'] or p['status'] not in ('introducing', 'preparing'):
             errors.append(f'{w}: 参考価格は、商品ページがあり、まだ販売していない商品だけに付けられます（販売中・売り切れでは null にします）')
     if url['stripe'] and not re.match(r'https://buy\.stripe\.com/(?!test_)\w+', url['stripe']):
@@ -436,8 +438,9 @@ def buy_box(p):
     s = STATUS[p['status']]
     guide = ''
     if p.get('indicative_price_usd'):
-        n = esc(p['indicative_price_usd'])
-        guide = f'''<p class="price">{two(f"Indicative price: ${n}", f"参考価格：{n}米ドル")}</p>
+        rows = ''.join(f'<div><dt>{two(*REGIONS[k])}</dt><dd>{two("$" + esc(p["indicative_price_usd"][k]), esc(p["indicative_price_usd"][k]) + "米ドル")}</dd></div>' for k in REGIONS)
+        guide = f'''<p><strong>{two("Indicative price by destination", "送り先別の参考価格")}</strong></p>
+<dl class="facts">{rows}</dl>
 <p>{two("Shipping and availability to be confirmed.", "送料と在庫は確認中です。")}</p>
 <p class="tiny">{two("An estimate in US dollars for one item, not an offer to sell. Shipping, taxes and duties are not included.", "1個あたりの目安で、販売のご案内ではありません。送料、税金、関税は含みません。")}</p>
 '''
