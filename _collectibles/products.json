@@ -234,7 +234,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -293,7 +293,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -352,7 +352,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -411,7 +411,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -470,7 +470,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -529,7 +529,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -588,7 +588,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -647,7 +647,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -706,7 +706,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -765,7 +765,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -824,7 +824,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -883,7 +883,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -942,7 +942,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -1001,7 +1001,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -1070,7 +1070,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -1139,7 +1139,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -1198,7 +1198,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -1262,7 +1262,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -1321,7 +1321,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -1380,7 +1380,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -1427,7 +1427,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -1474,7 +1474,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -1529,7 +1529,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,
@@ -1576,7 +1576,7 @@
       "stock": null,
       "ships_to": [],
       "shipping_usd": {},
-      "tax_note": null,
+      "taxes_usd": {},
       "terms_url": null,
       "sales_url": {
         "stripe": null,

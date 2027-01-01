@@ -1,0 +1,35 @@
+{
+  "checked": "2027-01-01",
+  "regions": [
+    {
+      "id": "us",
+      "name": {"en": "United States", "jp": "米国"},
+      "confirmed": {"tax": null, "safety": null, "consumer": null}
+    },
+    {
+      "id": "ca",
+      "name": {"en": "Canada", "jp": "カナダ"},
+      "confirmed": {"tax": null, "safety": null, "consumer": null}
+    },
+    {
+      "id": "uk",
+      "name": {"en": "United Kingdom", "jp": "英国"},
+      "confirmed": {"tax": null, "safety": null, "consumer": null}
+    },
+    {
+      "id": "eu",
+      "name": {"en": "European Union countries", "jp": "EU加盟国"},
+      "confirmed": {"tax": null, "safety": null, "consumer": null}
+    },
+    {
+      "id": "europe_other",
+      "name": {"en": "Other European countries, outside the EU", "jp": "EU以外の欧州諸国"},
+      "confirmed": {"tax": null, "safety": null, "consumer": null}
+    }
+  ],
+  "countries": {
+    "US": {"name": {"en": "United States", "jp": "米国"}, "region": "us", "delivery": null, "ordering": null, "sales": null, "tax_note": null},
+    "CA": {"name": {"en": "Canada", "jp": "カナダ"}, "region": "ca", "delivery": null, "ordering": null, "sales": null, "tax_note": null},
+    "GB": {"name": {"en": "United Kingdom", "jp": "英国"}, "region": "uk", "delivery": null, "ordering": null, "sales": null, "tax_note": null}
+  }
+}
