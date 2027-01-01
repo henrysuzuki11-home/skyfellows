@@ -103,14 +103,33 @@ def load_products(data, images):
         check_sale(p, w)
     return [p for p in items if p['publish']]
 
-REGIONS = {'us': ('United States', '米国'), 'ca_uk_eu': ('Canada, UK and EU', 'カナダ・英国・EU')}
+READY = {  # products.json "sales_ready": site-wide checks before anything can go on sale
+    'payments': '決済と入金の機能が使えること', 'seller_info': '販売者情報・特定商取引法に基づく表示',
+    'returns': '返品・キャンセル・問い合わせの対応', 'hosting': '公開先の利用規約', 'owner_approval': '販売を始めるという本人の決定',
+}
+
+def check_ready(data):
+    """Only once a product is set to on_sale: every site-wide check needs a date, and the seller page must exist."""
+    r = data['sales_ready']
+    if set(r) != set(READY) | {'seller_info_url'}:
+        errors.append(f'sales_ready: 使える項目は {" / ".join(READY)} / seller_info_url だけです')
+        return
+    done = {k: date(r[k], f'sales_ready.{k}') for k in READY}
+    for site in ('stripe', 'ebay'):
+        urls = [p['sales_url'][site] for p in data['products'] if p['sales_url'][site]]
+        for u in sorted({u for u in urls if urls.count(u) > 1}):
+            errors.append(f'同じ販売先のURLが2つ以上の商品に入っています（{u}）')
+    if any(p['status'] == 'on_sale' for p in data['products']):
+        missing = [f'{k}（{v}）' for k, v in READY.items() if not done[k]] + ([] if r['seller_info_url'] else ['seller_info_url（販売者情報のページ）'])
+        if missing:
+            errors.append(f'sales_ready: 「販売中」の商品を出す前に、次の確認が必要です: {", ".join(missing)}')
 
 def check_sale(p, w):
     url = p['sales_url']
     ind = p.get('indicative_price_usd')
     if ind is not None:
-        if not isinstance(ind, dict) or set(ind) != set(REGIONS) or not all(re.fullmatch(r'[1-9]\d*', str(v)) for v in ind.values()):
-            errors.append(f'{w}: indicative_price_usd は {{"us": "13", "ca_uk_eu": "11"}} のように、送り先ごとに1ドル単位で書いてください')
+        if not isinstance(ind, str) or not re.fullmatch(r'[1-9]\d*\.\d{2}', ind):
+            errors.append(f'{w}: indicative_price_usd は "12.00" のように、セントまで文字で書いてください')
         if not p['slug'] or p['status'] not in ('introducing', 'preparing'):
             errors.append(f'{w}: 参考価格は、商品ページがあり、まだ販売していない商品だけに付けられます（販売中・売り切れでは null にします）')
     if url['stripe'] and not re.match(r'https://buy\.stripe\.com/(?!test_)\w+', url['stripe']):
@@ -134,6 +153,10 @@ def check_sale(p, w):
         errors.append(f'{w}: shipping_usd には、ships_to のすべての国の送料を {{"United States": "0.00"}} の形で書いてください')
     if p['currency'] and p['currency'] != 'USD':
         errors.append(f'{w}: 送料と合計を計算するため、currency は USD にしてください')
+    if url['stripe']:
+        cap = p.get('stripe_payment_limit')
+        if type(cap) is not int or type(p['stock']) is not int or not 1 <= cap <= p['stock']:
+            errors.append(f'{w}: Stripeの決済リンクに設定した支払い回数の上限を、stripe_payment_limit に数字で入れてください（1以上、stock以下）')
     if url['stripe'] and url['ebay']:
         if (p['stock'] or 0) < 2:
             errors.append(f'{w}: 在庫1点の商品をStripeとeBayの両方に出すことはできません（二重販売になります）')
@@ -429,20 +452,19 @@ def buy_box(p):
             btn += link(url['stripe'], two('Buy now', '購入する'), 'btn')
         if url['ebay']:
             btn += link(url['ebay'], two('View on eBay', 'eBayで見る'), 'btn line')
-        rows = ''.join(f'<div><dt>{esc(c)}</dt><dd>{two(f"Shipping ${v} · Total ${Decimal(p['price']) + Decimal(v):.2f}", f"送料 {v}ドル・合計 {Decimal(p['price']) + Decimal(v):.2f}ドル")}</dd></div>' for c, v in p['shipping_usd'].items())
+        rows = ''.join(f'<div><dt>{esc(c)}</dt><dd>{two(f"Shipping ${v} · Item and shipping ${Decimal(p['price']) + Decimal(v):.2f}", f"送料 {v}ドル・商品と送料の合計 {Decimal(p['price']) + Decimal(v):.2f}ドル")}</dd></div>' for c, v in p['shipping_usd'].items())
         return f'''<div class="ask"><p class="price">{esc(price(p))}</p>
 <p>{two(f"Condition: {esc(p['condition']['en'])}", f"状態：{esc(p['condition']['jp'])}")}</p>
 <dl class="facts">{rows}</dl><p>{T(p["tax_note"])}</p>
-<p>{link(p["terms_url"], two("Shipping and returns", "配送・返品について"))}</p>
+<p>{link(p["terms_url"], two("Shipping and returns", "配送・返品について"))} · {link(p["seller_info_url"], two("Seller information", "販売者情報"))}</p>
 <div class="cta">{btn}</div></div>'''
     s = STATUS[p['status']]
     guide = ''
     if p.get('indicative_price_usd'):
-        rows = ''.join(f'<div><dt>{two(*REGIONS[k])}</dt><dd>{two("$" + esc(p["indicative_price_usd"][k]), esc(p["indicative_price_usd"][k]) + "米ドル")}</dd></div>' for k in REGIONS)
-        guide = f'''<p><strong>{two("Indicative price by destination", "送り先別の参考価格")}</strong></p>
-<dl class="facts">{rows}</dl>
-<p>{two("Shipping and availability to be confirmed.", "送料と在庫は確認中です。")}</p>
-<p class="tiny">{two("An estimate in US dollars for one item, not an offer to sell. Shipping, taxes and duties are not included.", "1個あたりの目安で、販売のご案内ではありません。送料、税金、関税は含みません。")}</p>
+        n = esc(p['indicative_price_usd'])
+        guide = f'''<p class="price">{two(f"Indicative price: ${n} USD", f"参考価格：{n.removesuffix('.00')}米ドル")}</p>
+<p>{two("Shipping, taxes and availability to be confirmed.", "送料、税金、在庫状況は確認中です。")}</p>
+<p class="tiny">{two("An estimate for one item, not an offer to sell. Shipping is not included and would be paid by the buyer. Taxes and import duties are not included either.", "1個あたりの目安で、販売のご案内ではありません。送料は含まず、購入される方のご負担となる予定です。税金と関税も含みません。")}</p>
 '''
     return f'''<div class="ask">{guide}<p><strong>{two(s[2], s[3])}</strong></p>
 <p>{two("Have a question about it? The item name will be filled in for you.", "気になることがあれば、お問い合わせください。商品名は自動で入力されます。")}</p>{contact("collector", "Ask about this item", "この商品について問い合わせる", "../", p["slug"])}</div>'''
@@ -651,6 +673,9 @@ def main():
     except json.JSONDecodeError as e:
         sys.exit(f'中止: JSONの書き方に誤りがあります（{e}）')
     items = load_products(data, images)
+    check_ready(data)
+    for p in items:
+        p['seller_info_url'] = data['sales_ready'].get('seller_info_url')
     personal = load_personal(own, images, items)
     stories = load_stories(a.data / 'journal', images, {p['id'] for p in data['products']})
     if not errors:
