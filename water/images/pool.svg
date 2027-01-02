@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380">
+<defs><clipPath id="p"><path d="M270,40 L730,185 L500,258 L40,112Z"/></clipPath></defs>
+<path d="M270,28 L767,185 L500,269 L3,112Z" fill="#9CBFA9"/>
+<path d="M3,112 L500,269 L500,378 L3,222Z" fill="#3E8C78"/>
+<path d="M767,185 L500,269 L500,378 L767,294Z" fill="#0B6B5B"/>
+<path d="M270,40 L730,185 L500,258 L40,112Z" fill="#fff"/>
+<g clip-path="url(#p)"><path d="M270,40 L730,185 L730,237 L270,92Z" fill="#E7F2F1"/><path d="M270,40 L40,112 L40,164 L270,92Z" fill="#CFE3E5"/><path d="M270,92 L730,237 L500,310 L40,164Z" fill="#2C8FA6"/><path d="M260,107 L683,240" fill="none" stroke="#8FD3DC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 9"/><path d="M231,116 L654,249" fill="none" stroke="#8FD3DC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 9"/><path d="M202,125 L625,258" fill="none" stroke="#8FD3DC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 9"/><path d="M173,134 L597,267" fill="none" stroke="#8FD3DC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 9"/><path d="M145,143 L568,277" fill="none" stroke="#8FD3DC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 9"/><path d="M116,152 L539,286" fill="none" stroke="#8FD3DC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 9"/><path d="M87,161 L510,295" fill="none" stroke="#8FD3DC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 9"/></g>
+</svg>
