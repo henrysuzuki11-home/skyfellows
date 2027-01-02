@@ -6,7 +6,6 @@ summary_jp: 主人公から道具、表情豊かな猫まで。
 published: 2026-12-31
 updated:
 publish: yes
-ads: yes
 photo: dragon-ball-senzu-jar-12-cut.webp
 color: red
 anchor: character-charms

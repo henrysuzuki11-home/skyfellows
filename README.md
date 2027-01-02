@@ -54,8 +54,7 @@ Other pages: `contact.html`, `insights.html`, `classic-cars/index.html`, and the
 ## Integrations Built In
 
 - **Google Analytics 4** — Measurement ID `G-QJZBGP9JZZ`
-- **HilltopAds** — script from `conventionalresponse.com` on `insights.html`, plus the noindex pages `insights-index.html` and `ad-test.html`. If it is removed, also update the notices in `insights.html` and `privacy.html`
-- **Third-party ad script** (`fond-appointment.com`) — `insights.html`, `classic-cars/index.html`, `collectibles/journal/*.html` with `ads: yes`, and `collectibles/market-report.html`. Not on the home, contact, item, index or retailers pages. Master copy: `_collectibles/ad-script.txt`; `insights.html` and `classic-cars/index.html` have their own copies. If it changes, also update `privacy.html`
+- **HilltopAds** — script from `conventionalresponse.com` on `insights.html` and the 14 water pages (from `_water/video-ad.js.txt`, live domain only), plus the noindex pages `insights-index.html` and `ad-test.html`. If it is removed, also update the notices in `insights.html`, the water page footer (`_water/build.py`) and `privacy.html`
 - **Google Forms** — separate EN/JP forms, offered by `contact.html` when sending is off or fails
 - **LinkedIn** — public profile links on each member card
 

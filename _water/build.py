@@ -16,6 +16,8 @@ def jh(t):  # Japanese headings: "|" marks where a line may break
     return ''.join(f'<span class="nb">{p}</span>' for p in t.split('|')) if '|' in t else t
 def ext(u, t): return f'<a href="{u}" target="_blank" rel="noopener noreferrer">{t}</a>'
 
+VIDEO_AD = (Path(__file__).with_name('video-ad.js.txt')).read_text('utf-8').strip()   # same zone as insights.html
+
 # ---------------------------------------------------------------- charts (HTML lists)
 def fig(l, title, unit, body, cap): return f'<figure class="ch"><figcaption>{title}</figcaption><p class="unit">{unit}</p>{body}<p class="cap">{cap}</p></figure>'
 def bars(rows, me=None):
@@ -110,11 +112,17 @@ if(location.hostname==='skyfellow-initiative.com'){{
 </main>
 {ask(l)}
 {src}
-<footer><div class="container ft"><div><strong>Skyfellow Initiative</strong></div><div class="ft-links">{a("")}<a href="../../privacy.html">{L(l, "Privacy", "個人情報の取り扱い")}</a></div><div>&copy; Skyfellow Initiative</div></div></footer>
+<footer><div class="container ft"><div><strong>Skyfellow Initiative</strong></div><div class="ft-links">{a("")}<a href="../../privacy.html">{L(l, "Privacy", "個人情報の取り扱い")}</a></div><div>&copy; Skyfellow Initiative</div><p class="ft-ad">{L(l, "A third-party video ad may appear over this page. The ads are not connected with the companies or brands described here.", "このページでは、外部の動画広告が画面に重なって表示される場合があります。広告は、ページで紹介している企業やブランドとは関係ありません。")}</p></div></footer>
 <script>
 try{{localStorage.setItem('skyfellow-lang','{L(l, "en", "jp")}');}}catch(e){{}} // keeps the same language on the rest of the site
 document.querySelector('.ham').addEventListener('click',function(){{this.setAttribute('aria-expanded',document.getElementById('mob-nav').classList.toggle('open'));}});
 (function(){{var c=document.querySelector('.sub [aria-current]');if(c)c.parentNode.scrollLeft=c.offsetLeft-60;}})(); // on a phone, bring the current page's tab into view
+</script>
+<!-- HilltopAds video slider, loaded only on the live domain -->
+<script>
+if(location.hostname==='skyfellow-initiative.com'){{
+{VIDEO_AD}
+}}
 </script>
 </body>
 </html>

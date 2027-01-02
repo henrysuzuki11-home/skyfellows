@@ -6,7 +6,6 @@ summary_jp: 自分の傘を見つけるための、小さなフィギュア。
 published: 2026-12-31
 updated:
 publish: yes
-ads: yes
 photo: attention-cat-ginger-07-cut.webp
 color: yellow
 anchor: mejirushi
