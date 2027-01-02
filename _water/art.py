@@ -53,4 +53,23 @@ inner += [S('M' + ' L'.join([pt(2, i*B/8, 1), pt(A-2, i*B/8, 1)]), PALE, 2, 'str
 s.append('<g clip-path="url(#p)">' + ''.join(inner) + '</g>')
 save('pool.svg', 760, 380, s)
 
-print('7 drawings written')
+# ---- the Amazon water cycle, west on the left: Andes, forest, river, Atlantic. Numbers match the list in the article.
+def cloud(x, y, k=1, c='#fff'): return ''.join(f'<ellipse cx="{x+a*k:.0f}" cy="{y+b*k:.0f}" rx="{p*k:.0f}" ry="{q*k:.0f}" fill="{c}"/>' for a, b, p, q in ((-46, 10, 40, 24), (0, -6, 50, 36), (48, 8, 42, 26), (0, 18, 84, 18)))
+def badge(x, y, n): return f'<circle cx="{x}" cy="{y}" r="25" fill="{DEEP}" stroke="#fff" stroke-width="4"/><text x="{x}" y="{y+10}" text-anchor="middle" font-family="system-ui,sans-serif" font-size="29" font-weight="700" fill="#fff">{n}</text>'
+def arrow(d, tip, c=AQ): x, y, a = tip; return S(d, c, 7) + f'<path d="M0,0 L-24,-14 L-24,14Z" fill="{c}" transform="translate({x},{y}) rotate({a})"/>'
+def broad(x, y, k, c): return R(x-3*k, y-44*k, 6*k, 48*k, '#8A8468') + ''.join(f'<ellipse cx="{x+a*k:.0f}" cy="{y+b*k:.0f}" rx="{p*k:.0f}" ry="{q*k:.0f}" fill="{c}"/>' for a, b, p, q in ((-15, -48, 19, 15), (15, -50, 20, 16), (0, -63, 22, 17)))
+s = [R(0, 0, 1200, 520, SKY), P('M0,330 V150 L60,96 L104,150 L168,64 L236,186 L276,160 L372,330Z', '#6E8A86'), P('M168,64 l-24,33 l16,-5 l10,13 l12,-13 l13,4Z M60,96 l-20,18 l14,0 l8,10 l10,-9 l9,2Z', '#fff'),
+     P('M0,318 Q200,286 420,322 T960,346 L1010,372 V520 H0Z', CLAY), P('M0,318 Q200,286 420,322 T960,346 L1010,372 L1000,392 Q700,352 420,346 T0,344Z', SPR),
+     P('M0,420 Q300,400 620,424 T1010,430 V470 Q700,466 420,462 T0,458Z', WATER), S('M60,438 h90 M240,434 h120 M470,442 h110 M700,448 h130', PALE, 3, 'opacity=".8"'),
+     P('M960,352 Q1040,376 1200,368 V520 H960Z', WATER), P('M960,430 H1200 V520 H960Z', AQ), S('M1040,392 h60 M1120,408 h54 M1010,412 h46', PALE, 3)]
+land = lambda x: 300+(x-250)*.066                     # the slope the trees and the river stand on
+s += [broad(x, land(x)+2, .95+(i*7 % 5)*.09, (AQ, SPR)[i % 2]) for i, x in enumerate(range(318, 950, 27))]
+s += [broad(x, land(x)+12, .8+(i*5 % 4)*.1, (LEAF, SPR, '#2F7A5F')[i % 3]) for i, x in enumerate(range(332, 940, 31))]
+s += [P('M262,312 C400,322 520,336 640,344 S880,350 985,368 L1000,388 C880,374 760,370 640,362 S400,336 262,318Z', WATER), S('M420,331 q60,8 120,14 M640,353 h110 M800,360 l90,8', PALE, 3, 'opacity=".8"')]
+s += [cloud(770, 112), cloud(420, 104, 1.1), *[S(f'M{x},{156+(x*7 % 20)} l-7,26 m-5,18 l-6,22', WATER, 4) for x in range(712, 840, 21)], *[S(f'M{x},{154+(x*7 % 20)} l-7,26 m-5,18 l-6,22', WATER, 4) for x in range(352, 490, 23)]]
+s += [arrow('M1170,120 H930', (910, 120, 180)), arrow('M650,110 H548', (528, 110, 180)), *[S(f'M{x},244 q-12,-16 0,-32 t0,-32', '#fff', 6) + P(f'M{x-11},182 h22 l-11,-18Z', '#fff') for x in (560, 604, 648)], arrow('M322,110 C262,116 252,170 262,226', (264, 244, 86)), arrow('M850,402 H925', (945, 402, 0), DEEP), arrow('M800,446 H925', (945, 446, 0), PALE)]
+save('amazon-water-plain.svg', 1200, 520, s)
+s += [badge(1040, 74, 1), badge(770, 62, 2), badge(604, 284, 3), badge(312, 62, 4), badge(1010, 322, 5)]
+save('amazon-water.svg', 1200, 520, s)
+
+print('9 drawings written')

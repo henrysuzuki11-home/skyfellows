@@ -33,7 +33,7 @@ TOPICS = [('distribution', 'business', 'Beverage and distribution partnerships',
           ('hospitality', 'business', 'Hotels, restaurants and sport', 'ホテル・レストラン・スポーツ'),
           ('company', 'business', 'Company and business information', '企業情報・事業に関するお問い合わせ'),
           ('media', 'other', 'Media and interviews', 'メディア・取材')]
-SUB = [('index.html', 'Overview', '概要'), ('answ.html', 'ANSW', 'ANSWの事業'), ('market.html', 'Markets', '水の市場'), ('resources.html', 'Water resources', '水資源'), ('funding.html', 'Water finance', '水と資金'), ('futures.html', 'Water futures', '水の先物')]
+SUB = [('index.html', 'Overview', '概要'), ('answ.html', 'ANSW', 'ANSWの事業'), ('market.html', 'Markets', '水の市場'), ('resources.html', 'Water resources', '水資源'), ('amazon.html', 'The Amazon', 'アマゾンと水'), ('funding.html', 'Water finance', '水と資金'), ('futures.html', 'Water futures', '水の先物')]
 
 def relation(l):
     return L(l, '<p>This page is published by Skyfellow Initiative and is not an official ANSW website. Our co-founder Hidemichi Suzuki is also a director of Amazon Natural Spring Waters Limited.</p>',
@@ -47,7 +47,7 @@ def ask(l):
 <p class="sm">{L(l, "These pages are for information only. They are not an offer or invitation to buy or sell shares or any other financial product, and they are not investment advice.", "このページは情報提供を目的としています。株式その他の金融商品の募集や売買の勧誘、投資の助言を行うものではありません。")}</p></div></section>'''
 
 def page(l, name, title, desc, main, sources, og):
-    day = (CHECKED2 if name in ('funding.html', 'answ.html') else CHECKED)[l]
+    day = (CHECKED2 if name in ('funding.html', 'answ.html', 'amazon.html') else CHECKED)[l]
     o = L(l, 'ja', 'en'); ogl = L(l, 'en_US', 'ja_JP')
     url = lambda k: f'{SITE}water/{k}/' + ('' if name == 'index.html' else name)
     sub = ''.join(f'<a href="{f}"{' aria-current="page"' if f == name else ""}>{L(l, e, j)}</a>' for f, e, j in SUB)
