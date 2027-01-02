@@ -36,10 +36,8 @@ TOPICS = [('distribution', 'business', 'Beverage and distribution partnerships',
 SUB = [('index.html', 'Overview', '概要'), ('answ.html', 'ANSW', 'ANSWの事業'), ('market.html', 'Markets', '水の市場'), ('resources.html', 'Water resources', '水資源'), ('funding.html', 'Water finance', '水と資金'), ('futures.html', 'Water futures', '水の先物')]
 
 def relation(l):
-    return L(l, '''<p>This page is presented by Skyfellow Initiative to share information about Amazon Natural Spring Waters and the wider world of water.</p>
-<p>It is not an official ANSW website. Hidemichi Suzuki, co-founder of Skyfellow Initiative, is also a director of Amazon Natural Spring Waters Limited, so please read these pages with that connection in mind.</p>''',
-'''<p>このページは、Skyfellow InitiativeがAmazon Natural Spring Watersの事業および水に関する情報を紹介するものです。</p>
-<p>ANSWの公式サイトではありません。Skyfellow Initiativeの共同創設者である鈴木英道は、Amazon Natural Spring Waters Limitedの取締役を兼ねています。この関係をふまえてお読みください。</p>''')
+    return L(l, '<p>This page is published by Skyfellow Initiative and is not an official ANSW website. Our co-founder Hidemichi Suzuki is also a director of Amazon Natural Spring Waters Limited.</p>',
+'<p>本ページはSkyfellow Initiativeが運営しており、ANSWの公式サイトではありません。共同創設者の鈴木英道は、Amazon Natural Spring Waters Limitedの取締役を兼ねています。</p>')
 
 def ask(l):
     li = ''.join(f'<li><a href="../../contact.html?type={t}&amp;topic=water-{k}"><span>{L(l, e, j)}</span><span aria-hidden="true">→</span></a></li>' for k, t, e, j in TOPICS)
