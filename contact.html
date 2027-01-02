@@ -94,8 +94,8 @@ nav{display:flex;align-items:center;gap:2px}
 .ham span{display:block;width:22px;height:2px;background:var(--slate);border-radius:2px}
 .mob-nav{display:none;flex-direction:column;background:rgba(255,255,255,.97);border-top:1px solid rgba(203,213,225,.5);padding:16px 28px 20px;gap:4px}
 .mob-nav.open{display:flex}
-.mob-nav a{font-size:.88rem;font-weight:500;color:var(--slate);padding:10px 0;border-bottom:1px solid rgba(203,213,225,.3)}
-.mob-lang{display:flex;gap:8px;padding-top:14px}
+.mob-nav a{font-size:.95rem;font-weight:500;color:var(--slate);padding:11px 0;border-bottom:1px solid rgba(203,213,225,.3)}
+.lang-m{display:none;margin:0 0 0 auto}
 
 footer{background:var(--navy);padding:26px 0 22px;border-top:1px solid rgba(255,255,255,.07)}
 .ft{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
@@ -117,7 +117,7 @@ footer{background:var(--navy);padding:26px 0 22px;border-top:1px solid rgba(255,
 section[id],#about{scroll-margin-top:64px}
 @media(max-width:1140px){
   nav{display:none}
-  .ham{display:flex}
+  .ham,.lang-m{display:flex}
 }
 
 .nav-a[aria-current]{color:var(--navy);font-weight:700}
@@ -159,7 +159,8 @@ legend{font-size:1.12rem;margin-bottom:12px}
 .priv{font-size:.92rem;max-width:46em}.priv a{color:var(--sky-deep);text-decoration:underline}
 .out{margin-top:22px}
 @media(max-width:640px){.types,.pairs{grid-template-columns:1fr}.off{padding:20px}.acts .btn{width:100%;justify-content:center;text-align:center}}
-@media(max-width:600px){.container{padding:0 18px}.brand-logo span{display:none}.ft{flex-direction:column;text-align:center}.ft-links{justify-content:center}}
+@media(max-width:600px){.container{padding:0 18px}.hd{gap:8px}.brand-logo{gap:8px}.brand-logo span{font-size:.84rem;letter-spacing:.01em}.lbtn{padding:0 13px;min-height:40px}.ft{flex-direction:column;text-align:center}.ft-links{justify-content:center}}
+@media(max-width:350px){.brand-logo span{display:none}}
 </style>
 </head>
 
@@ -186,6 +187,10 @@ legend{font-size:1.12rem;margin-bottom:12px}
           <button type="button" class="lbtn" data-l="jp" aria-pressed="false">JP</button>
         </div>
       </nav>
+      <div class="lang-tgl lang-m">
+        <button type="button" class="lbtn act" data-l="en" aria-pressed="true">EN</button>
+        <button type="button" class="lbtn" data-l="jp" aria-pressed="false">JP</button>
+      </div>
       <button class="ham" id="ham" onclick="toggleMob()" aria-label="Menu" aria-expanded="false" aria-controls="mob-nav">
         <span></span><span></span><span></span>
       </button>
@@ -199,10 +204,6 @@ legend{font-size:1.12rem;margin-bottom:12px}
     <a href="insights.html"><span class="en">Insights</span><span class="jp">インサイト</span></a>
     <a href="index.html#about"><span class="en">About</span><span class="jp">私たちについて</span></a>
     <a href="contact.html"><span class="en">Contact</span><span class="jp">お問い合わせ</span></a>
-    <div class="mob-lang">
-      <button type="button" class="lbtn act" data-l="en" aria-pressed="true">EN</button>
-      <button type="button" class="lbtn" data-l="jp" aria-pressed="false">JP</button>
-    </div>
   </div>
 </header>
 
@@ -253,7 +254,7 @@ legend{font-size:1.12rem;margin-bottom:12px}
 <footer>
   <div class="container">
     <div class="ft">
-      <div class="ft-logo"><span style="color:var(--sky)">Sky</span>fellow Initiative</div>
+      <div class="ft-logo">Skyfellow Initiative</div>
       <div class="ft-links">
         <a href="index.html#business"><span class="en">Business Development</span><span class="jp">事業開発</span></a>
         <a href="water/en/index.html" class="en">Water</a><a href="water/ja/index.html" class="jp">水・天然資源</a>
@@ -264,7 +265,7 @@ legend{font-size:1.12rem;margin-bottom:12px}
         <a href="contact.html"><span class="en">Contact</span><span class="jp">お問い合わせ</span></a>
         <a href="privacy.html"><span class="en">Privacy</span><span class="jp">個人情報の取り扱い</span></a>
       </div>
-      <div class="ft-copy">&copy; 2025 Skyfellow Initiative. Independent business development initiative.</div>
+      <div class="ft-copy">&copy; Skyfellow Initiative</div>
     </div>
   </div>
 </footer>

@@ -12,11 +12,16 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Skyfellow Initiative | Business development between Japan and the world</title>
-<meta name="description" content="Skyfellow Initiative helps businesses explore new markets, identify potential partners and prepare early discussions between Japan and the world. Also home to pages on water and natural resources, a Japanese collectibles preview and an upcoming classic cars theme." />
+<meta name="description" content="Skyfellow Initiative connects Japan and the world through new business: market and company research, partner search and preparation for first discussions. Also introducing Amazon Natural Spring Waters, a spring water brand from Brazil." />
 <meta property="og:title" content="Skyfellow Initiative | Business development between Japan and the world" />
-<meta property="og:description" content="Skyfellow Initiative helps businesses explore new markets, identify potential partners and prepare early discussions between Japan and the world. Also home to pages on water and natural resources, a Japanese collectibles preview and an upcoming classic cars theme." />
+<meta property="og:description" content="Skyfellow Initiative connects Japan and the world through new business: market and company research, partner search and preparation for first discussions. Also introducing Amazon Natural Spring Waters, a spring water brand from Brazil." />
 <meta property="og:type" content="website" />
-<meta property="og:image" content="https://skyfellow-initiative.com/skyfellow-ogp.jpeg" />
+<meta property="og:site_name" content="Skyfellow Initiative" />
+<meta property="og:image" content="https://skyfellow-initiative.com/og-home.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Skyfellow Initiative: connecting Japan and the world through new business" />
+<meta name="twitter:card" content="summary_large_image" />
   <meta property="og:url" content="https://skyfellow-initiative.com/" />
   <link rel="canonical" href="https://skyfellow-initiative.com/" />
 <style>
@@ -94,8 +99,8 @@ nav{display:flex;align-items:center;gap:2px}
 .ham span{display:block;width:22px;height:2px;background:var(--slate);border-radius:2px}
 .mob-nav{display:none;flex-direction:column;background:rgba(255,255,255,.97);border-top:1px solid rgba(203,213,225,.5);padding:16px 28px 20px;gap:4px}
 .mob-nav.open{display:flex}
-.mob-nav a{font-size:.88rem;font-weight:500;color:var(--slate);padding:10px 0;border-bottom:1px solid rgba(203,213,225,.3)}
-.mob-lang{display:flex;gap:8px;padding-top:14px}
+.mob-nav a{font-size:.95rem;font-weight:500;color:var(--slate);padding:11px 0;border-bottom:1px solid rgba(203,213,225,.3)}
+.lang-m{display:none;margin:0 0 0 auto}
 
 /* ─── Hero ────────────────────────────────────────────────── */
 #hero{position:relative;padding:0;background:var(--navy-deep) url('skyfellow-hero-bg.jpeg') 62% 50%/cover no-repeat}
@@ -125,7 +130,6 @@ h3{font-size:1.14rem;font-weight:700;color:var(--navy);line-height:1.4;margin-bo
 /* ─── Fields ──────────────────────────────────────────────── */
 .fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 40px;margin-top:40px}
 .fields p{font-size:.97rem}
-.fields .f-note{background:var(--pale-sky);border-radius:var(--r-md);padding:20px 22px;font-size:.88rem;line-height:1.7}
 
 /* ─── Steps ───────────────────────────────────────────────── */
 .steps{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px;margin-top:40px}
@@ -137,15 +141,19 @@ h3{font-size:1.14rem;font-weight:700;color:var(--navy);line-height:1.4;margin-bo
 .vals p{font-size:.95rem}
 
 /* ─── Profiles ────────────────────────────────────────────── */
-.prof-g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,64px);margin-top:44px}
-.p-photo{width:min(240px,64vw);aspect-ratio:1;border-radius:var(--r-lg);overflow:hidden;background:var(--soft-blue);margin-bottom:22px}
+.prof-g{display:grid;align-items:start;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,64px);margin-top:44px}
+.p-top{display:grid;grid-template-columns:170px minmax(0,1fr);gap:24px;align-items:start;margin-bottom:18px}
+.p-photo{aspect-ratio:1;border-radius:var(--r-lg);overflow:hidden;background:var(--soft-blue)}
 .p-photo img{width:100%;height:100%;object-fit:cover}
 /* same head size in both photos; crop only, no retouching */
 .p-suzuki img{transform:scale(1.55);transform-origin:54% 16%}
 .p-miwa img{object-position:47% 50%}
 .p-name{font-size:1.4rem;margin-bottom:0}
 .p-name2{color:var(--mist);margin-bottom:12px}
-.p-role{font-size:.93rem;line-height:1.7;color:var(--navy);margin-bottom:18px;padding-bottom:18px;border-bottom:1px solid var(--soft-blue)}
+.p-role{font-size:.93rem;line-height:1.7;color:var(--navy)}
+.p-more{border-top:1px solid var(--silver-blue);border-bottom:1px solid var(--silver-blue);margin-top:18px}
+.p-more summary{cursor:pointer;font-weight:600;color:var(--sky-deep);padding:13px 0}
+.p-more[open] summary{margin-bottom:8px}.p-more[open]{padding-bottom:20px}
 .p-bio{margin-bottom:14px}
 .p-links{margin-top:20px;font-size:.9rem}
 .bg-lbl{font-weight:700;color:var(--navy)}
@@ -171,7 +179,7 @@ h3{font-size:1.14rem;font-weight:700;color:var(--navy);line-height:1.4;margin-bo
 .contact-ctas{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
 
 /* ─── Disclaimer / Footer ─────────────────────────────────── */
-.disc p{font-size:.74rem;color:rgba(203,213,225,.8);line-height:1.7;max-width:900px;margin:0 auto;text-align:center}
+.disc p{font-size:.84rem;color:#C3D0DC;line-height:1.75;max-width:900px;margin:0 auto}
 footer{background:var(--navy);padding:26px 0 22px;border-top:1px solid rgba(255,255,255,.07)}
 .ft{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .ft-logo{font-size:.82rem;font-weight:700;color:rgba(203,213,225,.65);letter-spacing:.06em}
@@ -183,20 +191,27 @@ footer{background:var(--navy);padding:26px 0 22px;border-top:1px solid rgba(255,
 .brand-logo span{font-size:.93rem;font-weight:700;letter-spacing:.07em;color:var(--navy);white-space:nowrap}
 .brand-logo:hover{text-decoration:none}
 
-/* ─── Three areas ─────────────────────────────────────────── */
+/* ─── What we do ──────────────────────────────────────────── */
 #areas{background:var(--white);padding:80px 0}
-.area-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:40px}
-.a-card{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--soft-blue);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-sm);transition:box-shadow var(--ease),transform var(--ease)}
-.a-card:hover{box-shadow:var(--shadow-md);transform:translateY(-3px)}
-.a-img{aspect-ratio:16/10;background:var(--soft-blue);position:relative}
-.a-img img{width:100%;height:100%;object-fit:cover}
-.a-cars{background:#17352c;overflow:hidden}.a-cars img{object-position:50% 22%}
-.a-soon{position:absolute;top:14px;left:14px;background:var(--navy);color:var(--white);font-size:.78rem;font-weight:700;padding:5px 12px;border-radius:20px}
-.a-body{display:flex;flex-direction:column;flex:1;padding:24px 22px 26px}
-.a-body h3{font-size:1.2rem;font-weight:700;color:var(--navy);line-height:1.3;margin-bottom:8px}
-.a-body p{font-size:.94rem;line-height:1.75;margin-bottom:22px}
-.a-body .btn{margin-top:auto;align-self:flex-start}
-.area-note{margin-top:26px;font-size:.84rem;color:var(--mist);line-height:1.7;max-width:820px}
+.a-lv{font-size:.88rem;font-weight:700;margin-bottom:8px}
+.a-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);background:var(--navy);color:#DCE9F2;border-radius:var(--r-lg);overflow:hidden}
+.a-mi img{width:100%;height:100%;object-fit:cover}
+.a-mb{padding:clamp(26px,4vw,52px)}.a-mb .a-lv{color:#8FD3F5}
+.a-main h3{font-size:clamp(1.6rem,2.8vw,2.2rem);color:var(--white);margin-bottom:12px}
+.a-mb p:not(.a-lv){font-size:1.04rem;line-height:1.85}
+.a-bt{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.a-water{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,4vw,52px);align-items:center;background:#E7F2F1;border-radius:var(--r-lg);margin-top:24px;padding:clamp(24px,4vw,48px)}
+.a-wb .a-lv{color:#0B6B5B}.a-wb h3{font-size:clamp(1.3rem,2.2vw,1.7rem);margin-bottom:12px}
+.a-wi{display:flex;justify-content:center;align-items:flex-end;gap:clamp(14px,2vw,26px)}.a-wi img{width:auto;height:330px}.a-wi img:first-child{height:211px}.a-wi img:nth-child(2){height:261px}
+.a-rd{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 18px;margin-top:20px;font-size:.95rem}.a-rd b{color:var(--navy)}
+.a-rd a{color:var(--sky-deep);text-decoration:underline;text-underline-offset:3px;padding:6px 0}
+.a-nt{font-size:.86rem;line-height:1.7;color:#4A5B6C;max-width:60em}.a-wb .a-nt{margin-top:14px}
+.a-oh{font-size:1.2rem;margin:44px 0 16px}
+.a-og{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-bottom:16px}
+.a-o{display:grid;grid-template-columns:148px minmax(0,1fr);border:1px solid var(--soft-blue);border-radius:var(--r-md);overflow:hidden;transition:border-color var(--ease)}.a-o:hover{border-color:var(--sky-deep)}
+.a-oi{background:var(--soft-blue)}.a-oi img{width:100%;height:100%;object-fit:cover}.a-cars{background:#17352c}
+.a-ob{padding:18px 20px;font-size:.93rem;line-height:1.7}.a-ob>*{display:block}.a-ob strong{font-size:1.08rem;color:var(--navy);margin-bottom:4px}
+.a-go{color:var(--sky-deep);font-weight:600;margin-top:8px}
 .biz-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 .biz-links a{font-size:.9rem;font-weight:600;color:var(--navy);background:var(--white);border:1px solid var(--silver-blue);border-radius:24px;padding:9px 18px;transition:background var(--ease)}
 .biz-links a:hover{border-color:var(--sky-deep)}
@@ -210,8 +225,7 @@ section[id],[id^="a-"],#business,#greeting,#nameorigin,#context,#why,#background
 
 @media(max-width:1140px){
   nav{display:none}
-  .ham{display:flex}
-  .area-g{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ham,.lang-m{display:flex}
 }
 @media(max-width:960px){
   section{padding:64px 0}
@@ -220,17 +234,22 @@ section[id],[id^="a-"],#business,#greeting,#nameorigin,#context,#why,#background
   .steps{grid-template-columns:1fr;gap:22px}
   .steps li{display:grid;grid-template-columns:38px 1fr;gap:0 18px}
   .steps .s-num{grid-row:span 2}
-  .area-g{grid-template-columns:1fr;max-width:560px}
+  .a-main,.a-og{grid-template-columns:1fr}.a-mi img{aspect-ratio:2.2}
 }
 @media(max-width:700px){
   .container{padding:0 20px}
   .fields,.prof-g,.vals{grid-template-columns:1fr}
-  .prof-g{gap:52px}
+  .prof-g{gap:40px}
+  section{padding:52px 0}#areas{padding:48px 0}
+  .p-top{grid-template-columns:104px minmax(0,1fr);gap:16px}.p-photo{border-radius:var(--r-md)}.p-role{font-size:.88rem;line-height:1.6}
+  .a-water{grid-template-columns:1fr}.a-wi{order:-1}.a-wi img{height:220px}.a-wi img:first-child{height:141px}.a-wi img:nth-child(2){height:174px}
+  .a-o{grid-template-columns:104px minmax(0,1fr)}.a-ob{padding:14px 16px}
   .together{padding:26px 22px}
   .ft{flex-direction:column;text-align:center}
   .ft-links{justify-content:center}
-  .brand-logo span{display:none}
+  .hd{gap:8px}.brand-logo{gap:8px}.brand-logo span{font-size:.84rem;letter-spacing:.01em}.lbtn{padding:0 13px;min-height:40px}
 }
+@media(max-width:350px){.brand-logo span{display:none}}
 </style>
 </head>
 
@@ -257,6 +276,10 @@ section[id],[id^="a-"],#business,#greeting,#nameorigin,#context,#why,#background
           <button class="lbtn"     id="btn-jp" onclick="setLang('jp')">JP</button>
         </div>
       </nav>
+      <div class="lang-tgl lang-m">
+        <button class="lbtn act" id="mbtn-en" onclick="setLang('en')">EN</button>
+        <button class="lbtn"     id="mbtn-jp" onclick="setLang('jp')">JP</button>
+      </div>
       <button class="ham" id="ham" onclick="toggleMob()" aria-label="Menu" aria-expanded="false" aria-controls="mob-nav">
         <span></span><span></span><span></span>
       </button>
@@ -270,10 +293,6 @@ section[id],[id^="a-"],#business,#greeting,#nameorigin,#context,#why,#background
     <a href="insights.html"><span class="en">Insights</span><span class="jp">インサイト</span></a>
     <a href="#about" onclick="closeMob()"><span class="en">About</span><span class="jp">私たちについて</span></a>
     <a href="#contact" onclick="closeMob()"><span class="en">Contact</span><span class="jp">お問い合わせ</span></a>
-    <div class="mob-lang">
-      <button class="lbtn act" id="mbtn-en" onclick="setLang('en')">EN</button>
-      <button class="lbtn"     id="mbtn-jp" onclick="setLang('jp')">JP</button>
-    </div>
   </div>
 </header>
 
@@ -281,9 +300,9 @@ section[id],[id^="a-"],#business,#greeting,#nameorigin,#context,#why,#background
 <section id="hero">
   <div class="container">
     <div class="h-ct">
-      <p class="h-tag"><span class="en">Skyfellow Initiative | Business development between Japan and the world</span><span class="jp">Skyfellow Initiative｜日本と海外の事業開発</span></p>
-      <h1 class="h-title"><span class="en">Let’s work out the next step between Japan and the world</span><span class="jp"><span class=nb>日本と海外の、</span><span class=nb>次の一歩を</span><span class=nb>一緒に考える。</span></span></h1>
-      <p class="h-body"><span class="en">Skyfellow Initiative supports companies and business owners exploring new business in Japan and abroad. We organise market information, look for potential partners and help early discussions move forward.</span><span class="jp">Skyfellow Initiativeは、日本と海外で新しい事業を考える企業や事業者を支援しています。市場の情報を整理し、パートナー候補を探し、初期段階の話し合いを進めるお手伝いをします。</span></p>
+      <p class="h-tag"><span class="en">Business development between Japan and the world</span><span class="jp">日本と海外をつなぐ事業開発</span></p>
+      <h1 class="h-title"><span class="en">Connecting Japan and the world through new business</span><span class="jp"><span class="nb">日本と世界を、</span><span class="nb">次の事業で</span><span class="nb">つなぐ。</span></span></h1>
+      <p class="h-body"><span class="en">We research markets and companies, look for potential partners and help prepare first discussions. Skyfellow Initiative works with companies planning something new, from the earliest stage.</span><span class="jp">市場や企業の調査から、パートナー候補の探索、最初の商談の準備まで。新しい事業を考える企業の次の一歩を、Skyfellow Initiativeが一緒に考えます。</span></p>
       <div class="h-ctas">
         <a href="#business" class="btn btn-primary"><span class="en">How we can help</span><span class="jp">支援内容を見る</span></a>
         <a href="contact.html" class="btn btn-ghost en">Contact us</a><a href="contact.html" class="btn btn-ghost jp">問い合わせる</a>
@@ -292,47 +311,47 @@ section[id],[id^="a-"],#business,#greeting,#nameorigin,#context,#why,#background
   </div>
 </section>
 
-<!-- THREE AREAS -->
+<!-- WHAT WE DO: main work, water, other projects -->
 <section id="areas">
   <div class="container">
-    <h2 class="sec-title"><span class="en">What you’ll find here</span><span class="jp">4つのご案内</span></h2>
+    <h2 class="sec-title"><span class="en">What we do</span><span class="jp">Skyfellowの取り組み</span></h2>
     <div class="bar"></div>
-    <p class="sec-intro"><span class="en">Business development is our main work. Alongside it, we share information about water and natural resources, and are developing two smaller projects.</span><span class="jp">中心となるのは事業開発です。あわせて、水・天然資源に関する情報を発信し、2つの小さな企画を準備しています。</span></p>
-    <div class="area-g">
-      <article class="a-card">
-        <div class="a-img"><img src="skyfellow-bridge-concept.jpeg" alt="" width="640" height="400" loading="lazy" /></div>
-        <div class="a-body">
-          <h3><span class="en">Business Development</span><span class="jp">事業開発</span></h3>
-          <p><span class="en">For companies looking beyond their home market: international business development, partner search and preparation for early discussions.</span><span class="jp">海外の企業との新しい事業について、相手探しや話し合いの準備をお手伝いします。</span></p>
-          <a href="#business" class="btn btn-primary"><span class="en">How we can help</span><span class="jp">支援内容を見る</span></a>
-        </div>
-      </article>
-      <article class="a-card">
-        <div class="a-img"><img src="water/images/strata-card.svg" alt="" width="640" height="400" loading="lazy" /></div>
-        <div class="a-body">
-          <h3><span class="en">Water &amp; Natural Resources</span><span class="jp">水・天然資源</span></h3>
-          <p><span class="en">A spring water brand from Brazil, the water markets of Japan and the world, and the questions facing water as a resource.</span><span class="jp">ブラジルの天然水ブランド、日本と世界の水市場、水資源をめぐる課題を紹介しています。</span></p>
-          <a href="water/en/index.html" class="btn btn-primary en">Explore Water</a><a href="water/ja/index.html" class="btn btn-primary jp">水のページを見る</a>
-        </div>
-      </article>
-      <article class="a-card">
-        <div class="a-img"><img src="collectibles/images/og-collectibles.jpg" alt="Miniature sleepy bulldog charm sitting on a wooden shelf" width="640" height="400" loading="lazy" /></div>
-        <div class="a-body">
-          <h3><span class="en">Japanese Collectibles</span><span class="jp">日本のコレクティブル</span></h3>
-          <p><span class="en">Japanese capsule toys and character charms, with photos and short stories. A first look; sales have not started.</span><span class="jp">日本のカプセルトイやキャラクターチャームを、写真と読み物で紹介しています。販売はまだ始めていません。</span></p>
-          <a href="collectibles/index.html" class="btn btn-primary"><span class="en">Explore Collectibles</span><span class="jp">コレクティブルを見る</span></a>
-        </div>
-      </article>
-      <article class="a-card">
-        <div class="a-img a-cars"><img src="classic-cars/dial.svg" alt="" width="640" height="400" loading="lazy" /><span class="a-soon"><span class="en">Coming soon</span><span class="jp">準備中</span></span></div>
-        <div class="a-body">
-          <h3><span class="en">Classic Cars</span><span class="jp">クラシックカー</span></h3>
-          <p><span class="en">The stories, markets and possibilities of classic cars around the world. In preparation.</span><span class="jp">世界のクラシックカーの物語や市場を紹介し、どのような事業ができるかを考える企画です。現在準備中です。</span></p>
-          <a href="classic-cars/index.html" class="btn btn-outline-navy"><span class="en">Read the preview</span><span class="jp">予告を見る</span></a>
-        </div>
-      </article>
+    <article class="a-main">
+      <div class="a-mi"><img src="skyfellow-bridge-concept.jpeg" alt="" width="1376" height="768" /></div>
+      <div class="a-mb">
+        <p class="a-lv"><span class="en">Our main work</span><span class="jp">中心となる事業</span></p>
+        <h3><span class="en">Business Development</span><span class="jp">事業開発</span></h3>
+        <p><span class="en">We help companies in Japan and abroad start new business with partners outside their own organisation: researching the market, finding candidates and preparing the first conversation.</span><span class="jp">日本や海外の企業が、社外のパートナーと新しい事業を始めるための準備を支援します。市場を調べ、候補を探し、最初の話し合いを整えます。</span></p>
+        <div class="a-bt"><a href="#business" class="btn btn-primary"><span class="en">How we can help</span><span class="jp">支援内容を見る</span></a><a href="contact.html?type=business" class="btn btn-ghost"><span class="en">Discuss a business idea</span><span class="jp">事業開発について相談する</span></a></div>
+      </div>
+    </article>
+    <article class="a-water">
+      <div class="a-wb">
+        <p class="a-lv"><span class="en">Water &amp; Natural Resources</span><span class="jp">水・天然資源</span></p>
+        <h3><span class="en">Amazon Natural Spring Waters, a spring water brand from Brazil</span><span class="jp"><span class="nb">ブラジルの天然水ブランド</span><span class="nb">「Amazon Natural</span> <span class="nb">Spring Waters」</span></span></h3>
+        <p><span class="en">About the range, the source and the approach to forest conservation at Amazon Natural Spring Waters (ANSW).</span><span class="jp">Amazon Natural Spring Waters（ANSW）の商品や水源、森林保全への考え方を紹介しています。</span></p>
+        <div class="a-bt"><a href="water/en/answ.html" class="btn btn-primary en">About ANSW</a><a href="water/ja/answ.html" class="btn btn-primary jp">ANSWについて見る</a><a href="water/en/index.html" class="btn btn-outline-navy en">All water pages</a><a href="water/ja/index.html" class="btn btn-outline-navy jp">水のページを見る</a></div>
+        <p class="a-rd"><b><span class="en">Articles</span><span class="jp">読み物</span></b><a class="en" href="water/en/market.html">Water markets</a><a class="jp" href="water/ja/market.html">水の市場</a><a class="en" href="water/en/resources.html">Water resources</a><a class="jp" href="water/ja/resources.html">水資源</a><a class="en" href="water/en/amazon.html">The Amazon and water</a><a class="jp" href="water/ja/amazon.html">アマゾンと水</a><a class="en" href="water/en/funding.html">Funding for water</a><a class="jp" href="water/ja/funding.html">水と資金</a></p>
+        <p class="a-nt"><span class="en">ANSW is a separate company. Our co-founder Hidemichi Suzuki is a director of Amazon Natural Spring Waters Limited. These pages are not its official website.</span><span class="jp">ANSWはSkyfellow Initiativeとは別の会社で、共同創設者の鈴木英道がAmazon Natural Spring Waters Limitedの取締役を務めています。水のページは同社の公式サイトではありません。</span></p>
+      </div>
+      <div class="a-wi"><img src="water/images/answ/bottle-300ml.webp" alt="" width="243" height="929" loading="lazy" /><img src="water/images/answ/bottle-500ml.webp" alt="Amazon Natural Spring Waters bottles in three sizes, with macaw labels" width="284" height="1088" loading="lazy" /><img src="water/images/answ/bottle-1l.webp" alt="" width="315" height="1209" loading="lazy" /></div>
+    </article>
+    <h3 class="a-oh"><span class="en">Other projects</span><span class="jp">その他のプロジェクト</span></h3>
+    <div class="a-og">
+      <a class="a-o" href="collectibles/index.html">
+        <span class="a-oi"><img src="collectibles/images/og-collectibles.jpg" alt="" width="640" height="400" loading="lazy" /></span>
+        <span class="a-ob"><strong><span class="en">Japanese Collectibles</span><span class="jp">日本のコレクティブル</span></strong>
+        <span><span class="en">Japanese capsule toys and character charms, in photos and short stories. Not yet on sale.</span><span class="jp">日本のカプセルトイやキャラクターチャームを、写真と読み物で紹介しています。販売はまだ始めていません。</span></span>
+        <span class="a-go"><span class="en">Explore Collectibles</span><span class="jp">コレクティブルを見る</span> <span aria-hidden="true">→</span></span></span>
+      </a>
+      <a class="a-o" href="classic-cars/index.html">
+        <span class="a-oi a-cars"><img src="classic-cars/dial.svg" alt="" width="640" height="400" loading="lazy" /></span>
+        <span class="a-ob"><strong><span class="en">Classic Cars</span><span class="jp">クラシックカー</span><span class="soon"><span class="en">Coming soon</span><span class="jp">準備中</span></span></strong>
+        <span><span class="en">The stories and markets of classic cars around the world, and the business they could lead to.</span><span class="jp">世界のクラシックカーの物語や市場、これからの事業の可能性を紹介する企画です。</span></span>
+        <span class="a-go"><span class="en">Read the preview</span><span class="jp">予告を見る</span> <span aria-hidden="true">→</span></span></span>
+      </a>
     </div>
-    <p class="area-note"><span class="en">Japanese Collectibles and Classic Cars are separate from the business development work. They are not joint projects with, or endorsed by, any company named on this site. The Water pages introduce Amazon Natural Spring Waters, where our co-founder Hidemichi Suzuki is a director. They are not its official website.</span><span class="jp">コレクティブルとクラシックカーは、事業開発とは別の企画です。本サイトに記載のある企業・団体との共同事業ではなく、推薦や公認を受けたものでもありません。水のページでは、共同創設者の鈴木英道が取締役を務めるAmazon Natural Spring Watersを紹介しています。同社の公式サイトではありません。</span></p>
+    <p class="a-nt"><span class="en">These two projects are separate from our business development work. They are not joint projects with, or endorsed by, any other company named on this site.</span><span class="jp">この2つは事業開発とは別の企画です。本サイトに記載のあるほかの企業・団体との共同事業や、公認を受けた企画ではありません。</span></p>
   </div>
 </section>
 
@@ -364,14 +383,13 @@ section[id],[id^="a-"],#business,#greeting,#nameorigin,#context,#why,#background
     <div id="context"></div>
     <h2 class="sec-title"><span class="en">Fields we follow</span><span class="jp">対象分野</span></h2>
     <div class="bar"></div>
-    <p class="sec-intro"><span class="en">We are not tied to one industry. These are the fields we are looking at first, mainly in connection with Japan.</span><span class="jp">業界は限定していません。まずは、日本に関わる次の分野を中心に見ています。</span></p>
+    <p class="sec-intro"><span class="en">We are not tied to one industry. These are examples of the fields we are looking at first, mainly in connection with Japan.</span><span class="jp">業界は限定していません。まずは、日本に関わる次のような分野を中心に見ています。</span></p>
     <div class="fields">
 <div><h3><span class="en">Mobility and location data</span><span class="jp">モビリティ・位置情報</span></h3><p><span class="en">Automotive, logistics and infrastructure, including location and mobility data services.</span><span class="jp">自動車、物流、インフラ、位置情報や移動データの活用など。</span></p></div>
 <div><h3><span class="en">Supply chains and business continuity</span><span class="jp">サプライチェーン・事業継続</span></h3><p><span class="en">Visibility in procurement, supplier risk, and keeping operations running through disruption (BCP).</span><span class="jp">調達状況の把握、仕入先のリスク管理、災害時などの事業継続（BCP）。</span></p></div>
 <div><h3><span class="en">Security and authentication</span><span class="jp">セキュリティ・認証</span></h3><p><span class="en">Technologies that protect systems and confirm who or what can be trusted.</span><span class="jp">システムを守り、相手や情報が信頼できるかを確かめる技術。</span></p></div>
 <div><h3><span class="en">Industrial technology</span><span class="jp">産業技術</span></h3><p><span class="en">Tools and technologies that improve how industrial operations run.</span><span class="jp">工場などの現場や、日々の業務を改善する技術やツール。</span></p></div>
 <div><h3><span class="en">Startups and growth companies</span><span class="jp">スタートアップ・成長企業</span></h3><p><span class="en">Promising companies, including those backed by venture capital or approaching an IPO.</span><span class="jp">ベンチャーキャピタルが出資する企業や、上場（IPO）を控えた企業など。</span></p></div>
-<p class="f-note"><span class="en">These fields are examples only. They do not imply any formal relationship, endorsement, mandate, review process or ongoing transaction with a specific company.</span><span class="jp">ここに挙げた分野は一例です。特定の企業との正式な関係、推奨、委任、検討中の案件、取引関係を示すものではありません。</span></p>
     </div>
   </div>
 </section>
@@ -396,13 +414,15 @@ section[id],[id^="a-"],#business,#greeting,#nameorigin,#context,#why,#background
   <div class="container">
     <h2 class="sec-title"><span class="en">Who we are</span><span class="jp">メンバー</span></h2>
     <div class="bar"></div>
-    <p class="sec-intro"><span class="en">Skyfellow was founded by Hidemichi Suzuki and Akira Miwa. Their roles are described below.</span><span class="jp">Skyfellow Initiativeは、鈴木 英道と三輪 明が創設しました。それぞれの役割は次のとおりです。</span></p>
+    <p class="sec-intro"><span class="en">Skyfellow Initiative was founded by Hidemichi Suzuki and Akira Miwa.</span><span class="jp">Skyfellow Initiativeは、鈴木 英道と三輪 明が創設しました。</span></p>
     <div class="prof-g">
         <article>
-          <div class="p-photo p-suzuki"><img src="suzuki-profile-photo.jpeg" alt="Hidemichi Suzuki, outdoors, in a blue striped shirt" loading="lazy" /></div>
-          <h3 class="p-name"><span class="en">Hidemichi Suzuki</span><span class="jp">鈴木 英道</span></h3>
+          <div class="p-top"><div class="p-photo p-suzuki"><img src="suzuki-profile-photo.jpeg" alt="Hidemichi Suzuki, outdoors, in a blue striped shirt" loading="lazy" /></div>
+          <div><h3 class="p-name"><span class="en">Hidemichi Suzuki</span><span class="jp">鈴木 英道</span></h3>
           <p class="p-name2"><span class="en">鈴木 英道</span><span class="jp">Hidemichi Suzuki</span></p>
-          <p class="p-role en">Co-Founder, Skyfellow Initiative<br />Director, Global Communication Director, IQ121.COM Limited<br />Director, Amazon Natural Spring Waters Limited</p><p class="p-role jp">Skyfellow Initiative 共同創設者<br />IQ121.COM Limited 取締役 / Global Communication Director<br />Amazon Natural Spring Waters Limited 取締役</p>
+          <p class="p-role en">Co-Founder, Skyfellow Initiative<br />Director, Global Communication Director, IQ121.COM Limited<br />Director, Amazon Natural Spring Waters Limited</p><p class="p-role jp">Skyfellow Initiative 共同創設者<br />IQ121.COM Limited 取締役 / Global Communication Director<br />Amazon Natural Spring Waters Limited 取締役</p></div></div>
+          <p class="p-bio"><span class="en">Suzuki works in cross-border business development, investor relations and strategic communication. At Skyfellow, he focuses on overall direction, international communication, and contact with investors and venture capital firms.</span><span class="jp">海外との事業開発、投資家対応、戦略的コミュニケーションに携わっています。Skyfellow Initiativeでは、全体の方向づけ、海外とのコミュニケーション、投資家・ベンチャーキャピタルとの調整を担います。</span></p>
+          <details class="p-more"><summary><span class="en">Full background, interviews and links</span><span class="jp">経歴・掲載記事・リンクを見る</span></summary>
           <p class="p-bio"><span class="en">Suzuki works in cross-border business development, investor relations and strategic communication. He is a director authorized to represent IQ121.COM Limited and Amazon Natural Spring Waters Limited.</span><span class="jp">海外との事業開発、投資家対応、戦略的コミュニケーションに携わっています。IQ121.COM LimitedおよびAmazon Natural Spring Waters Limitedの代表権を有する取締役です。</span></p><p class="p-bio"><span class="en">His earlier experience includes Minsetsu, A-STORY and Aicello, across technology, natural resources, consumer products and overseas sales. He studied Finance and Aerospace Engineering at Arizona State University.</span><span class="jp">これまでにMinsetsu、A-STORY、Aicelloで経験を積み、テクノロジー、天然資源、消費財、海外営業などに携わりました。Arizona State UniversityでFinanceとAerospace Engineeringを学びました。</span></p><p class="p-bio"><span class="en">At Skyfellow, he focuses on overall direction, international communication, and contact with investors and venture capital firms.</span><span class="jp">Skyfellow Initiativeでは、全体の方向づけ、海外とのコミュニケーション、投資家・ベンチャーキャピタルとの調整を担います。</span></p>
           <div class="p-links">
             <div class="bg-lbl"><span class="en">Current and previous organisations</span><span class="jp">現在・過去の所属先</span></div>
@@ -436,19 +456,24 @@ section[id],[id^="a-"],#business,#greeting,#nameorigin,#context,#why,#background
             </ul>
             <p class="p-note"><span class="en">These external sites open in a new tab. They show information as of publication or their last edit, and do not endorse Skyfellow Initiative.</span><span class="jp">外部サイトが新しいタブで開きます。内容は掲載・編集された時点のもので、Skyfellow Initiativeを推薦・支援するものではありません。</span></p>
           </div>
+          </details>
         </article>
 
         <article>
-          <div class="p-photo p-miwa"><img src="miwa-profile-photo.jpeg" alt="Akira Miwa in a navy jacket and white shirt" loading="lazy" /></div>
-          <h3 class="p-name"><span class="en">Akira Miwa</span><span class="jp">三輪 明</span></h3>
+          <div class="p-top"><div class="p-photo p-miwa"><img src="miwa-profile-photo.jpeg" alt="Akira Miwa in a navy jacket and white shirt" loading="lazy" /></div>
+          <div><h3 class="p-name"><span class="en">Akira Miwa</span><span class="jp">三輪 明</span></h3>
           <p class="p-name2"><span class="en">三輪 明</span><span class="jp">Akira Miwa</span></p>
-          <p class="p-role en">Co-Founder, Skyfellow Initiative<br />Japan Business Development, IQ121.COM Limited<br />Former Business Development Lead / Former Advisor, Figurout, Inc.<br />Former Senior Manager, TAKARA PRINTING CO., LTD.</p><p class="p-role jp">Skyfellow Initiative 共同創設者<br />IQ121.COM Limited 日本国内事業開拓<br />元 Figurout, Inc. 事業開拓統括 / 元顧問<br />元 宝印刷株式会社 参事</p>
+          <p class="p-role en">Co-Founder, Skyfellow Initiative<br />Japan Business Development, IQ121.COM Limited</p><p class="p-role jp">Skyfellow Initiative 共同創設者<br />IQ121.COM Limited <span class="nb">日本国内事業開拓</span></p></div></div>
+          <p class="p-bio"><span class="en">Miwa spent more than 25 years at TAKARA PRINTING CO., LTD., working with listed companies and companies preparing to go public. At Skyfellow, he focuses on contact with companies in Japan and on finding promising technology companies.</span><span class="jp">宝印刷株式会社に25年以上在籍し、上場企業やIPO準備企業のディスクロージャー、IRに関わる実務に携わりました。Skyfellow Initiativeでは、日本企業との窓口と、有望なテクノロジー企業の探索を担います。</span></p>
+          <details class="p-more"><summary><span class="en">Full background and links</span><span class="jp">経歴とリンクを見る</span></summary>
+          <p class="p-bio en"><b>Previous roles</b><br />Business Development Lead and Advisor, Figurout, Inc.<br />Senior Manager, TAKARA PRINTING CO., LTD.</p><p class="p-bio jp"><b>過去の役職</b><br />Figurout, Inc. 事業開拓統括 / 顧問<br />宝印刷株式会社 参事</p>
           <p class="p-bio"><span class="en">Miwa works in business development in Japan for IQ121.COM Limited.</span><span class="jp">IQ121.COM Limitedの日本国内における事業開拓に携わっています。</span></p><p class="p-bio"><span class="en">He spent more than 25 years at TAKARA PRINTING CO., LTD., working with listed companies and companies preparing to go public on disclosure and investor relations. He later held roles at Minsetsu, Inc. and Figurout, Inc.</span><span class="jp">宝印刷株式会社に25年以上在籍し、上場企業やIPO準備企業のディスクロージャー、IRに関わる実務に携わりました。その後、Minsetsu, Inc.およびFigurout, Inc.でも、IR関連サービスや事業開発を担当しました。</span></p><p class="p-bio"><span class="en">At Skyfellow, he focuses on contact with companies in Japan and on finding promising technology companies, including those approaching an IPO.</span><span class="jp">Skyfellow Initiativeでは、日本企業との窓口と、IPOが近い企業を含む有望なテクノロジー企業の探索を担います。</span></p>
           <div class="p-links">
             <div class="bg-lbl"><span class="en">Current and previous organisations</span><span class="jp">現在・過去の所属先</span></div>
             <div class="link-row"><a href="https://www.iq121.com/" target="_blank" rel="noopener noreferrer">IQ121.COM Limited</a><a href="https://www.takara-print.co.jp/" target="_blank" rel="noopener noreferrer">TAKARA PRINTING</a><a href="https://figurout.co.jp/" target="_blank" rel="noopener noreferrer">Figurout</a><a href="https://minsetsu.com/" target="_blank" rel="noopener noreferrer">Minsetsu</a></div>
             <a href="https://www.linkedin.com/in/akira-miwa-1b1859a5/" target="_blank" rel="noopener noreferrer"><span class="en">Akira Miwa on LinkedIn</span><span class="jp">三輪 明のLinkedIn</span></a>
           </div>
+          </details>
         </article>
 
     </div>
@@ -512,12 +537,7 @@ section[id],[id^="a-"],#business,#greeting,#nameorigin,#context,#why,#background
 <section id="disclaimer">
   <div class="container">
     <div class="disc">
-      <div class="en">
-        <p>This page is an independent introductory profile for the Skyfellow Initiative. It does not represent an official partnership, mandate, agency relationship, endorsement, approval, or affiliation by any company or organization referenced on this page. All collaboration themes and candidate areas are preliminary and subject to further discussion, validation, and appropriate approvals.</p>
-      </div>
-      <div class="jp">
-        <p>本ページは、Skyfellow Initiativeの独立した紹介ページです。本ページは、記載されるいかなる企業・団体による公式な提携、委任、代理関係、承認、推奨、または関係会社性を示すものではありません。記載される協業テーマおよび候補領域はすべて初期的な検討事項であり、今後の協議、検証、適切な承認を前提とします。</p>
-      </div>
+      <p><span class="en">Skyfellow Initiative is independent. The fields and collaboration themes on this page are examples at an early stage, subject to further discussion and the necessary approvals. They do not indicate a partnership, mandate, agency relationship, active deal, transaction or endorsement involving any particular company or organisation.</span><span class="jp">Skyfellow Initiativeは独立した取り組みです。本ページに挙げた分野や協業のテーマは一例で、いずれも初期的な検討段階にあり、今後の協議、検証、必要な承認を前提とします。特定の企業・団体との提携、委任、代理関係、検討中の案件、取引、推奨や承認を示すものではありません。</span></p>
     </div>
   </div>
 </section>
@@ -526,7 +546,7 @@ section[id],[id^="a-"],#business,#greeting,#nameorigin,#context,#why,#background
 <footer>
   <div class="container">
     <div class="ft">
-      <div class="ft-logo"><span style="color:var(--sky)">Sky</span>fellow Initiative</div>
+      <div class="ft-logo">Skyfellow Initiative</div>
       <div class="ft-links">
         <a href="#business"><span class="en">Business Development</span><span class="jp">事業開発</span></a>
         <a href="water/en/index.html" class="en">Water</a><a href="water/ja/index.html" class="jp">水・天然資源</a>
@@ -537,7 +557,7 @@ section[id],[id^="a-"],#business,#greeting,#nameorigin,#context,#why,#background
         <a href="#contact"><span class="en">Contact</span><span class="jp">お問い合わせ</span></a>
         <a href="privacy.html"><span class="en">Privacy</span><span class="jp">個人情報の取り扱い</span></a>
       </div>
-      <div class="ft-copy">&copy; 2025 Skyfellow Initiative. Independent business development initiative.</div>
+      <div class="ft-copy">&copy; Skyfellow Initiative</div>
     </div>
   </div>
 </footer>
@@ -546,13 +566,14 @@ section[id],[id^="a-"],#business,#greeting,#nameorigin,#context,#why,#background
 function setLang(l){
   document.body.className='lang-'+l;
   document.documentElement.lang=l==='jp'?'ja':'en';
+  document.title=l==='jp'?'Skyfellow Initiative｜日本と海外をつなぐ事業開発':'Skyfellow Initiative | Business development between Japan and the world';
   ['btn-en','mbtn-en'].forEach(function(id){
     var el=document.getElementById(id);
-    if(el)el.classList.toggle('act',l==='en');
+    if(el){el.classList.toggle('act',l==='en');el.setAttribute('aria-pressed',l==='en');}
   });
   ['btn-jp','mbtn-jp'].forEach(function(id){
     var el=document.getElementById(id);
-    if(el)el.classList.toggle('act',l==='jp');
+    if(el){el.classList.toggle('act',l==='jp');el.setAttribute('aria-pressed',l==='jp');}
   });
   try{localStorage.setItem('skyfellow-lang',l);}catch(e){}
 }

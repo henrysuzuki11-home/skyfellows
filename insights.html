@@ -16,7 +16,9 @@
 <meta property="og:title" content="Skyfellow Insights" />
 <meta property="og:description" content="Market mapping, corporate innovation, and emerging technology perspectives." />
 <meta property="og:type" content="website" />
-<meta property="og:image" content="skyfellow-ogp.jpeg" />
+<meta property="og:image" content="https://skyfellow-initiative.com/skyfellow-ogp.jpeg" />
+<meta property="og:url" content="https://skyfellow-initiative.com/insights.html" />
+<link rel="canonical" href="https://skyfellow-initiative.com/insights.html" />
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -63,7 +65,7 @@ header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.88);backdr
 .nav-a:hover{color:var(--navy);background:rgba(14,165,233,.08);text-decoration:none}
 .lang-tgl{display:flex;align-items:center;background:var(--sky-mist);border:1px solid rgba(203,213,225,.7);border-radius:20px;padding:3px;gap:2px}
 .lbtn{padding:5px 13px;border-radius:16px;font-size:.74rem;font-weight:600;letter-spacing:.06em;cursor:pointer;border:none;background:transparent;color:var(--mist);transition:all var(--ease)}
-.lbtn.act{background:var(--sky-dark);color:var(--white)}
+.lbtn.act{background:#0273B0;color:var(--white)}
 .lbtn:hover:not(.act){color:var(--navy)}
 
 /* Lead */
@@ -123,11 +125,14 @@ footer{background:var(--navy);padding:26px 0 22px}
   .container{padding:0 18px}
   .topics-grid{grid-template-columns:1fr}
   .brand-logo span{display:none}
-  .head-right{gap:6px}
-  .nav-a{padding:6px 8px;font-size:.78rem}
+  .hd{gap:6px}
+  .head-right{gap:2px;flex-wrap:nowrap}
+  .nav-a{padding:10px 6px;font-size:.78rem;letter-spacing:0}
+  .lbtn{padding:0 11px;min-height:40px}
   .ft{flex-direction:column;text-align:center}
   .ft-left{justify-content:center}
 }
+@media(max-width:375px){.head-right a[href="index.html"]{display:none}}
 </style>
 </head>
 
@@ -331,7 +336,7 @@ footer{background:var(--navy);padding:26px 0 22px}
         <a href="collectibles/index.html" class="ft-link"><span class="en">Collectibles</span><span class="jp">コレクティブル</span></a>
         <a href="classic-cars/index.html" class="ft-link"><span class="en">Classic Cars (coming soon)</span><span class="jp">クラシックカー（準備中）</span></a>
       </div>
-      <div class="ft-copy">&copy; 2025 Skyfellow Initiative.</div>
+      <div class="ft-copy">&copy; Skyfellow Initiative</div>
     </div>
   </div>
 </footer>

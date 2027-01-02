@@ -16,9 +16,10 @@ skyfellow-site/
 ├── suzuki-greeting-photo.jpg       ← Not used on the page (kept in the repository)
 ├── miwa-greeting-photo.jpg         ← Not used on the page (kept in the repository)
 ├── skyfellow-hero-bg.jpeg          ← Hero section background image
-├── skyfellow-global-network.jpeg   ← Purpose section supporting image
-├── skyfellow-bridge-concept.jpeg   ← Approach section supporting image
-└── skyfellow-ogp.jpeg              ← OGP / LinkedIn share image (metadata only)
+├── skyfellow-global-network.jpeg   ← Not used on the page (kept in the repository)
+├── skyfellow-bridge-concept.jpeg   ← Business Development card at the top of "What we do"
+├── og-home.jpg                     ← Share image for the home page (1200 x 630)
+└── skyfellow-ogp.jpeg              ← Share image for the other top-level pages
 ```
 
 Other pages: `contact.html`, `insights.html`, `classic-cars/index.html`, and the Tiny Finds Japan pages in `collectibles/`.
@@ -32,6 +33,12 @@ Other pages: `contact.html`, `insights.html`, `classic-cars/index.html`, and the
 - `contact.html` with `contact.js`. Messages go to a Skyfellow-only Google Apps Script and spreadsheet. If sending fails, the page offers the Google Forms.
 - `privacy.html` is the privacy notice. Send stays off if `privacyUrl` or `endpoint` is empty.
 - The receiver is set in `contact-config.js`. Steps and sample server code are in `_contact/SETUP.md` (Japanese).
+
+### Home page
+- Order: first view, "What we do" (Business Development first, then Water / ANSW, then other projects), business development details, members, about, contact.
+- Each notice appears once: ANSW relationship in the water card, other projects below their cards, company names under the member profiles, and one general notice above the footer. Do not drop the ANSW relationship.
+- The water card uses the three bottle images from `water/images/answ/`. The rules are in `_water/README.md`.
+- Full backgrounds, interviews and links are inside the "Full background" panels (`<details>`) in Profiles.
 
 ### Notes on photos
 - Only the two `*-profile-photo.jpeg` files are shown, once each, in the Profiles section.
