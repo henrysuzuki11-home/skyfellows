@@ -119,6 +119,7 @@ footer{background:var(--navy);padding:26px 0 22px;color:rgba(234,247,255,.85);fo
 .stand{padding-bottom:26px}.stand .trio{--h:clamp(300px,37vw,470px)}.stand img{filter:drop-shadow(0 7px 5px rgba(6,47,58,.28))}
 .ground{margin-top:28px}.ground img{width:100%;height:clamp(200px,30vw,380px);object-fit:cover;object-position:78% 50%;border-radius:10px;background:#F6FBFB}
 .rel{font-size:.9rem;line-height:1.75;color:var(--mist);max-width:48em;margin-top:22px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.words{margin-top:28px}.words b{font-size:1.3rem;letter-spacing:0;margin-bottom:8px}.txt .why{list-style:none;padding:0;margin-top:10px}.txt .why li{border-top:1px solid var(--line);padding:11px 0;margin:0}.why b{color:var(--navy);margin-right:.4em}
 /* the Amazon article, and the offer list on the ANSW page */
 .amz img{width:100%;height:auto;border-radius:10px}.offer>div+div{margin-top:22px;border-top:1px solid var(--line);padding-top:20px}.offer>.cap{margin-top:26px}
 .way{list-style:none;counter-reset:w;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px;margin-top:26px}.way li{counter-increment:w}.way h3::before{content:counter(w) ". "}.way p{font-size:.97rem;line-height:1.7}

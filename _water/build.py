@@ -42,7 +42,7 @@ def relation(l):
 def ask(l):
     li = ''.join(f'<li><a href="../../contact.html?type={t}&amp;topic=water-{k}"><span>{L(l, e, j)}</span><span aria-hidden="true">→</span></a></li>' for k, t, e, j in TOPICS)
     return f'''<section class="ask" id="contact"><div class="container"><h2>{L(l, "Talk to us about water", jh("水の事業について、|お問い合わせ"))}</h2>
-<p>{L(l, "Choose the closest topic. It opens the Skyfellow contact form with the subject filled in.", "近いご用件をお選びください。件名が入った状態で、Skyfellowのお問い合わせフォームが開きます。")}</p>
+<p>{L(l, "Choose the topic that best fits your enquiry.", "ご相談内容に合う項目をお選びください。")}</p>
 <ul>{li}</ul>
 <p class="sm">{L(l, "These pages are for information only. They are not an offer or invitation to buy or sell shares or any other financial product, and they are not investment advice.", "このページは情報提供を目的としています。株式その他の金融商品の募集や売買の勧誘、投資の助言を行うものではありません。")}</p></div></section>'''
 
