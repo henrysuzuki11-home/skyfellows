@@ -54,7 +54,9 @@ Other pages: `contact.html`, `insights.html`, `classic-cars/index.html`, and the
 - `water/en/` and `water/ja/` are generated. Edit `_water/content.py` (text and figures) or `_water/build.py` (layout) and run `python3 _water/build.py`.
 - `water/style.css` is edited by hand. `_water/strata.py` draws the two illustrations. `_water/og.py` makes the share images (needs Google Chrome).
 - Sources, image rights and the next data updates are in `_water/README.md` (Japanese).
-- Links to the contact form use `?type=…&topic=water-…`; the subjects are listed in `contact.js`.
+- ANSW enquiries go to `contact-answ.html`. `?topic=` (distribution, hospitality, company, forest, media, other) ticks one box, which the visitor can change.
+- It uses the same `contact.js` and receiver as `contact.html`. The chosen areas are added to the top of the message, so `_contact/Code.gs` needs no change. It is sent with `type=other`.
+- The topic list is in both `contact-answ.html` and `TOPICS` in `_water/build.py`. Keep them the same.
 
 ---
 

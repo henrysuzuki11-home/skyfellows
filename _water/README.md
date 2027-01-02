@@ -11,7 +11,7 @@
 
 図を直すときは `_water/art.py`（地層の図は `strata.py`）を編集して実行します。図の中に文字は入れず、説明はHTMLに書きます。
 
-配色と余白は `water/style.css`、お問い合わせの件名は `contact.js` の `SUBJECTS` です。
+配色と余白は `water/style.css`、お問い合わせの項目は `build.py` の `TOPICS` と `contact-answ.html` の両方にあります（同じ文言にそろえる）。
 
 ## 数値の出典（2027年1月1日確認）
 | 内容 | 出典 | 次に更新を確認する時期 |

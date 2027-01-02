@@ -24,7 +24,7 @@
     unsure: ['We could not confirm that your message arrived. What you entered is still here, so you can try again. The same message will not be recorded twice.', '受付を確認できませんでした。入力内容は残っていますので、もう一度お試しください。同じ内容が二重に記録されることはありません。'],
     rejected: ['Your message was not accepted. Please check what you entered, or use the Google Form.', '受け付けできませんでした。入力内容をご確認いただくか、Googleフォームをご利用ください。']
   };
-  // ?topic= puts a subject line at the top of the message (used by the Water pages)
+  // ?topic=water-… puts a subject line at the top of the message (older links from the Water pages; they now open contact-answ.html)
   var SUBJECTS = {
     'water-distribution': ['Water / ANSW: beverage and distribution partnership', '水・ANSW：飲料・流通のパートナーシップ'],
     'water-hospitality': ['Water / ANSW: hotels, restaurants and sport', '水・ANSW：ホテル・レストラン・スポーツ'],
@@ -47,7 +47,9 @@
   }
 
   /* ---- topic ---- */
-  function type() { var r = form.querySelector('input[name="type"]:checked'); return r ? r.value : ''; }
+  // contact-answ.html has no topic buttons: a hidden type, and optional check boxes called "topics"
+  var answ = form.dataset.form === 'answ', radios = form.querySelectorAll('input[type="radio"][name="type"]');
+  function type() { var r = form.querySelector('input[name="type"]:checked') || (answ && form.elements.type); return r ? r.value : ''; }
   function refresh() {
     var t = type();
     form.querySelectorAll('[data-for]').forEach(function (box) {
@@ -69,16 +71,18 @@
   // ?type= and ?item= are only compared with known values, never written to the page as given
   var q = new URLSearchParams(location.search);
   var wanted = q.get('type');
-  if (Object.prototype.hasOwnProperty.call(SUBJECTS, q.get('topic'))) subject = SUBJECTS[q.get('topic')];
-  if (TYPES.indexOf(wanted) !== -1) form.querySelector('input[name="type"][value="' + wanted + '"]').checked = true;
+  if (!answ && Object.prototype.hasOwnProperty.call(SUBJECTS, q.get('topic'))) subject = SUBJECTS[q.get('topic')];
+  if (answ) form.querySelectorAll('input[name="topics"]').forEach(function (c) { if (c.value === q.get('topic')) c.checked = true; });
+  else if (TYPES.indexOf(wanted) !== -1) form.querySelector('input[name="type"][value="' + wanted + '"]').checked = true;
   var items = window.TFJ_ITEMS || [];
   linked = items.filter(function (p) { return p.slug === q.get('item'); })[0] || null;
   function fillItems() {
+    if (!item) return;
     var list = $('cf-items');
     list.replaceChildren.apply(list, items.map(function (p) { var o = document.createElement('option'); o.value = itemName(p); return o; }));
     if (linked) item.value = itemName(linked);
   }
-  item.addEventListener('input', function () { linked = null; });
+  if (item) item.addEventListener('input', function () { linked = null; });
   form.addEventListener('change', function (e) { if (e.target.name === 'type') { refresh(); clear(e.target); } });
 
   /* ---- checks ---- */
@@ -95,8 +99,8 @@
     el.setAttribute('aria-invalid', 'true');
   }
   function valid() {
-    var bad = [], radios = form.elements.type;
-    clear(radios[0]);
+    var bad = [];
+    if (radios.length) clear(radios[0]);
     if (!type()) { fail(radios[0], 'type'); bad.push(radios[0]); }
     ['name', 'email', 'company', 'country', 'message'].forEach(function (n) {
       var el = form.elements.namedItem(n); if (el.disabled) return;
@@ -111,16 +115,24 @@
   }
   form.addEventListener('input', function (e) { if (e.target.id === 'cf-text') return; submissionId = ''; $('cf-out').hidden = true; if (lastMessage && lastMessage[1] === 'info') say(''); if (e.target.name && box(e.target)) clear(e.target); });
 
+  /* ---- the ANSW form: its name and the chosen areas go on top of the message, because the receiver keeps a fixed set of columns ---- */
+  function fullMessage() {
+    var m = form.elements.message.value.trim();
+    if (!answ) return m;
+    var ja = jp(), chosen = Array.prototype.map.call(form.querySelectorAll('input[name="topics"]:checked'), function (c) { return c.closest('label').querySelector(ja ? '.t .jp' : '.t .en').textContent; });
+    return ja ? '【ANSW専用フォーム】\nご関心のある内容：' + (chosen.join('、') || '選択なし') + '\n\n' + m
+      : '[ANSW enquiry form]\nArea of interest: ' + (chosen.join('; ') || 'none selected') + '\n\n' + m;
+  }
+
   /* ---- the message as plain text ---- */
   function text() {
     var i = jp() ? 1 : 0, rows = [];
-    var topic = form.querySelector('input[name="type"]:checked').closest('label').querySelector(jp() ? '.t .jp' : '.t .en').textContent;
-    rows.push([['Topic', 'ご用件'][i], topic]);
+    if (!answ) rows.push([['Topic', 'ご用件'][i], form.querySelector('input[name="type"]:checked').closest('label').querySelector(jp() ? '.t .jp' : '.t .en').textContent]);
     [['company', 'Company or shop', '会社名・店舗名'], ['country', 'Country or region', '国・地域'], ['item', 'Item', '商品'], ['interest', 'Products of interest', '関心のある商品'], ['quantity', 'Quantity and timing', '数量・時期']].forEach(function (r) {
       var el = form.elements.namedItem(r[0]);
-      if (!el.disabled && el.value.trim()) rows.push([r[1 + i], el.value.trim()]);
+      if (el && !el.disabled && el.value.trim()) rows.push([r[1 + i], el.value.trim()]);
     });
-    return rows.map(function (r) { return r[0] + ': ' + r[1]; }).join('\n') + '\n\n' + form.elements.message.value.trim();
+    return rows.map(function (r) { return r[0] + ': ' + r[1]; }).join('\n') + '\n\n' + fullMessage();
   }
 
   /* ---- not connected: help the visitor move the text to the Google Form ---- */
@@ -140,7 +152,7 @@
     sending = true; send.disabled = true; say('sending', 'info');
     if (!submissionId) submissionId = crypto.randomUUID ? crypto.randomUUID() : Date.now() + '-' + Math.random().toString(36).slice(2);
     var body = new URLSearchParams();
-    new FormData(form).forEach(function (v, k) { body.append(k, String(v).trim()); });
+    new FormData(form).forEach(function (v, k) { if (k !== 'topics') body.append(k, k === 'message' ? fullMessage() : String(v).trim()); });
     body.append('itemId', linked && !item.disabled ? linked.id : '');
     body.append('lang', jp() ? 'ja' : 'en');
     body.append('elapsed', Date.now() - started);

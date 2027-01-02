@@ -31,11 +31,13 @@ def cols(rows, fc=None, suffix=''):
     return '<ul class="colsch">' + ''.join(f'<li{" class=fc" if y == fc else ""}><span class="v">{v:,}{suffix}</span><i style="--v:{v/top:.3f}"></i><span class="y">{y}</span></li>' for y, v in rows) + '</ul>'
 
 # ---------------------------------------------------------------- page shell
-TOPICS = [('distribution', 'business', 'Beverage and distribution partnerships', '飲料・流通のパートナーシップ'),
-          ('hospitality', 'business', 'Hotels, restaurants and sport', 'ホテル・レストラン・スポーツ'),
-          ('company', 'business', 'Company and business information', '企業情報・事業に関するお問い合わせ'),
-          ('forest', 'business', 'Forest conservation and sustainability', '森林保全・サステナビリティの連携'),
-          ('media', 'other', 'Media and interviews', 'メディア・取材')]
+# same keys and wording as the check boxes in contact-answ.html
+TOPICS = [('distribution', 'Product sales and distribution', '商品の販売・流通'),
+          ('hospitality', 'Hotels, restaurants, sports and events', 'ホテル・レストラン・スポーツ・イベント'),
+          ('company', 'Company and business information', '企業情報・事業について'),
+          ('forest', 'Forest conservation and sustainability', '森林保全・サステナビリティ'),
+          ('media', 'Media enquiries', 'メディア・取材'),
+          ('other', 'Other', 'その他')]
 SUB = [('index.html', 'Overview', '概要'), ('answ.html', 'ANSW', 'ANSWの事業'), ('market.html', 'Markets', '水の市場'), ('resources.html', 'Water resources', '水資源'), ('amazon.html', 'The Amazon', 'アマゾンと水'), ('funding.html', 'Water finance', '水と資金'), ('futures.html', 'Water futures', '水の先物')]
 
 def relation(l):
@@ -43,9 +45,9 @@ def relation(l):
 '<p>本ページはSkyfellow Initiativeが運営しており、ANSWの公式サイトではありません。共同創設者の鈴木英道は、Amazon Natural Spring Waters Limitedの取締役を兼ねています。</p>')
 
 def ask(l):
-    li = ''.join(f'<li><a href="../../contact.html?type={t}&amp;topic=water-{k}"><span>{L(l, e, j)}</span><span aria-hidden="true">→</span></a></li>' for k, t, e, j in TOPICS)
+    li = ''.join(f'<li><a href="../../contact-answ.html?topic={k}"><span>{L(l, e, j)}</span><span aria-hidden="true">→</span></a></li>' for k, e, j in TOPICS)
     return f'''<section class="ask" id="contact"><div class="container"><h2>{L(l, "Talk to us about water", jh("水の事業について、|お問い合わせ"))}</h2>
-<p>{L(l, "Choose the topic that best fits your enquiry.", "ご相談内容に合う項目をお選びください。")}</p>
+<p>{L(l, "Choose a topic to open the enquiry form for Amazon Natural Spring Waters (ANSW).", "項目を選ぶと、Amazon Natural Spring Waters（ANSW）のお問い合わせページが開きます。")}</p>
 <ul>{li}</ul>
 <p class="sm">{L(l, "These pages are for information only. They are not an offer or invitation to buy or sell shares or any other financial product, and they are not investment advice.", "このページは情報提供を目的としています。株式その他の金融商品の募集や売買の勧誘、投資の助言を行うものではありません。")}</p></div></section>'''
 

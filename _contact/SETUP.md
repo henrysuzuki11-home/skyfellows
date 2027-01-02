@@ -87,5 +87,8 @@ python3 ~/Desktop/Skyfellow/_contact-test/test.py '/execで終わるURL'
 | コレクティブル・法人 | `contact.html?type=retailer` |
 | クラシックカー | `contact.html?type=cars` |
 | その他 | `contact.html?type=other` |
+| ANSW専用 | `contact-answ.html`（`?topic=distribution` などで項目を1つ選択済みにできる） |
+
+ANSW専用ページの内容は、用件「その他」として届きます。本文の先頭に「【ANSW専用フォーム】」と選ばれた項目が入ります。
 
 登録のない値は無視します。商品名は `collectibles/items-data.js`（自動で作成）と一致したときだけ入ります。
