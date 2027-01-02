@@ -29,6 +29,7 @@
     'water-distribution': ['Water / ANSW: beverage and distribution partnership', '水・ANSW：飲料・流通のパートナーシップ'],
     'water-hospitality': ['Water / ANSW: hotels, restaurants and sport', '水・ANSW：ホテル・レストラン・スポーツ'],
     'water-company': ['Water / ANSW: company and business information', '水・ANSW：企業情報・事業について'],
+    'water-forest': ['Water / ANSW: forest conservation and sustainability', '水・ANSW：森林保全・サステナビリティの連携'],
     'water-media': ['Water / ANSW: media and interviews', '水・ANSW：メディア・取材']
   };
   var subject = null, filled = '';
